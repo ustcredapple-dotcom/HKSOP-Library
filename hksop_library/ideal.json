@@ -1,0 +1,2858 @@
+{
+  "ideal-pulse-source": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_pulse_source",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "Seed": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0,
+          "fwhm": 100,
+          "rep": 76
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2",
+      "fwhm": "fs",
+      "rep": "MHz",
+      "energy": "nJ"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "Seed"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-pulse-source@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "Seed.lambda",
+          "O.power": "Seed.power",
+          "O.tg": "Seed.tg",
+          "O.phase": "Seed.phase",
+          "O.gdd": "Seed.gdd",
+          "O.fwhm": "Seed.fwhm",
+          "O.rep": "Seed.rep",
+          "O.energy": [
+            "scale",
+            1,
+            "mW",
+            "nJ",
+            [
+              "/",
+              "Seed.power",
+              [
+                "scale",
+                1,
+                "MHz",
+                "1",
+                "Seed.rep"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "Seed.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Seed.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Seed.fwhm",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Seed.rep",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-pulse-source",
+      "revision": "1",
+      "scope": "从输入规格产生标量光束，脉冲能量由平均功率与重复频率计算。",
+      "limits": [
+        "Seed 是规格输入。未模拟线宽、谱形、噪声和脉冲抖动。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-cw-source": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_cw_source",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "Seed": {
+        "v": {
+          "lambda": 632.8,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "Seed"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-cw-source@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "Seed.lambda",
+          "O.power": "Seed.power",
+          "O.tg": "Seed.tg",
+          "O.phase": "Seed.phase",
+          "O.gdd": "Seed.gdd"
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "Seed.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Seed.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-cw-source",
+      "revision": "1",
+      "scope": "生成连续计量光，给定波长、功率和相位基准。",
+      "limits": [
+        "Seed 是规格输入。未模拟线宽、谱形、噪声和脉冲抖动。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-npbs": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_npbs",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "T": {},
+      "Rout": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "T",
+          "Rout"
+        ],
+        "source": "ideal-npbs@1",
+        "op": "expr",
+        "expr": {
+          "T.lambda": "I.lambda",
+          "T.power": [
+            "*",
+            [
+              "-",
+              1,
+              "@R"
+            ],
+            "I.power"
+          ],
+          "T.tg": "I.tg",
+          "T.phase": "I.phase",
+          "T.gdd": "I.gdd",
+          "Rout.lambda": "I.lambda",
+          "Rout.power": [
+            "*",
+            "@R",
+            "I.power"
+          ],
+          "Rout.tg": "I.tg",
+          "Rout.phase": [
+            "+",
+            "I.phase",
+            1.5707963267948966
+          ],
+          "Rout.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "R": {
+        "unit": "1",
+        "value": 0.5,
+        "role": "control",
+        "range": [
+          0,
+          1
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@R",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@R",
+        "cmp": "<=",
+        "rhs": 1,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": [
+          "+",
+          "T.power",
+          "Rout.power"
+        ],
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-npbs",
+      "revision": "1",
+      "scope": "无损双端口分光，反射端相对透射端增加 π/2。",
+      "limits": [
+        "只激励一个输入。单色标量通道，分光比与波长无关。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-dichroic": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_dichroic",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "Long": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "Short": {
+        "v": {
+          "lambda": 632.8,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "T": {},
+      "R": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "Long",
+          "Short"
+        ],
+        "out": [
+          "T",
+          "R"
+        ],
+        "source": "ideal-dichroic@1",
+        "op": "expr",
+        "expr": {
+          "T.lambda": "Long.lambda",
+          "T.power": "Long.power",
+          "T.tg": "Long.tg",
+          "T.phase": "Long.phase",
+          "T.gdd": "Long.gdd",
+          "R.lambda": "Short.lambda",
+          "R.power": "Short.power",
+          "R.tg": "Short.tg",
+          "R.phase": "Short.phase",
+          "R.gdd": "Short.gdd"
+        }
+      }
+    },
+    "factors": {
+      "edge": {
+        "unit": "nm",
+        "value": 700,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "Long.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Long.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Short.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Short.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@edge",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": [
+          "-",
+          "Long.lambda",
+          "@edge"
+        ],
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": [
+          "-",
+          "@edge",
+          "Short.lambda"
+        ],
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "T.power",
+        "cmp": "==",
+        "rhs": "Long.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      },
+      {
+        "use": "accept",
+        "lhs": "R.power",
+        "cmp": "==",
+        "rhs": "Short.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-dichroic",
+      "revision": "1",
+      "scope": "两种波长分通道记账。长波透射，短波反射，可用于理想合光与分色。",
+      "limits": [
+        "输入分配按截止波长核对。通道可共轴，未计入射角、膜系相位、损耗及过渡带。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-attenuator": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_attenuator",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {},
+      "Waste": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O",
+          "Waste"
+        ],
+        "source": "ideal-attenuator@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": [
+            "*",
+            "@eta",
+            "I.power"
+          ],
+          "O.tg": "I.tg",
+          "O.phase": "I.phase",
+          "O.gdd": "I.gdd",
+          "Waste.power": [
+            "*",
+            [
+              "-",
+              1,
+              "@eta"
+            ],
+            "I.power"
+          ]
+        }
+      }
+    },
+    "factors": {
+      "eta": {
+        "unit": "1",
+        "value": 0.1,
+        "role": "control",
+        "range": [
+          0,
+          1
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@eta",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@eta",
+        "cmp": "<=",
+        "rhs": 1,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": [
+          "+",
+          "O.power",
+          "Waste.power"
+        ],
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-attenuator",
+      "revision": "1",
+      "scope": "输出和弃光分别记账，保留透射相位。",
+      "limits": [
+        "弃光为功率账，实际需匹配终端。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-mirror": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_mirror",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-mirror@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": "I.tg",
+          "O.phase": [
+            "+",
+            "I.phase",
+            "@offset"
+          ],
+          "O.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "offset": {
+        "unit": "rad",
+        "value": 3.141592653589793,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-mirror",
+      "revision": "1",
+      "scope": "保留功率，给反射光加可设定的固定相位。",
+      "limits": [
+        "展开坐标，默认相位 π。无几何转向、偏振或涂层模型。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-delay": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_delay",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-delay@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": [
+            "+",
+            "I.tg",
+            [
+              "scale",
+              3.3356409519815205e-06,
+              "nm",
+              "ps",
+              [
+                "*",
+                "@passes",
+                [
+                  "scale",
+                  1000000.0,
+                  "mm",
+                  "nm",
+                  "@travel"
+                ]
+              ]
+            ]
+          ],
+          "O.phase": [
+            "+",
+            "I.phase",
+            [
+              "scale",
+              6.283185307179586,
+              "1",
+              "rad",
+              [
+                "/",
+                [
+                  "*",
+                  "@passes",
+                  [
+                    "scale",
+                    1000000.0,
+                    "mm",
+                    "nm",
+                    "@travel"
+                  ]
+                ],
+                "I.lambda"
+              ]
+            ]
+          ],
+          "O.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "travel": {
+        "unit": "mm",
+        "value": 1,
+        "role": "control",
+        "range": [
+          -50,
+          50
+        ]
+      },
+      "passes": {
+        "unit": "1",
+        "value": 2,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@passes",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-delay",
+      "revision": "1",
+      "scope": "按有效通过次数计算附加光程、群延迟及未折叠载波相位。",
+      "limits": [
+        "真空等效，正向为光程增加。默认两程用于正入射往返，斜入射需另建模型。",
+        "行程区间只作试算，未模拟回差和伺服动态。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-pzt": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_pzt",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-pzt@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": [
+            "+",
+            "I.tg",
+            [
+              "scale",
+              3.3356409519815205e-06,
+              "nm",
+              "ps",
+              [
+                "*",
+                "@passes",
+                [
+                  "scale",
+                  1,
+                  "nm",
+                  "nm",
+                  "@travel"
+                ]
+              ]
+            ]
+          ],
+          "O.phase": [
+            "+",
+            "I.phase",
+            [
+              "scale",
+              6.283185307179586,
+              "1",
+              "rad",
+              [
+                "/",
+                [
+                  "*",
+                  "@passes",
+                  [
+                    "scale",
+                    1,
+                    "nm",
+                    "nm",
+                    "@travel"
+                  ]
+                ],
+                "I.lambda"
+              ]
+            ]
+          ],
+          "O.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "travel": {
+        "unit": "nm",
+        "value": 100,
+        "role": "control",
+        "range": [
+          -1000,
+          1000
+        ]
+      },
+      "passes": {
+        "unit": "1",
+        "value": 2,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@passes",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-pzt",
+      "revision": "1",
+      "scope": "按有效通过次数计算附加光程、群延迟及未折叠载波相位。",
+      "limits": [
+        "真空等效，正向为光程增加。默认两程用于正入射往返，斜入射需另建模型。",
+        "行程区间只作试算，未模拟回差和伺服动态。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-path": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_path",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-path@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": [
+            "+",
+            "I.tg",
+            [
+              "scale",
+              3.3356409519815205e-06,
+              "nm",
+              "ps",
+              [
+                "*",
+                "@passes",
+                [
+                  "scale",
+                  1000000.0,
+                  "mm",
+                  "nm",
+                  "@travel"
+                ]
+              ]
+            ]
+          ],
+          "O.phase": [
+            "+",
+            "I.phase",
+            [
+              "scale",
+              6.283185307179586,
+              "1",
+              "rad",
+              [
+                "/",
+                [
+                  "*",
+                  "@passes",
+                  [
+                    "scale",
+                    1000000.0,
+                    "mm",
+                    "nm",
+                    "@travel"
+                  ]
+                ],
+                "I.lambda"
+              ]
+            ]
+          ],
+          "O.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "travel": {
+        "unit": "mm",
+        "value": 100,
+        "role": "control",
+        "range": [
+          0,
+          2000
+        ]
+      },
+      "passes": {
+        "unit": "1",
+        "value": 1,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@passes",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      },
+      {
+        "use": "domain",
+        "lhs": "@travel",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-path",
+      "revision": "1",
+      "scope": "按有效通过次数计算附加光程、群延迟及未折叠载波相位。",
+      "limits": [
+        "真空等效，单程、无衍射，几何传播另计。",
+        "行程区间只作试算，未模拟回差和伺服动态。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-compensator": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_compensator",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 100
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-compensator@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": [
+            "+",
+            "I.tg",
+            "@delay"
+          ],
+          "O.phase": [
+            "+",
+            "I.phase",
+            "@phi"
+          ],
+          "O.gdd": [
+            "+",
+            "I.gdd",
+            "@dispersion"
+          ]
+        }
+      }
+    },
+    "factors": {
+      "phi": {
+        "unit": "rad",
+        "value": 0,
+        "role": "fixed"
+      },
+      "delay": {
+        "unit": "ps",
+        "value": 0,
+        "role": "fixed"
+      },
+      "dispersion": {
+        "unit": "fs2",
+        "value": -100,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-compensator",
+      "revision": "1",
+      "scope": "分别累积中心频率相位、群延迟和二阶色散。",
+      "limits": [
+        "只登记谱相位展开系数，不从 GDD 直接推断脉宽。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-phase": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_phase",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-phase@1",
+        "op": "expr",
+        "expr": {
+          "O.lambda": "I.lambda",
+          "O.power": "I.power",
+          "O.tg": "I.tg",
+          "O.phase": [
+            "+",
+            "I.phase",
+            "@offset"
+          ],
+          "O.gdd": "I.gdd"
+        }
+      }
+    },
+    "factors": {
+      "offset": {
+        "unit": "rad",
+        "value": 3.141592653589793,
+        "role": "control",
+        "range": [
+          -6.283185307179586,
+          6.283185307179586
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-phase",
+      "revision": "1",
+      "scope": "独立施加相位步进，用于 0/π 相位循环。",
+      "limits": [
+        "瞬时静态相位，不引入附加群延迟。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-combiner": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_combiner",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "A": {
+        "v": {
+          "lambda": 632.8,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "B": {
+        "v": {
+          "lambda": 632.8,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "Bright": {},
+      "Dark": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "A",
+          "B"
+        ],
+        "out": [
+          "Bright",
+          "Dark"
+        ],
+        "source": "ideal-combiner@1",
+        "op": "expr",
+        "expr": {
+          "Bright.power": [
+            "+",
+            [
+              "*",
+              0.5,
+              [
+                "+",
+                "A.power",
+                "B.power"
+              ]
+            ],
+            [
+              "*",
+              [
+                "*",
+                "@visibility",
+                [
+                  "scale",
+                  1,
+                  "1",
+                  "mW",
+                  [
+                    "sqrt",
+                    [
+                      "*",
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "A.power"
+                      ],
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "B.power"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "cos",
+                [
+                  "+",
+                  [
+                    "-",
+                    "A.phase",
+                    "B.phase"
+                  ],
+                  "@bias"
+                ]
+              ]
+            ]
+          ],
+          "Bright.lambda": "A.lambda",
+          "Dark.power": [
+            "-",
+            [
+              "*",
+              0.5,
+              [
+                "+",
+                "A.power",
+                "B.power"
+              ]
+            ],
+            [
+              "*",
+              [
+                "*",
+                "@visibility",
+                [
+                  "scale",
+                  1,
+                  "1",
+                  "mW",
+                  [
+                    "sqrt",
+                    [
+                      "*",
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "A.power"
+                      ],
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "B.power"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "cos",
+                [
+                  "+",
+                  [
+                    "-",
+                    "A.phase",
+                    "B.phase"
+                  ],
+                  "@bias"
+                ]
+              ]
+            ]
+          ],
+          "Dark.lambda": "A.lambda"
+        }
+      }
+    },
+    "factors": {
+      "visibility": {
+        "unit": "1",
+        "value": 1,
+        "role": "control",
+        "range": [
+          0,
+          1
+        ]
+      },
+      "bias": {
+        "unit": "rad",
+        "value": 0,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "A.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "A.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "B.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "B.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@visibility",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@visibility",
+        "cmp": "<=",
+        "rhs": 1,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "A.lambda",
+        "cmp": "==",
+        "rhs": "B.lambda",
+        "note": "同一频点",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": [
+          "+",
+          "Bright.power",
+          "Dark.power"
+        ],
+        "cmp": "==",
+        "rhs": [
+          "+",
+          "A.power",
+          "B.power"
+        ],
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-combiner",
+      "revision": "1",
+      "scope": "余弦型双口读出。差模信号可通过相位偏置移到正交点。",
+      "limits": [
+        "单频标量模型。偏置含分束器的固定相位约定，输出仅给强度，可见度系数代表模式重叠。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-spectrometer": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_spectrometer",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "A": {
+        "v": {
+          "lambda": 800,
+          "power": 0.04,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "B": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "tg": 0,
+          "phase": 0,
+          "gdd": 0
+        }
+      },
+      "Pixel": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "phase": "rad",
+      "tg": "ps",
+      "gdd": "fs2",
+      "binPower": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "A",
+          "B"
+        ],
+        "out": [
+          "Pixel"
+        ],
+        "source": "ideal-spectrometer@1",
+        "op": "expr",
+        "expr": {
+          "Pixel.lambda": "A.lambda",
+          "Pixel.binPower": [
+            "+",
+            [
+              "*",
+              0.5,
+              [
+                "+",
+                "A.power",
+                "B.power"
+              ]
+            ],
+            [
+              "*",
+              [
+                "*",
+                "@visibility",
+                [
+                  "scale",
+                  1,
+                  "1",
+                  "mW",
+                  [
+                    "sqrt",
+                    [
+                      "*",
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "A.power"
+                      ],
+                      [
+                        "scale",
+                        1,
+                        "mW",
+                        "1",
+                        "B.power"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "cos",
+                [
+                  "+",
+                  [
+                    "-",
+                    "A.phase",
+                    "B.phase"
+                  ],
+                  "@bias"
+                ]
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "factors": {
+      "visibility": {
+        "unit": "1",
+        "value": 1,
+        "role": "control",
+        "range": [
+          0,
+          1
+        ]
+      },
+      "bias": {
+        "unit": "rad",
+        "value": 0,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "A.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "A.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "B.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "B.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@visibility",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@visibility",
+        "cmp": "<=",
+        "rhs": 1,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "A.lambda",
+        "cmp": "==",
+        "rhs": "B.lambda",
+        "note": "同一频点",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-spectrometer",
+      "revision": "1",
+      "scope": "逐频点计算信号与参考在理想 50/50 合束器一个端口的谱线功率。",
+      "limits": [
+        "每次只取一个频点，扫谱须逐点更新入射谱功率和含延迟的谱相位。无谱仪线型、像素或时域反演。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-pd": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_pd",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 632.8,
+          "power": 1
+        }
+      },
+      "Readout": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "current": "mA"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "Readout"
+        ],
+        "source": "ideal-pd@1",
+        "op": "expr",
+        "expr": {
+          "Readout.current": [
+            "scale",
+            1,
+            "mW",
+            "mA",
+            [
+              "*",
+              "I.power",
+              [
+                "scale",
+                1,
+                "A/W",
+                "1",
+                "@response"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "factors": {
+      "response": {
+        "unit": "A/W",
+        "value": 0.5,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "@response",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-pd",
+      "revision": "1",
+      "scope": "按响应度从入射功率计算平均光电流。",
+      "limits": [
+        "无饱和、暗电流、噪声或带宽限制。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-balanced-pd": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_balanced_pd",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "Pos": {
+        "v": {
+          "power": 0.75
+        }
+      },
+      "Neg": {
+        "v": {
+          "power": 0.25
+        }
+      },
+      "Out": {}
+    },
+    "units": {
+      "power": "mW",
+      "total": "mW",
+      "difference": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "Pos",
+          "Neg"
+        ],
+        "out": [
+          "Out"
+        ],
+        "source": "ideal-balanced-pd@1",
+        "op": "expr",
+        "expr": {
+          "Out.total": [
+            "+",
+            "Pos.power",
+            "Neg.power"
+          ],
+          "Out.difference": [
+            "-",
+            "Pos.power",
+            "Neg.power"
+          ]
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "Pos.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "Neg.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-balanced-pd",
+      "revision": "1",
+      "scope": "计算正、负端口的功率和与差分读数。",
+      "limits": [
+        "等响应度无限带宽。给出等效输入功率差，不模拟锁相环。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-quadrant": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_quadrant",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "TL": {
+        "v": {
+          "power": 1
+        }
+      },
+      "TR": {
+        "v": {
+          "power": 3
+        }
+      },
+      "BL": {
+        "v": {
+          "power": 1
+        }
+      },
+      "BR": {
+        "v": {
+          "power": 1
+        }
+      },
+      "Error": {}
+    },
+    "units": {
+      "power": "mW",
+      "horizontal": "1",
+      "vertical": "1",
+      "total": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "TL",
+          "TR",
+          "BL",
+          "BR"
+        ],
+        "out": [
+          "Error"
+        ],
+        "source": "ideal-quadrant@1",
+        "op": "expr",
+        "expr": {
+          "Error.total": [
+            "+",
+            [
+              "+",
+              "TL.power",
+              "TR.power"
+            ],
+            [
+              "+",
+              "BL.power",
+              "BR.power"
+            ]
+          ],
+          "Error.horizontal": [
+            "/",
+            [
+              "-",
+              [
+                "+",
+                "TR.power",
+                "BR.power"
+              ],
+              [
+                "+",
+                "TL.power",
+                "BL.power"
+              ]
+            ],
+            [
+              "+",
+              [
+                "+",
+                "TL.power",
+                "TR.power"
+              ],
+              [
+                "+",
+                "BL.power",
+                "BR.power"
+              ]
+            ]
+          ],
+          "Error.vertical": [
+            "/",
+            [
+              "-",
+              [
+                "+",
+                "TL.power",
+                "TR.power"
+              ],
+              [
+                "+",
+                "BL.power",
+                "BR.power"
+              ]
+            ],
+            [
+              "+",
+              [
+                "+",
+                "TL.power",
+                "TR.power"
+              ],
+              [
+                "+",
+                "BL.power",
+                "BR.power"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "TL.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "TR.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "BL.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "BR.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": [
+          "+",
+          [
+            "+",
+            "TL.power",
+            "TR.power"
+          ],
+          [
+            "+",
+            "BL.power",
+            "BR.power"
+          ]
+        ],
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-quadrant",
+      "revision": "1",
+      "scope": "四象限入射功率归一化，右减左、上减下。",
+      "limits": [
+        "需要四个象限的入射功率，不从光斑位置估测积分。无光时归一化无定义。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-dump": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_dump",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "power": 1
+        }
+      },
+      "Sink": {}
+    },
+    "units": {
+      "power": "mW",
+      "absorbed": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "Sink"
+        ],
+        "source": "ideal-dump@1",
+        "op": "expr",
+        "expr": {
+          "Sink.absorbed": "I.power"
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "Sink.absorbed",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-dump",
+      "revision": "1",
+      "scope": "将剩余光功率计入吸收端。",
+      "limits": [
+        "完全吸收，无散射、最大功率或损伤阈值结论。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-hwp": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_hwp",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "s1": 1,
+          "s2": 0,
+          "s3": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "s1": "mW",
+      "s2": "mW",
+      "s3": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-hwp@1",
+        "op": "bench_hwp",
+        "params": {
+          "fields": [
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "axis": "@axis"
+        }
+      }
+    },
+    "factors": {
+      "axis": {
+        "unit": "deg",
+        "value": 22.5,
+        "role": "control",
+        "range": [
+          0,
+          180
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-hwp",
+      "revision": "1",
+      "scope": "按快轴角计算 Stokes 矢量。",
+      "limits": [
+        "理想延迟，与波长无关。Stokes 模型不携带绝对光学相位。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-qwp": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_qwp",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "s1": 1,
+          "s2": 0,
+          "s3": 0
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "s1": "mW",
+      "s2": "mW",
+      "s3": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-qwp@1",
+        "op": "bench_qwp",
+        "params": {
+          "fields": [
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "axis": "@axis"
+        }
+      }
+    },
+    "factors": {
+      "axis": {
+        "unit": "deg",
+        "value": 45,
+        "role": "control",
+        "range": [
+          0,
+          180
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-qwp",
+      "revision": "1",
+      "scope": "按快轴角计算 Stokes 矢量。",
+      "limits": [
+        "理想延迟，与波长无关。Stokes 模型不携带绝对光学相位。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-pbs": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_pbs",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "lambda": 800,
+          "power": 1,
+          "s1": 0,
+          "s2": 1,
+          "s3": 0
+        }
+      },
+      "T": {},
+      "R": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "s1": "mW",
+      "s2": "mW",
+      "s3": "mW"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "T",
+          "R"
+        ],
+        "source": "ideal-pbs@1",
+        "op": "bench_pbs",
+        "params": {
+          "fields": [
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      }
+    },
+    "factors": {},
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": [
+          "+",
+          "T.power",
+          "R.power"
+        ],
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-pbs",
+      "revision": "1",
+      "scope": "用 Stokes 矢量将 P、S 两个分量分别送到透射与反射端。",
+      "limits": [
+        "无限消光比，无基底、相对相位或色散。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-lens": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_lens",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 100,
+          "da": 0,
+          "dh": 0,
+          "db": 0,
+          "qRe": 0,
+          "qIm": 100,
+          "power": 1,
+          "lambda": 800
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "dx": "um",
+      "dh": "um",
+      "da": "urad",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-lens@1",
+        "op": "bench_lens",
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm",
+            "power",
+            "lambda"
+          ],
+          "focal": "@f"
+        }
+      }
+    },
+    "factors": {
+      "f": {
+        "unit": "mm",
+        "value": 150,
+        "role": "fixed"
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-lens",
+      "revision": "1",
+      "scope": "双轴近轴折射和复 q 参数变换。",
+      "limits": [
+        "采用近轴局部坐标，忽略孔径、像差和组装遮挡。无标量载波相位。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-space": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_space",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 100,
+          "da": 0,
+          "dh": 0,
+          "db": 0,
+          "qRe": 0,
+          "qIm": 100,
+          "power": 1,
+          "lambda": 800
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "dx": "um",
+      "dh": "um",
+      "da": "urad",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-space@1",
+        "op": "bench_space",
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm",
+            "power",
+            "lambda"
+          ],
+          "length": "@L"
+        }
+      }
+    },
+    "factors": {
+      "L": {
+        "unit": "mm",
+        "value": 100,
+        "role": "control",
+        "range": [
+          0,
+          1000
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-space",
+      "revision": "1",
+      "scope": "双轴近轴光线与复 q 参数的自由传播。",
+      "limits": [
+        "采用近轴局部坐标，忽略孔径、像差和组装遮挡。无标量载波相位。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  },
+  "ideal-steering": {
+    "format": "HKSOP/0.7",
+    "id": "ideal_steering",
+    "mode": "candidate",
+    "root": "Element",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 100,
+          "da": 0,
+          "dh": 0,
+          "db": 0,
+          "qRe": 0,
+          "qIm": 100,
+          "power": 1,
+          "lambda": 800
+        }
+      },
+      "O": {}
+    },
+    "units": {
+      "lambda": "nm",
+      "power": "mW",
+      "dx": "um",
+      "dh": "um",
+      "da": "urad",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "maps": {
+      "Element": {
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "source": "ideal-steering@1",
+        "op": "bench_mirror",
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm",
+            "power",
+            "lambda"
+          ],
+          "turn": [
+            "@yaw"
+          ],
+          "tilt": [
+            "@pitch"
+          ]
+        }
+      }
+    },
+    "factors": {
+      "yaw": {
+        "unit": "urad",
+        "value": 5,
+        "role": "control",
+        "range": [
+          -1000,
+          1000
+        ]
+      },
+      "pitch": {
+        "unit": "urad",
+        "value": -2,
+        "role": "control",
+        "range": [
+          -1000,
+          1000
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "use": "domain",
+        "lhs": "I.lambda",
+        "cmp": ">=",
+        "rhs": 1e-12,
+        "note": "仅定义正值",
+        "tol": 0
+      },
+      {
+        "use": "domain",
+        "lhs": "I.power",
+        "cmp": ">=",
+        "rhs": 0,
+        "note": "模型适用域",
+        "tol": 0
+      },
+      {
+        "use": "accept",
+        "lhs": "O.power",
+        "cmp": "==",
+        "rhs": "I.power",
+        "note": "理想功率平衡",
+        "tol": 1e-10
+      }
+    ],
+    "meta": {
+      "ideal": true,
+      "record": "ideal-steering",
+      "revision": "1",
+      "scope": "法线小角转动映射为双倍光束角偏移。",
+      "limits": [
+        "采用近轴局部坐标，忽略孔径、像差和组装遮挡。无标量载波相位。"
+      ],
+      "manufacturing_released": false,
+      "calibrated": false
+    }
+  }
+}

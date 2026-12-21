@@ -1,0 +1,170 @@
+{
+  "BS1419-A": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/430?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1419-B": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/430?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1419-C": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/430?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1455-A": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/432?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1455-B": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/432?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1455-C": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/432?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1473-A": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/433?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1473-B": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/433?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "BS1473-C": {
+    "role": "npbs",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/433?path=28%2F31%2F59",
+    "status": "candidate"
+  },
+  "PBS651": {
+    "role": "pbs",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/88",
+    "status": "candidate"
+  },
+  "PBS652": {
+    "role": "pbs",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/90",
+    "status": "candidate"
+  },
+  "PBS653": {
+    "role": "pbs",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/95",
+    "status": "candidate"
+  },
+  "PBS654": {
+    "role": "pbs",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/96",
+    "status": "candidate"
+  },
+  "PM10D-UVAL": {
+    "role": "knife_edge",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/186",
+    "status": "candidate"
+  },
+  "BDM1D-A": {
+    "role": "knife_edge",
+    "brand": "LBTEK",
+    "source": "https://lbtek.com/product/77",
+    "status": "candidate"
+  },
+  "BDM1D-B": {
+    "role": "knife_edge",
+    "brand": "LBTEK",
+    "source": "https://lbtek.com/product/77",
+    "status": "candidate"
+  },
+  "BDM1D-C": {
+    "role": "knife_edge",
+    "brand": "LBTEK",
+    "source": "https://lbtek.com/product/77",
+    "status": "candidate"
+  },
+  "DM10-425LP": {
+    "role": "dichroic",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/79?fid=28&sid=30&tid=65",
+    "status": "thickness_conflict"
+  },
+  "DM20-425LP": {
+    "role": "dichroic",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/79?fid=28&sid=30&tid=65",
+    "status": "candidate"
+  },
+  "DM10-425SP": {
+    "role": "dichroic",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/76?fid=28&sid=30&tid=65",
+    "status": "thickness_conflict"
+  },
+  "DM20-425SP": {
+    "role": "dichroic",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/76?fid=28&sid=30&tid=65",
+    "status": "candidate"
+  },
+  "HWPSM05-532B": {
+    "role": "hwp",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/97?path=28%2F29%2F52",
+    "status": "candidate"
+  },
+  "HWP20-532B": {
+    "role": "hwp",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/97?path=28%2F29%2F52",
+    "status": "candidate"
+  },
+  "HWP51-532B": {
+    "role": "hwp",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/97?path=28%2F29%2F52",
+    "status": "candidate"
+  },
+  "QWPSM05-532B": {
+    "role": "qwp",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/98",
+    "status": "candidate"
+  },
+  "QWP20-532B": {
+    "role": "qwp",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/98?path=28%2F29%2F52",
+    "status": "candidate"
+  },
+  "QWP51-532B": {
+    "role": "qwp",
+    "brand": "LBTEK",
+    "source": "https://www.lbtek.com/product/98?path=28%2F29%2F52",
+    "status": "candidate"
+  },
+  "QWP20-399BM-SP": {
+    "role": "qwp",
+    "brand": "LBTEK",
+    "source": "https://en.lbtek.com/product/253",
+    "status": "candidate"
+  }
+}

@@ -1,0 +1,64 @@
+# HKSOP Library
+
+**按 ID 找器件，按端口找能力，按证据决定能否用于设计。** 日常摆放以完整模块为单位。例如光高 62.5 mm 和 75 mm 的两个装配版本应保留各自的几何、映射和版本。镜片提供光学性质，镜架提供可调范围，执行器提供控制能力。
+
+[公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md)
+
+## 先找到对应的证据
+
+| 入口 | 本次公开范围 | 可用于 |
+| --- | --- | --- |
+| `records` | 224 条整理记录，含 23 个理想模型 | 检索名称、型号与版本 |
+| `components`、`kits`、`boards` | 556 条零件、326 条组件、33 条板件目录 | 查 ID 和类别，部分含名义光高和驱动类型 |
+| `kits.tier` | 主选 149，备选 88 | 布局候选筛选 |
+| `teaching` | 149 个主选 ID 关联 149 个可回放的局部算例 | 检验端口、单位和正反算，不能代替逐件标定 |
+| `ideal` | 23 个理想模型 | 估算光程、群延迟、偏振、光斑等 |
+| `standard_kits` | 21 个原有标准光学装配姿态 | 在原模型的适用域内调用 `bench_kit` |
+| `lbtek` | 89 个 LBTEK 记录，另列 3 个未证实可互换的代理记录 | 以 LBTEK 为优先来源，按波段、类别和口径筛选 |
+| `lbtek_candidates` | 28 个另行整理的厂家候选及产品链接 | 查证候选，两项厚度冲突保留，未自动绑定任何组件 |
+
+这些索引存在重叠，不能相加作为库存。公开目录按字段选取，不包含实验项目源文件、私有 CAD、生产图、厂商附件或完整装配清单。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
+
+## 从端口到算例
+
+```sh
+python3 -m pip install .
+hksop-library summary
+hksop-library search 电动反射镜 --table kits
+hksop-library search --field tg
+hksop-library trace ideal-delay
+hksop-library show motor-1-45-flip-3dp-r1
+hksop-library route motor-1-45-flip-3dp-r1 +Y
+hksop-library route motor-1-45-flip-3dp-r1 +X
+hksop-library solve motor-1-45-flip-3dp-r1
+python3 -B -m unittest discover -s tests
+```
+
+该 45° 模块的 `+Y` 入射沿 `+X` 出射。`+X` 入射打到背面，状态为 `blocked`。未列明的方向返回 `unknown`。`route` 只查名义方向，实际命中、光斑和净口径另验。`solve` 展示在正面局部坐标系内反求入射角的教学问题，算例的输入变量不能当作电机行程。
+
+85 个主选算例只覆盖名义正面光线或升降段，另 64 个是附条件的子问题。查看 `show` 获取假设、缺口和省略端口。它们没有被作为同 ID 标定器件注册。已有 `bench@1` 等物理操作和通用程序继续独立维护。
+
+已安装 Layer 时可以把同一份请求直接交给它。
+
+```sh
+hksop-library request ideal-delay | hksop trace
+hksop-library request motor-1-45-flip-3dp-r1 --for-action solve | hksop solve
+hksop-library read ./module | hksop trace
+```
+
+`read` 验证两份文件、STEP 摘要和映射结构。几何干涉、可调性和光学验收属于 Layer 的工程检查。
+
+## 四个项目怎样分工
+
+| 项目 | 它负责回答的问题 | 交给下游的内容 |
+| --- | --- | --- |
+| [Language](https://github.com/ustcredapple-dotcom/HKSOP-Language) | 给定的输入、输出和约束能否同时成立？ | 带单位的 V/F/C、组合、正算、反求与证据 |
+| [Library](https://github.com/ustcredapple-dotcom/HKSOP-Library) | 有什么器件？它暴露什么端口和可调能力？ | 型号、模型、工作范围、证据等级、模块读取接口 |
+| [Creator](https://github.com/ustcredapple-dotcom/HKSOP-Creator) | 如何把一个新器件交付成可复用模块？ | 一份完整 STEP 和一份与之绑定的映射 JSON |
+| [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) | 如何把需求变成能检查的俯视布局？ | 候选选择、光路连接、工程规范、摆放、复核和图纸 |
+
+[Planner](https://github.com/ustcredapple-dotcom/HKSOP-Planner) 独立处理上游空间规划，给出台面和接口条件。已有明确边界时，直接从 Layer 开始。现有模块足够时，无需重新运行 Creator。
+
+依赖方向为 `Library → Language`、`Creator → Library + Language`、`Layer → Library + Language`。Creator 与 Layer 通过模块文件交接，Layer 调用已封装的模块，内部旋钮需要追查时沿原始图展开。
+
+Offline device models and a public directory. Teaching projections are kept separate from evidence about individual assemblies. Supplier files and private project data remain outside this repository. See [LICENSE](LICENSE).

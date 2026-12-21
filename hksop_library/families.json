@@ -1,0 +1,2419 @@
+{
+  "mirror": {
+    "name": "单面反射镜",
+    "role": "镜架与反射面",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power"
+          ],
+          "datum": "前表面入射截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "R",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power"
+          ],
+          "datum": "名义反射方向的局部截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "命中且 d·n<0 时 dR=d−2(d·n)n。展开坐标内 dxR=s dx，daR=s da+2Σgⱼuⱼ，竖直轴类同。功率需 P_R=η_R P。",
+      "mode": "nominal_geometry_plus_conditional_response"
+    },
+    "inverse": {
+      "condition": "给定 d 和 dR，非掠入时 n=(dR−d)/‖dR−d‖，核验正面、安装姿态及命中。单轴有效微调 Σgⱼuⱼ=(daR−s da)/2。固定架只验姿态。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "单位法向和前表面相交",
+      "背面命中按原阻挡标记，掠入无唯一平面交点",
+      "s 为局部基底符号 ±1，u 以 urad 计",
+      "校核光束投影、边缘、支架和连接线"
+    ],
+    "gaps": [
+      "实装正面、有效通光域及镀膜响应",
+      "反射率随波长、角度和偏振变化"
+    ],
+    "genericOps": [
+      "bench_mirror"
+    ]
+  },
+  "dichroic": {
+    "name": "双色镜",
+    "role": "固定镜架与分色膜面",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "入射侧膜面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "T",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "透射侧参考面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        },
+        {
+          "name": "R",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "反射侧参考面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "薄面下 dT≈d，dR=d−2(d·n)n。逐波长和入射侧计算 P_T=T(λ,AOI,pol)P 与 P_R=R(λ,AOI,pol)P。完整偏振需两支 Mueller 或 Jones 响应。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "在每个工作波长同时约束 P_T 和 P_R。P>0 时检查目标比 P_T/P 与 P_R/P 是否同属一个可装膜系的响应，另验透射侧移。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "被动件 T≥0，R≥0，T+R≤1",
+      "背面无强制阻挡标记不代表背向光谱已知",
+      "反射方向模型不含分色功能"
+    ],
+    "gaps": [
+      "入射面、膜系曲线、角带宽和偏振",
+      "基片折射率、实际厚度与主光线侧移"
+    ],
+    "genericOps": [
+      "bench_mirror"
+    ]
+  },
+  "knife_edge": {
+    "name": "D 形刀口反射镜",
+    "role": "刀口和局部反射面",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "刀口投影面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "R",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "反射分区的输出面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        },
+        {
+          "name": "Bypass",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "几何空隙，经净空确认后才有旁通",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "按刀口位置把辐照度分区。P_R=∫ΩR η_R I dA，P_Bypass=∫Ωclear I dA。反射区用 dR=d−2(d·n)n。作用面规则未匹配时按原规则阻挡。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "给定分区功率和净空，反求刀口截线的允许偏置，再核验实际安装自由度。缺入射分布时不推定分束比。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "按 opticalInteraction 先查入射方位和光高",
+      "旁通区是未碰到实体的光束区域，非背面透射",
+      "未含边缘衍射"
+    ],
+    "gaps": [
+      "刀口有效边界、边缘质量与实际净空",
+      "场分布、衍射及反射率"
+    ],
+    "genericOps": [
+      "bench_mirror"
+    ]
+  },
+  "pbs": {
+    "name": "偏振分光立方体",
+    "role": "立方体与支承架",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "选定入射面的 P/S 基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "T",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "透射口局部基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        },
+        {
+          "name": "R",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "反射口局部基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "理想 PBS 给 T=(t,t,0,0)，R=(r,−r,0,0)，t=(P+s1)/2，r=(P−s1)/2。名义透射直行，反射方位 2β−φ。",
+      "mode": "ideal_fragment"
+    },
+    "inverse": {
+      "condition": "理想模型下 P=t+r，s1=t−r。核验 t,r≥0 及输出偏振，s2、s3 由目标和 Stokes 可行域限制。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "按 T、R 有序输出，β 为对角线方位，φ 为入射传播方位",
+      "开口几何不授予任意面的光学性能",
+      "两路功率和不超过入射功率"
+    ],
+    "gaps": [
+      "实际消光、插损、镀膜和偏振坐标变换",
+      "工作波段、功率条件和有效通光域"
+    ],
+    "genericOps": [
+      "bench_pbs"
+    ]
+  },
+  "npbs": {
+    "name": "非偏振分光立方体",
+    "role": "立方体与支承架",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "选定入射面的 P/S 基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "T",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "透射口局部基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        },
+        {
+          "name": "R",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "反射口局部基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "同基底且忽略偏振差异时 S_T=η(1−ρ)S，S_R=ηρS。名义透射直行，反射方位 2β−φ。",
+      "mode": "ideal_fragment"
+    },
+    "inverse": {
+      "condition": "P>0 且 t+r>0 时 ρ=r/(t+r)，η=(t+r)/P。零功率分支不能唯一反求比例。依联合目标选同一块立方体。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "按 T、R 有序输出，β 为对角线方位，φ 为入射传播方位",
+      "开口几何不授予任意面的光学性能",
+      "两路功率和不超过入射功率"
+    ],
+    "gaps": [
+      "实际分光比、总损耗、相位和偏振依赖",
+      "工作波段、功率条件和有效通光域"
+    ],
+    "genericOps": [
+      "bench_sampler"
+    ]
+  },
+  "waveplate": {
+    "name": "单片位或多片位旋转架",
+    "role": "开放波片槽位",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "首片前的 P/S 基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "末片后的 P/S 基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "按穿越顺序应用 S′=W(θ,δ)S，片间 q′=q+L。理想半波片对线偏振 φ′=2θ−φ。双片为 W末·W首，片间距按相应参考面传播。",
+      "mode": "conditional_composition"
+    },
+    "inverse": {
+      "condition": "给定各片类型与入射偏振，求使 W末⋯W首 S∈G 的全部快轴角。单理想半波片和非零线偏振可用 θ=(φ′+φ)/2 mod 90°，再按行程筛选。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "实际安装顺序和局部基底随传播方向核定",
+      "共面近似才可忽略片间传播",
+      "架的零位与光学快轴须分开"
+    ],
+    "gaps": [
+      "逐槽波片、工作波长、延迟和光学净孔",
+      "快轴零位、安装偏心与回差"
+    ],
+    "genericOps": [
+      "bench_hwp",
+      "bench_qwp",
+      "bench_dual",
+      "bench_space"
+    ]
+  },
+  "coupler": {
+    "name": "入纤耦合头",
+    "role": "耦合座、透镜和光纤接口",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "耦合镜前自由空间截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "FiberOut",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "指定纤端与传播模式",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "P_f=η P。已知同一端面复场时，η_mode=|⟨E_f,E⟩|²/(‖E_f‖²‖E‖²)，其余损耗另计。bench_coupler 只传给定效率。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "P>0 时 η≥P_min/P。给定端面与响应后，求满足模式、功率和角偏目标的同一组 XY 与轴向设定。功率不足时排除。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "端口朝 −Y，入纤传播 +Y",
+      "前置头机械开口不代表透镜净孔",
+      "模式重叠须同基底，非零归一化场"
+    ],
+    "gaps": [
+      "透镜与纤端位置、焦距和模场",
+      "多轴行程、耦合曲线、效率与锁后漂移"
+    ],
+    "genericOps": [
+      "bench_coupler"
+    ]
+  },
+  "collimator": {
+    "name": "PCF 准直器",
+    "role": "固定底座和光纤出光头",
+    "ports": {
+      "inputs": [
+        {
+          "name": "FiberIn",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "PCF 输出端面",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "待测准直器真实出光面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "近轴等效 q′=(Aq+B)/(Cq+D)，P′=ηP。出射轴取壳体名义方向，实测基准另定。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "AD−BC≠0 且分母非零时 q=(Dq′−B)/(A−Cq′)。校验模式、准直度和固定座同轴性。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "需指定光纤模式与 ABCD 的输入输出面",
+      "不以壳体最前面代替光学参考面"
+    ],
+    "gaps": [
+      "真实出光面、净孔、同轴性、模式和传递矩阵"
+    ],
+    "genericOps": []
+  },
+  "aom": {
+    "name": "声光移频",
+    "role": "射频驱动与待选晶体",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "freqShift"
+          ],
+          "datum": "晶体作用区前",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "freqShift": "MHz"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Order",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "freqShift"
+          ],
+          "datum": "所选衍射级次的参考面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "freqShift": "MHz"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "Δν_out=Δν_in+m f_RF，P_m=η_m P。基准波长字段保持。角偏及 η_m 需给定工作域内的标定。",
+      "mode": "conditional_relation",
+      "rf": "bench_aom_rf 在标定矩形中对效率作双线性插值。角偏增量 Δa=m·slope·(f_RF−f_ref)，slope 的单位为 urad/MHz。"
+    },
+    "inverse": {
+      "condition": "m≠0 时 f_RF=(Δν_out−Δν_in)/m。m=0 时只允许零移频。按 RF 范围、驱动功率、偏转和效率联合筛选。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "bench_aom 只跟踪 m∈{−1,0,1} 中一个级次",
+      "计算功率需该级 η_m",
+      "RF180 为装配标识，不能解读为运行频率",
+      "bench_aom_rf 只接受 ±1 级和完整标定单元，频率与驱动功率控制域不得越界。"
+    ],
+    "gaps": [
+      "型号、工作波段、声光作用区和散热",
+      "衍射效率、偏转斜率和 RF 标定域"
+    ],
+    "genericOps": [
+      "bench_aom",
+      "bench_aom_rf"
+    ]
+  },
+  "isolator": {
+    "name": "光隔离器",
+    "role": "隔离器与外罩",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "指定正向入口",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "指定正向出口",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "正向简化 P_out=ηP。若指定检偏轴 α，改为 η(P+s1 cos2α+s2 sin2α)/2。反向隔离单独建模。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "在前向给定偏振与功率下筛选 η 和轴角，另独立检验反向隔离、波段与口径，不可由正向公式倒推出隔离度。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "机械中轴用作定位",
+      "名义波长不等于通带",
+      "检偏模型仅近似，不覆盖真实双向法拉第器件"
+    ],
+    "gaps": [
+      "实装正向、光学作用面、插损、隔离度、功率和口径"
+    ],
+    "genericOps": [
+      "bench_isolator"
+    ]
+  },
+  "slm": {
+    "name": "空间光调制器",
+    "role": "保留原光学头与调制界面",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Field",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "lambda",
+            "Ep",
+            "Es"
+          ],
+          "datum": "有效调制面入射场",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "lambda": "nm",
+            "Ep": "sqrt(mW)/mm",
+            "Es": "sqrt(mW)/mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "R",
+          "type": "Field",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "lambda",
+            "Ep",
+            "Es"
+          ],
+          "datum": "有效调制面反射场",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "lambda": "nm",
+            "Ep": "sqrt(mW)/mm",
+            "Es": "sqrt(mW)/mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "在已选偏振通道的薄屏近似 E_R(x,y)=a(x,y)exp(iΦ(x,y))E_I(x,y)，后续衍射需传播算子。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "选定场模型后求灰度图使目标像面光场或强度落在 G。幅相耦合、像素限幅和离散响应会限制可达集合。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "按反射面而非前窗定位",
+      "相位单位 rad",
+      "标量近似需指定偏振通道"
+    ],
+    "gaps": [
+      "分辨率、像元尺寸、有效面位置、相位查表、偏振与衍射响应"
+    ],
+    "genericOps": []
+  },
+  "detector": {
+    "name": "固定光电探测器",
+    "role": "接收终端",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "敏感面入射区域",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Read",
+          "type": "Current",
+          "fields": [
+            "i",
+            "R",
+            "dark",
+            "state"
+          ],
+          "datum": "实际感光面后的电流读出",
+          "units": {
+            "i": "mA",
+            "R": "A/W",
+            "dark": "mA",
+            "state": "state-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "在线性区 i=i_dark+R(λ)∫Ω I dA。被接收的光路终止。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "有响应度 R>0 和暗电流时，接收功率为 (i−i_dark)/R。按工位、量程和光斑位置检验。未定标只反求允许的几何命中条件。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "电流以 mA，功率以 mW，响应度以 A/W 计",
+      "饱和时不作线性反演",
+      "光敏区与封装分开"
+    ],
+    "gaps": [
+      "感光面、有效口径、响应度、暗电流、带宽及饱和界限"
+    ],
+    "genericOps": []
+  },
+  "gate": {
+    "name": "摆入式探测器",
+    "role": "可切换终端与旁通",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "敏感面入射区域",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Read",
+          "type": "Current",
+          "fields": [
+            "i",
+            "R",
+            "dark",
+            "state"
+          ],
+          "datum": "实际感光面后的电流读出",
+          "units": {
+            "i": "mA",
+            "R": "A/W",
+            "dark": "mA",
+            "state": "state-id"
+          }
+        },
+        {
+          "name": "ThroughI",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "仅未占用且净空通过的下游截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "按当前工位选择一个敏感面。未占用路径需查净空，探测器收起时无该路有效读数。在线性区 i=i_dark+R(λ)∫Ω I dA。被接收的光路终止。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "有响应度 R>0 和暗电流时，接收功率为 (i−i_dark)/R。按工位、量程和光斑位置检验。未定标只反求允许的几何命中条件。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "电流以 mA，功率以 mW，响应度以 A/W 计",
+      "饱和时不作线性反演",
+      "光敏区与封装分开"
+    ],
+    "gaps": [
+      "感光面、有效口径、响应度、暗电流、带宽及饱和界限",
+      "工位复现、回差、臂扫掠空间和摆出净空"
+    ],
+    "genericOps": []
+  },
+  "bilateral": {
+    "name": "双侧共用探测器",
+    "role": "可切换终端与旁通",
+    "ports": {
+      "inputs": [
+        {
+          "name": "Left",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "左侧待测面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        },
+        {
+          "name": "Right",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "右侧待测面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Read",
+          "type": "Current",
+          "fields": [
+            "i",
+            "R",
+            "dark",
+            "state"
+          ],
+          "datum": "实际感光面后的电流读出",
+          "units": {
+            "i": "mA",
+            "R": "A/W",
+            "dark": "mA",
+            "state": "state-id"
+          }
+        },
+        {
+          "name": "ThroughLeft",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "仅未占用且净空通过的下游截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        },
+        {
+          "name": "ThroughRight",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "仅未占用且净空通过的下游截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "按当前工位选择一个敏感面。未占用路径需查净空，探测器收起时无该路有效读数。在线性区 i=i_dark+R(λ)∫Ω I dA。被接收的光路终止。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "有响应度 R>0 和暗电流时，接收功率为 (i−i_dark)/R。按工位、量程和光斑位置检验。未定标只反求允许的几何命中条件。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "两端共用同一只探测器，一次至多测一路",
+      "电流以 mA，功率以 mW，响应度以 A/W 计",
+      "饱和时不作线性反演",
+      "光敏区与封装分开"
+    ],
+    "gaps": [
+      "感光面、有效口径、响应度、暗电流、带宽及饱和界限",
+      "工位复现、回差、臂扫掠空间和摆出净空"
+    ],
+    "genericOps": []
+  },
+  "camera": {
+    "name": "成像传感器",
+    "role": "相机与安装接口",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "待核定传感器面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Image",
+          "type": "Frame",
+          "fields": [
+            "pixels",
+            "exposure"
+          ],
+          "datum": "传感器读出网格",
+          "units": {
+            "pixels": "DN[pixel_y,pixel_x]",
+            "exposure": "ms"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "单色、线性区近似 DN_ij=clip(b_ij+g_ij t∫pixel_ij I dA)，g 以 DN/(mW·ms) 计。光路在传感器终止。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "用标定投影和响应反求满足视场、采样、动态范围的姿态和曝光。饱和或欠采样时无法唯一恢复入射场。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "传感器与机械法兰偏移必须明确",
+      "坐标原点、轴向与曝光单位一致"
+    ],
+    "gaps": [
+      "传感器平面、像元间距、响应、暗场、曝光范围和读出设置"
+    ],
+    "genericOps": []
+  },
+  "iris": {
+    "name": "可变光阑",
+    "role": "可调开孔与机械座",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "实际叶片截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Irradiance",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "x",
+            "y",
+            "I",
+            "lambda",
+            "power"
+          ],
+          "datum": "开孔之后的近场截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "x": "mm",
+            "y": "mm",
+            "I": "mW/mm^2",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "几何近似 I_out=I·1_open，P_out=∫open I dA。完全截光给出 blocked。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "输入分布确定后求使透过量与空间筛选同时达标的孔径与中心。单一功率值不能唯一确定孔径。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "机械中轴与实际孔心分开",
+      "开口为长度量",
+      "几何模型忽略边缘衍射"
+    ],
+    "gaps": [
+      "叶片作用面、可用直径、孔心随开度偏移及标尺"
+    ],
+    "genericOps": []
+  },
+  "beam_dump": {
+    "name": "折转光阱",
+    "role": "折转与吸收终端",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power"
+          ],
+          "datum": "柱心折转面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "End",
+          "type": "Stop",
+          "fields": [
+            "state",
+            "incident",
+            "absorbed"
+          ],
+          "datum": "终止端功率预算",
+          "units": {
+            "state": "state-id",
+            "incident": "mW",
+            "absorbed": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "名义 +X→+Z。P_abs=α·ρP，吸收支路结束。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "同时核验光束命中、允许的吸收负载、散射和温升。无通光输出，不能由终止状态唯一反求入射功率。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "ρ 表示进入光阱的折转份额，α 表示其吸收率",
+      "无下游光口不保证全部吸收"
+    ],
+    "gaps": [
+      "实物折转与通光、吸收率、散射、温升及负载条件"
+    ],
+    "genericOps": []
+  },
+  "beam_dump_with_pd": {
+    "name": "带监测光阱",
+    "role": "折转、吸收与监测",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power"
+          ],
+          "datum": "柱心折转面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "End",
+          "type": "Stop",
+          "fields": [
+            "state",
+            "incident",
+            "absorbed"
+          ],
+          "datum": "终止端功率预算",
+          "units": {
+            "state": "state-id",
+            "incident": "mW",
+            "absorbed": "mW"
+          }
+        },
+        {
+          "name": "Read",
+          "type": "Current",
+          "fields": [
+            "i",
+            "R",
+            "dark",
+            "state"
+          ],
+          "datum": "实际感光面后的电流读出",
+          "units": {
+            "i": "mA",
+            "R": "A/W",
+            "dark": "mA",
+            "state": "state-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "名义 +X→+Z。P_abs=α·ρP，吸收支路结束。透射支路 P_PD=τP，在线性区 i=i_dark+R·P_PD。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "同时核验光束命中、允许的吸收负载、散射和温升。若 τ 与 R 已知且乘积非零，用 (i−i_dark)/(Rτ) 交叉检查入射功率。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "ρ 表示进入光阱的折转份额，α 表示其吸收率",
+      "无下游光口不保证全部吸收",
+      "ρ+τ≤1，接收链路另核"
+    ],
+    "gaps": [
+      "实物折转与通光、吸收率、散射、温升及负载条件",
+      "取样比、接收面、响应度和量程"
+    ],
+    "genericOps": []
+  },
+  "stage": {
+    "name": "位移小面包板",
+    "role": "纯机械移动支承",
+    "ports": {
+      "inputs": [
+        {
+          "name": "Load0",
+          "type": "Pose",
+          "fields": [
+            "origin",
+            "rotation",
+            "frame"
+          ],
+          "datum": "居中参考位负载姿态",
+          "units": {
+            "origin": "mm[3]",
+            "rotation": "1[3,3]",
+            "frame": "frame-id"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Load",
+          "type": "Pose",
+          "fields": [
+            "origin",
+            "rotation",
+            "frame"
+          ],
+          "datum": "下安装面坐标中的负载姿态",
+          "units": {
+            "origin": "mm[3]",
+            "rotation": "1[3,3]",
+            "frame": "frame-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "r=r0+s ê，R=R0。上板与所承载实体同移，光轴及孔位按新位姿复算。",
+      "mode": "mechanical"
+    },
+    "inverse": {
+      "condition": "s=ê·(r_goal−r0)，要求横向残差和旋转在允差内。再查工作行程与归中误差。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "区分机械全行程和工作区",
+      "下板孔位与上板孔数分开",
+      "placementAllowed=false 时禁止按普通光学件自动摆放"
+    ],
+    "gaps": [
+      "零点未标定、重复性、负载、上板孔坐标及全行程干涉"
+    ],
+    "genericOps": []
+  },
+  "source": {
+    "name": "空间光源",
+    "role": "现有光源与报告参数",
+    "ports": {
+      "inputs": [
+        {
+          "name": "Setting",
+          "type": "Emitter",
+          "fields": [
+            "enabled",
+            "wavelength",
+            "power",
+            "beamDiameter",
+            "M2"
+          ],
+          "datum": "原始记录中的设定或报告预设",
+          "units": {
+            "enabled": "bool",
+            "wavelength": "nm",
+            "power": "mW",
+            "beamDiameter": "mm",
+            "M2": "1"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "lambda",
+            "power"
+          ],
+          "datum": "主光口，基准不完整时不得直接追迹",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "lambda": "nm",
+            "power": "mW"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "启用且工况已核准时用报告工作点产生光源向量。λ_out=λ_set，P_out=P_set，方向取主光口。",
+      "mode": "reported_boundary"
+    },
+    "inverse": {
+      "condition": "筛选满足波长、模式、输出功率和接口约束的报告工作点。未提供调谐曲线，不求虚构的驱动设定。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "报告值不能作为实测在用值或可调范围",
+      "禁止将未启用的预设置为实际发光状态"
+    ],
+    "gaps": [
+      "当前工况复核、输出稳定度、波长误差及模式信息",
+      "主光口、定姿和安装基准按记录逐项复核"
+    ],
+    "genericOps": []
+  },
+  "fiber_source": {
+    "name": "光纤输出光源",
+    "role": "现有光源与报告参数",
+    "ports": {
+      "inputs": [
+        {
+          "name": "Setting",
+          "type": "Emitter",
+          "fields": [
+            "enabled",
+            "wavelength",
+            "power"
+          ],
+          "datum": "原始记录中的设定或报告预设",
+          "units": {
+            "enabled": "bool",
+            "wavelength": "nm",
+            "power": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "FiberOut",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "FC/APC 接头处，实际模式待核",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "以登记波长定义光纤端边界，光纤模式和功率待给。转为空间光需独立准直器。",
+      "mode": "reported_boundary"
+    },
+    "inverse": {
+      "condition": "筛选满足波长、模式、输出功率和接口约束的报告工作点。未提供调谐曲线，不求虚构的驱动设定。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "报告值不能作为实测在用值或可调范围",
+      "禁止将未启用的预设置为实际发光状态"
+    ],
+    "gaps": [
+      "当前工况复核、输出稳定度、波长误差及模式信息",
+      "纤端模式、输出功率和准直路径"
+    ],
+    "genericOps": []
+  },
+  "dp": {
+    "name": "双程模块",
+    "role": "未完成接线的嵌套模块",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Interface",
+          "fields": [
+            "port",
+            "type",
+            "frame"
+          ],
+          "datum": "待绑定去程接口",
+          "units": {
+            "port": "port-id",
+            "type": "type-id",
+            "frame": "frame-id"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Return",
+          "type": "Interface",
+          "fields": [
+            "port",
+            "type",
+            "frame"
+          ],
+          "datum": "待绑定回程接口",
+          "units": {
+            "port": "port-id",
+            "type": "type-id",
+            "frame": "frame-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "候选逻辑 F回∘F折返∘F去。每次穿越是独立访问，复用的波片、镜、PBS 或控制器保留相同实体键。",
+      "mode": "unbound_topology"
+    },
+    "inverse": {
+      "condition": "先固定物理端口、去回路径和基底。沿回程、折返、去程依次取目标原像，最后对共同旋钮与扰动同时验收。",
+      "mode": "unresolved_until_wired"
+    },
+    "constraints": [
+      "槽位数量不确定接线",
+      "不自行增设 AOM 或假设特定级次",
+      "反向穿越与反求目标分开"
+    ],
+    "gaps": [
+      "真实输入输出和接线、实体复用、装片、光程与损耗"
+    ],
+    "genericOps": []
+  },
+  "split3": {
+    "name": "一分三模块",
+    "role": "未完成接线的三路耦合模块",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "datum": "待绑定输入面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "A",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "拟定义的第1个耦合端面",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        },
+        {
+          "name": "B",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "拟定义的第2个耦合端面",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        },
+        {
+          "name": "C",
+          "type": "Fiber",
+          "fields": [
+            "lambda",
+            "power",
+            "mode",
+            "MFD",
+            "NA",
+            "connector"
+          ],
+          "datum": "拟定义的第3个耦合端面",
+          "units": {
+            "lambda": "nm",
+            "power": "mW",
+            "mode": "mode-id",
+            "MFD": "um",
+            "NA": "1",
+            "connector": "interface-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "候选二级树 I→(A0,X)，X→(B0,C0)，三路再各自耦合。理想无损光功率为 P·(a,(1−a)b,(1−a)(1−b))，各纤端再乘独立路径效率。",
+      "mode": "proposed_topology"
+    },
+    "inverse": {
+      "condition": "效率已知且正时，先用目标纤端功率除路径效率得 pA,pB,pC。理想二级树要求和为 P。P>0 时 a=pA/P，pB+pC>0 时 b=pB/(pB+pC)，余光为零时 b 不由功率决定。再反求同一套实体设定。",
+      "mode": "conditional_preimage"
+    },
+    "constraints": [
+      "只作候选接线与联合目标推导",
+      "不能把单路独立可达拼成同时可达",
+      "0≤a,b≤1，输出功率总和不超过输入"
+    ],
+    "gaps": [
+      "实际连接与顺序、每支路偏振、耦合效率、反射路径与控制标定"
+    ],
+    "genericOps": [
+      "bench_pbs",
+      "bench_hwp",
+      "bench_qwp",
+      "bench_mirror",
+      "bench_coupler"
+    ]
+  },
+  "cage": {
+    "name": "笼式光学安装位",
+    "role": "机械接口和开放装片槽",
+    "ports": {
+      "inputs": [
+        {
+          "name": "Base",
+          "type": "Pose",
+          "fields": [
+            "origin",
+            "rotation",
+            "frame"
+          ],
+          "datum": "笼式安装基准",
+          "units": {
+            "origin": "mm[3]",
+            "rotation": "1[3,3]",
+            "frame": "frame-id"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Seat",
+          "type": "Pose",
+          "fields": [
+            "origin",
+            "rotation",
+            "frame"
+          ],
+          "datum": "可装片接口的机械基准",
+          "units": {
+            "origin": "mm[3]",
+            "rotation": "1[3,3]",
+            "frame": "frame-id"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "T_seat=T_base·T_local。装片后才可将该机械接口与光学映射组合。",
+      "mode": "mechanical"
+    },
+    "inverse": {
+      "condition": "反求允许的底座姿态 T_base=T_goal·T_local⁻¹。光学目标必须等待片型和基准确定。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "装配角约束安装位，不指定光学作用",
+      "不可由布局 lens 标签推断焦距"
+    ],
+    "gaps": [
+      "装片类型、净孔、主面、配合间隙和作用模型"
+    ],
+    "genericOps": []
+  },
+  "retro": {
+    "name": "波片反射双程",
+    "role": "同一波片与折返镜",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "去程波片前",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Return",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "回程波片后，重建回程基底",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "F=Q回∘D18.5∘M∘D18.5∘Q去。两次使用同一片的同一快轴，回程重建基底。名义法向入射时折返。D 用 mm 计。",
+      "mode": "nominal_composition"
+    },
+    "inverse": {
+      "condition": "把返回方向、偏振和束形目标依访问逆序取原像，对同一快轴角和镜面姿态求交。未给镜面偏振响应时不保证返回偏振。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "两次访问同一 QWP 不能引入两套旋钮",
+      "18.5 mm 为名义中面至镜面距离",
+      "局部法向计算前归一化"
+    ],
+    "gaps": [
+      "波片延迟、快轴零位、镜面相位和实装折返误差"
+    ],
+    "genericOps": [
+      "bench_qwp",
+      "bench_space",
+      "bench_mirror"
+    ]
+  },
+  "objective": {
+    "name": "物镜与调节架",
+    "role": "物镜位置和等效成像映射",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "物方已定义截面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "指定像方或焦平面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "近轴下 q_out=(Aq+B)/(Cq+D)，(x,α)_out 由同一 ABCD 变换，需同单位。薄镜近似仅供初筛。",
+      "mode": "conditional_relation"
+    },
+    "inverse": {
+      "condition": "AD−BC≠0 且分母非零时 q=(Dq_out−B)/(A−Cq_out)，同时核对工作距离和 NA。焦距无法代替参考面。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "光高相对小板",
+      "主面位置与最后机械面分开",
+      "高 NA 聚焦须另核衍射和像差"
+    ],
+    "gaps": [
+      "有效主面、可用孔径、实际焦点、工作模式与安装误差"
+    ],
+    "genericOps": [
+      "bench_lens"
+    ]
+  },
+  "lens_filter": {
+    "name": "透镜或滤光片架",
+    "role": "开放装片槽与机械支座",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "装片后的输入主面或滤光面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "s1",
+            "s2",
+            "s3",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "装片后的输出主面或滤光面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "s1": "mW",
+            "s2": "mW",
+            "s3": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "选透镜时 dx′=dx，da′=da−1000 dx/f，q′=q/(1−q/f)，竖直轴同理。选滤光片时 P′=τ(λ,AOI,pol)P，基片效应另计。",
+      "mode": "disjoint_choice"
+    },
+    "inverse": {
+      "condition": "薄镜 f 非零，da≠da′ 时 f=1000 dx/(da−da′)，检验另一轴与 q。零偏移时该角度式不能决定 f。滤光片在 P>0 时按 P′/P 筛选。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "透镜与滤片模式互斥",
+      "透镜机械中面不必等于主面",
+      "空架不提供光学作用"
+    ],
+    "gaps": [
+      "实际装片、夹持厚度、基准、净孔、焦距或光谱曲线"
+    ],
+    "genericOps": [
+      "bench_lens"
+    ]
+  },
+  "height_shift": {
+    "name": "双镜换高组件",
+    "role": "上下镜与垂直传播",
+    "ports": {
+      "inputs": [
+        {
+          "name": "I",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "上镜名义入射面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "O",
+          "type": "Beam",
+          "fields": [
+            "point",
+            "direction",
+            "frame",
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "lambda",
+            "power",
+            "qRe",
+            "qIm"
+          ],
+          "datum": "下镜名义出射面",
+          "units": {
+            "point": "mm[3]",
+            "direction": "1[3]",
+            "frame": "frame-id",
+            "dx": "um",
+            "da": "urad",
+            "dh": "um",
+            "db": "urad",
+            "lambda": "nm",
+            "power": "mW",
+            "qRe": "mm",
+            "qIm": "mm"
+          }
+        }
+      ]
+    },
+    "forward": {
+      "formula": "入口高 h_i，出口高 h_o。上镜反射至 −Z，L=h_i−h_o。沿垂直段 dx′=dx+L da/1000，q′=q+L。下镜按法向折出，跨段需换基。",
+      "mode": "nominal_composition"
+    },
+    "inverse": {
+      "condition": "以两端高度和有向方位筛选完整变体。沿出镜、传播、入镜逆序检查目标，传播逆推为 dx=dx′−L da/1000，q=q′−L。否决不匹配的高度与方位。",
+      "mode": "preimage"
+    },
+    "constraints": [
+      "两面法向需归一化后计算",
+      "两端名义高度不推定机械孔高",
+      "完整光路还需两端水平段、净空和光斑验算"
+    ],
+    "gaps": [
+      "两镜装片规格、实测膜面、净孔、波段与反射损耗"
+    ],
+    "genericOps": [
+      "bench_mirror",
+      "bench_space"
+    ]
+  }
+}

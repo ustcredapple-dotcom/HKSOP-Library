@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hksop-library"
+version = "1.0.0"
+description = "Optical device models, public catalog and packaged modules"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = [
+    "hksop-language @ git+https://github.com/ustcredapple-dotcom/HKSOP-Language.git@b66576991c24386bc03a4cae63e1a8fbe5a5a281",
+]
+
+[project.scripts]
+hksop-library = "hksop_library.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["hksop_library"]
+namespaces = false
+
+[tool.setuptools.package-data]
+hksop_library = ["*.json"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
