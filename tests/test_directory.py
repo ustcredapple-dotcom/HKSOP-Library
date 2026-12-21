@@ -39,6 +39,33 @@ class Directory(unittest.TestCase):
             ):
                 self.assertNotIn(term, text)
 
+    def test_nominal_mounts_keep_distinct_optical_and_mechanical_datums(self):
+        def kit(k):
+            return directory.lookup(k)["entries"]["kits"]
+
+        self.assertEqual(directory.summary()["kits_with_holes"], 226)
+        primary = [r for r in directory.search(table="kits") if r.get("tier") == 1]
+        self.assertEqual(
+            sum(bool(r.get("layout", {}).get("mountingHoleOffsetsMm")) for r in primary), 142
+        )
+        for k in (MIRROR, "uma1-r8-mt-am1s5-45"):
+            part = kit(k)
+            layout = part["layout"]
+            self.assertEqual(part["opticalAxisHeightMm"], 62.5)
+            self.assertEqual(layout["opticalCenterMm"], {"xMm": 0, "yMm": 0})
+            holes = {(h["xMm"], h["yMm"]) for h in layout["mountingHoleOffsetsMm"]}
+            self.assertEqual(holes, {(x, y) for x in (-12.5, 12.5) for y in (-12.5, 12.5)})
+            self.assertTrue(layout["placementAllowed"])
+            layout["mountingHoleOffsetsMm"].clear()
+            self.assertEqual(len(kit(k)["layout"]["mountingHoleOffsetsMm"]), 4)
+        self.assertEqual(
+            str(kit("fiber-coupling-mft-rear-r3")["layout"]["opticalCenterMm"]["yMm"]), "191/20"
+        )
+        self.assertFalse(kit("uvfc46-uma1-r1")["layout"]["placementAllowed"])
+        self.assertEqual(
+            kit("waveplate-motorized-yxra40-r1")["opticalSlots"][0]["clearApertureMm"], 8
+        )
+
     def test_all_149_projections_and_replays(self):
         names = [x["id"] for x in directory.search(table="kits") if x.get("tier") == 1]
         self.assertEqual(len(names), 149)

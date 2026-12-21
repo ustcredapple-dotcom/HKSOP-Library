@@ -19,6 +19,15 @@
 
 这些索引存在重叠，不能相加作为库存。公开目录按字段选取，不包含实验项目源文件、私有 CAD、生产图、厂商附件或完整装配清单。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
 
+## 先查安装基准
+
+`hksop-library show uma1-r8-mt-am1s5-45` 给出该装配的目录条目。`entries.kits.layout` 保留底座孔偏移、光心和静态包络等可公开的安装接口。光高在 `entries.kits.opticalAxisHeightMm`。同一 ID 的 `teaching` 只提供算例。检查 `placementAllowed`、修订、适用口径与选装镜片。具体排板与验收规则由 [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) 维护。
+
+- 在 149 个主选 ID 中，142 个提供非空孔位。包含备选在内共有 226 个 ID 提供孔位。没有给出的字段保留未知，不能由另一个型号补齐。`status` 为 `blocked` 或 `reference` 的套件不能按已有可用装配参与验收。
+- `mountingHoleOffsetsMm` 和 `opticalCenterMm` 都在同一个安装基准下。旋转套件时一起旋转。落孔后按光心计算传播。UMA1 的柱轴与名义光心重合，后置 MFT 头的参考点则沿局部 Y 偏 9.55 mm。
+- `collisionBoundsMm` 给出向外取到 0.1 mm 的静态矩形，适合早期排除冲突。实际外形、运动范围、工具与光束净空另验。`opticalSlots` 只保留几何选配信息。镜架、所装光学件和实测标定各自有独立证据。
+- 已登记板型有明确 `pitchMm` 和 `edgeOffsetMm` 时保留这两项。真实板的缺孔、沉孔和禁用区仍需读对应版本的完整孔表。此公开目录不分发原始 CAD、投影、生产图或实验装配表。
+
 ## 从端口到算例
 
 ```sh

@@ -24,6 +24,10 @@ def summary():
             str(i): sum(x.get("tier") == i for x in _data("directory")["kits"].values())
             for i in (1, 2)
         },
+        "kits_with_holes": sum(
+            bool(x.get("layout", {}).get("mountingHoleOffsetsMm"))
+            for x in _data("directory")["kits"].values()
+        ),
         "selection_skus": len(direct),
         "selection_lbtek": sum(x["brand"] == "LBTEK" for x in direct.values()),
         "additional_candidates": len(_data("lbtek_candidates")),
