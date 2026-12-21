@@ -21,7 +21,7 @@
 
 ## 先查安装基准
 
-`hksop-library show uma1-r8-mt-am1s5-45` 给出该装配的目录条目。`entries.kits.layout` 保留底座孔偏移、光心和静态包络等可公开的安装接口。光高在 `entries.kits.opticalAxisHeightMm`。同一 ID 的 `teaching` 只提供算例。检查 `placementAllowed`、修订、适用口径与选装镜片。具体排板与验收规则由 [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) 维护。
+`hksop-library show uma1-r8-mt-am1s5-45` 给出该装配的目录条目。`entries.kits.layout` 保留底座孔偏移、光心和静态包络等可公开的安装接口。立方分束器的分光面角度取 `pbsDiagonalAngleLocalDeg`。部分构型的 `opticalSurfaceAngleDeg` 相差 90°，不可代用。光高在 `entries.kits.opticalAxisHeightMm`。同一 ID 的 `teaching` 只提供算例。检查 `placementAllowed`、修订、适用口径与选装镜片。具体排板与验收规则由 [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) 维护。
 
 - 在 149 个主选 ID 中，142 个提供非空孔位。包含备选在内共有 226 个 ID 提供孔位。没有给出的字段保留未知，不能由另一个型号补齐。`status` 为 `blocked` 或 `reference` 的套件不能按已有可用装配参与验收。
 - `mountingHoleOffsetsMm` 和 `opticalCenterMm` 都在同一个安装基准下。旋转套件时一起旋转。落孔后按光心计算传播。UMA1 的柱轴与名义光心重合，后置 MFT 头的参考点则沿局部 Y 偏 9.55 mm。

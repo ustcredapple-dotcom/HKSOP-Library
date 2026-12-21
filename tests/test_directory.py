@@ -66,6 +66,19 @@ class Directory(unittest.TestCase):
             kit("waveplate-motorized-yxra40-r1")["opticalSlots"][0]["clearApertureMm"], 8
         )
 
+    def test_optical_axes_can_differ_from_the_mechanical_reference(self):
+        cubes = [
+            r["layout"]
+            for r in directory.search(table="kits")
+            if r.get("layout", {}).get("opticalType") == "pbs"
+        ]
+        self.assertTrue(all("pbsDiagonalAngleLocalDeg" in c for c in cubes))
+        self.assertTrue(
+            any((c["pbsDiagonalAngleLocalDeg"] - c["opticalSurfaceAngleDeg"]) % 180 for c in cubes)
+        )
+        kit = directory.lookup("compact-beam-dump-bd1-r2")["entries"]["kits"]
+        self.assertEqual(kit["layout"]["opticalGeometryEvidence"]["incomingAxis"], [1, 0, 0])
+
     def test_all_149_projections_and_replays(self):
         names = [x["id"] for x in directory.search(table="kits") if x.get("tier") == 1]
         self.assertEqual(len(names), 149)

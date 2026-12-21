@@ -4668,7 +4668,8 @@
           "xMax": 19.5,
           "yMin": -19.6,
           "yMax": 19.4
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -4727,7 +4728,8 @@
           "xMax": 19.3,
           "yMin": -32.5,
           "yMax": 23.4
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 135
       },
       "opticalSlots": [
         {
@@ -5854,7 +5856,8 @@
           "xMax": 17.7,
           "yMin": -17.7,
           "yMax": 17.7
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 135
       },
       "opticalSlots": [
         {
@@ -6256,7 +6259,8 @@
           "xMax": 41.9,
           "yMin": -24.1,
           "yMax": 27.8
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 135
       },
       "opticalSlots": [
         {
@@ -11509,7 +11513,8 @@
           "xMax": 25.5,
           "yMin": -56.9,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -11572,7 +11577,8 @@
           "xMax": 25.7,
           "yMin": -57.1,
           "yMax": 17.8
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -12121,7 +12127,8 @@
           "xMax": 17.6,
           "yMin": -34.1,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -12184,7 +12191,8 @@
           "xMax": 34.2,
           "yMin": -76.7,
           "yMax": 25.5
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13008,7 +13016,8 @@
           "xMax": 17.6,
           "yMin": -33.3,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13069,7 +13078,8 @@
           "xMax": 25.5,
           "yMin": -47.8,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13130,7 +13140,8 @@
           "xMax": 35.7,
           "yMin": -66.3,
           "yMax": 25.5
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13191,7 +13202,8 @@
           "xMax": 18.8,
           "yMin": -60.8,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13252,7 +13264,8 @@
           "xMax": 32.0,
           "yMin": -75.8,
           "yMax": 17.6
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -13313,7 +13326,8 @@
           "xMax": 41.7,
           "yMin": -94.5,
           "yMax": 25.5
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -14777,6 +14791,18 @@
           "xMax": 32.9,
           "yMin": -25.2,
           "yMax": 25.2
+        },
+        "opticalGeometryEvidence": {
+          "incomingAxis": [
+            1,
+            0,
+            0
+          ],
+          "outgoingAxis": [
+            0,
+            0,
+            1
+          ]
         }
       },
       "opticalSlots": [
@@ -15185,7 +15211,8 @@
           "xMax": 52.9,
           "yMin": -24.1,
           "yMax": 29.7
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
@@ -16210,7 +16237,8 @@
           "xMax": 31.6,
           "yMin": -31.6,
           "yMax": 17.7
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 90
       },
       "opticalSlots": [
         {
@@ -16571,7 +16599,8 @@
           "xMax": 17.7,
           "yMin": -34.3,
           "yMax": 17.7
-        }
+        },
+        "pbsDiagonalAngleLocalDeg": 45
       },
       "opticalSlots": [
         {
