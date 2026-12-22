@@ -110,7 +110,7 @@ def step_info(file):
     return dict(file=STEP_NAME, bytes=count, sha256=digest.hexdigest())
 
 
-def read(folder):
+def read(folder, *, mapping_sha256=None):
     """Read a paired package and return the native mapping for Layer."""
     root = Path(folder)
     core.check(root.is_dir() and not root.is_symlink(), "Expected a local module folder")
@@ -120,7 +120,10 @@ def read(folder):
     )
     mapping = root / MAP_NAME
     core.check(mapping.is_file() and not mapping.is_symlink(), "Expected regular JSON file")
-    req = validate(core.loads(mapping.read_text(encoding="utf-8")))
+    raw = mapping.read_bytes()
+    if mapping_sha256 is not None:
+        core.check(sha256(raw).hexdigest() == mapping_sha256, "Unexpected mapping digest")
+    req = validate(core.loads(raw.decode("utf-8")))
     core.check(
         step_info(root / STEP_NAME) == req["document"]["meta"]["step"], "STEP binding mismatch"
     )

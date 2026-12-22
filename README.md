@@ -16,6 +16,7 @@
 | `standard_kits` | 21 个原有标准光学装配姿态 | 在原模型的适用域内调用 `bench_kit` |
 | `lbtek` | 89 个 LBTEK 记录，另列 3 个未证实可互换的代理记录 | 以 LBTEK 为优先来源，按波段、类别和口径筛选 |
 | `lbtek_candidates` | 28 个另行整理的厂家候选及产品链接 | 查证候选，两项厚度冲突保留，未自动绑定任何组件 |
+| [`objectives`](#商用物镜与三压电镜架) | 471 个物镜料号，关联 455 个名义装配 | 查物镜、转接件和镜架，运行正算或读取本地模块 |
 
 这些索引存在重叠，不能相加作为库存。公开目录按字段选取，不包含实验项目源文件、私有 CAD、生产图、厂商附件或完整装配清单。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
 
@@ -56,6 +57,31 @@ hksop-library read ./module | hksop trace
 ```
 
 `read` 验证两份文件、STEP 摘要和映射结构。几何干涉、可调性和光学验收属于 Layer 的工程检查。
+
+## 商用物镜与三压电镜架
+
+[物镜索引](hksop_library/objectives.json) R1 收录截至 2026-12-22 整理的 Edmund Optics 358 个料号和 Thorlabs 113 个料号。按销售料号检索，每个结果只列一次。用 `assembly` 查看装配，用 `adapter` 和 `mount` 追查共用件。
+
+```sh
+hksop-library search RMS10X --table objectives
+hksop-library show TL_RMS10X
+hksop-library show ASM_TL_RMS10X
+hksop-library show AD_RMS_SM1
+hksop-library trace P3_MT_AM1T
+hksop-library request EO_43_904 | hksop trace
+```
+
+- 455 套装配共用 24 款转接件和 2 款镜架。镜架在麓邦 MT-AM1T（SM1）或 MT-AM2T（SM2）基础上改制后板，各配 3 个 PTP09D。R1 尚无确认能直接旋入 SM1 的物镜。
+- 403 个料号为 `reference`。另有 52 个带装配的料号需复核，16 个仅有光学算例，均为 `blocked`。具体原因见 `entries.objectives.limitations`。所有记录的 `geometry.placementAllowed` 均为 `false`。
+- 物镜和装配共用同一光学算例。镜架算三点小位移，转接件算直径余量。以上均为名义正算，不能证明装配可行、校准有效或制造放行。
+
+另有 Creator R1 完整包时，可按 ID 读取 936 组原件中的一组。路径指向含 `SHA256SUMS.txt` 的包根目录。读取时依次核对清单版本、映射摘要、模块 ID 和 STEP 绑定。单个模块目录仍使用 `hksop-library read ./module`。
+
+```sh
+hksop-library read ./objectives-r1 --id ASM_TL_RMS10X | hksop trace
+```
+
+维护时在 `parts` 中每个料号写一行，按 ID 引用 `adapters` 与 `mounts`。`objectives.index()` 将其展开为 `HKSOP-Library/1` 记录。裸件 `layout` 与装配 `kit_layout` 依次为 X、Y 跨度、光高、端口 X 偏移（均为 mm）和 X 传播符号，输入输出共用基准。`mappings_sha256` 取清单中以 `/mapping.json` 结尾的原始行，按字节排序，每行补一个 LF 后合并计算 SHA-256。
 
 ## 四个项目怎样分工
 

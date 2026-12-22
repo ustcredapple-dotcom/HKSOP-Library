@@ -4,7 +4,7 @@ import argparse
 
 from hksop_language import core
 
-from hksop_library import directory, module
+from hksop_library import directory, module, objectives
 
 
 def main():
@@ -13,7 +13,7 @@ def main():
     actions.add_parser("summary")
     p = actions.add_parser("search")
     p.add_argument("term", nargs="?", default="")
-    p.add_argument("--table", choices=directory.TABLES)
+    p.add_argument("--table", choices=(*directory.TABLES, "objectives"))
     p.add_argument("--field", help="Ideal models declaring a field, for example tg")
     for name in ("show", "trace", "solve", "request", "route"):
         p = actions.add_parser(name)
@@ -22,7 +22,9 @@ def main():
             p.add_argument("--for-action", choices=["trace", "solve"], default="trace")
         if name == "route":
             p.add_argument("incident", help="Signed cardinal direction, e.g. +X or +Y")
-    actions.add_parser("read").add_argument("folder")
+    p = actions.add_parser("read")
+    p.add_argument("folder")
+    p.add_argument("--id", help="Read this ID from a separately supplied R1 objective pack")
     args = parser.parse_args()
     try:
         if args.action == "summary":
@@ -34,7 +36,11 @@ def main():
         elif args.action == "request":
             report = directory.request(args.id, args.for_action)
         elif args.action == "read":
-            report = module.read(args.folder)
+            report = (
+                module.read(args.folder)
+                if args.id is None
+                else objectives.read(args.folder, args.id)
+            )
         elif args.action == "route":
             report = directory.route(args.id, args.incident)
         else:

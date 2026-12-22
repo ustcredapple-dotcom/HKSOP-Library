@@ -6,7 +6,7 @@ from importlib.resources import files
 
 from hksop_language import api, core
 
-from hksop_library import catalog, models
+from hksop_library import catalog, models, objectives
 
 TABLES = ("records", "components", "kits", "boards")
 
@@ -19,6 +19,7 @@ def _data(name):
 def summary():
     direct = catalog.catalog()
     return {
+        "objectives": objectives.summary(),
         "directory": {k: len(_data("directory")[k]) for k in TABLES},
         "kit_tiers": {
             str(i): sum(x.get("tier") == i for x in _data("directory")["kits"].values())
@@ -48,6 +49,9 @@ def _inputs_and_outputs(d):
 
 def search(term="", *, table=None, field=None):
     """Match names and filter ideal models by actual input/output field names."""
+    if table == "objectives":
+        core.check(field is None, "--field filters ideal models only")
+        return list(objectives.search(term))
     if table is not None:
         core.check(table in TABLES, "Unknown directory section")
     if field is not None:
@@ -64,12 +68,16 @@ def search(term="", *, table=None, field=None):
             if field and field not in data.get("ideal", {}).get("fields", ()):
                 continue
             matches.append(data)
+    if table is None and term and field is None:
+        matches.extend(objectives.search(term))
     return deepcopy(matches)
 
 
 def lookup(name):
     """Preserve distinct index entries when the same ID occurs in several lists."""
     data = {k: _data("directory")[k][name] for k in TABLES if name in _data("directory")[k]}
+    if item := objectives.lookup(name):
+        data["objectives"] = item
     if item := catalog.lookup(name):
         data["selection"] = item
     for key, table in (
@@ -100,6 +108,8 @@ def request(name, action="trace"):
         doc = _data("ideal")[name]
     elif name in _data("teaching"):
         doc = _data("teaching")[name][action]
+    elif action == "trace":
+        doc = objectives.example(name)
     else:
         raise core.Unknown("This directory entry has no public example")
     ids = ["bench@1"] if any(m["op"].startswith("bench_") for m in doc["maps"].values()) else []
