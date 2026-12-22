@@ -2,7 +2,7 @@
 
 **按 ID 找器件，按端口找能力，按证据决定能否用于设计。** 日常摆放以完整模块为单位。例如光高 62.5 mm 和 75 mm 的两个装配版本应保留各自的几何、映射和版本。镜片提供光学性质，镜架提供可调范围，执行器提供控制能力。
 
-[公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md)
+[公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md) · [可调器件与回装](docs/mounts.zh-CN.md)
 
 ## 先找到对应的证据
 
@@ -35,6 +35,7 @@
 python3 -m pip install .
 hksop-library summary
 hksop-library search 电动反射镜 --table kits
+hksop-library mount-blocks
 hksop-library search --field tg
 hksop-library trace ideal-delay
 hksop-library show motor-1-45-flip-3dp-r1

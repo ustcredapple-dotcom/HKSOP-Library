@@ -6,6 +6,7 @@ from pathlib import Path
 
 from hksop_language import api, core
 
+from hksop_library import mounts
 from hksop_library.models import MODELS
 
 FORMAT = "HKSOP-Module/1"
@@ -43,6 +44,9 @@ def validate_layout(doc, layout):
     for port in ports.values():
         core.keys(port, "offset_mm direction")
         inside(port["offset_mm"])
+        if mounts.is_mount(doc.get("meta", {})):
+            mounts.direction(port["direction"])
+            continue
         x, y = _pair(port["direction"])
         core.check(x * x + y * y == 1, "Expected a unit propagation direction")
     holes = layout.get("holes_mm", [])
@@ -85,6 +89,8 @@ def validate(request):
         meta.get("manufacturing_released") is False, "No manufacturing release via this contract"
     )
     validate_layout(doc, meta["layout"])
+    if mounts.is_mount(meta):
+        mounts.validate(request)
     api.run("compile", doc, models=[MODELS[k] for k in selected])
     return request
 

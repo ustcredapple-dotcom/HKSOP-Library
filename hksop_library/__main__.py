@@ -4,13 +4,14 @@ import argparse
 
 from hksop_language import core
 
-from hksop_library import directory, module, objectives
+from hksop_library import directory, module, mounts, objectives
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
     actions.add_parser("summary")
+    actions.add_parser("mount-blocks", help="Nominal Creator block interfaces and travel")
     p = actions.add_parser("search")
     p.add_argument("term", nargs="?", default="")
     p.add_argument("--table", choices=(*directory.TABLES, "objectives"))
@@ -27,7 +28,9 @@ def main():
     p.add_argument("--id", help="Read this ID from a separately supplied R1 objective pack")
     args = parser.parse_args()
     try:
-        if args.action == "summary":
+        if args.action == "mount-blocks":
+            report = mounts.catalog()
+        elif args.action == "summary":
             report = directory.summary()
         elif args.action == "show":
             report = directory.lookup(args.id)
