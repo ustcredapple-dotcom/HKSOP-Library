@@ -314,6 +314,15 @@ def _plan(w, s):
     selected = _specified(w)
     active = set(w["axes"]) | set(selected) | {k for k, v in s.items() if v or w["reserve"].get(k)}
     _require(w["kind"] == "mirror", "Original S5 presets require a registered reflecting payload")
+    # A physical blank cannot pass an ellipse larger than its outer diameter.
+    # A smaller footprint still needs the actual clear-aperture check.
+    incident = mounts.direction(w["incident"])
+    reflected = mounts.direction(w["outgoing"])
+    cosine = dist(incident, reflected) / 2
+    _require(
+        float(w["radius_mm"]) <= 12.7 * cosine + 1e-8,
+        "Projected ray envelope exceeds the original mirror",
+    )
     _require(not w["live"], "Original controls are unloaded manual presets")
     _require(not w["stock_only"], "These review mechanisms are not approved stock assemblies")
     _require(active, "No preset requested. Retain a compatible standard kit")

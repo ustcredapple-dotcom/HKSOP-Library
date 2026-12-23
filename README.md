@@ -4,6 +4,8 @@
 
 [公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md) · [可调器件与回装](docs/mounts.zh-CN.md)
 
+Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接合同)。标准件不能满足时，先按原 LX7、AI21、L50 组合求解。回执必须覆盖全部工位，保留未完成的设计与受阻的实模。
+
 ## 先找到对应的证据
 
 | 入口 | 本次公开范围 | 可用于 |
