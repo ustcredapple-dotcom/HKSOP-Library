@@ -370,6 +370,18 @@
         "threadEndMm": 4,
         "flangeDiameterMm": 4,
         "flangeThicknessMm": 1
+      },
+      "stockName": "H2D1-L",
+      "oneInchDrive": {
+        "originalAxis": "low",
+        "quantity": 1,
+        "process": "custom_machining",
+        "drawing": {
+          "revision": "2026-10-07 R2",
+          "material": "316L",
+          "finish": "退磁、钝化"
+        },
+        "asBuiltMaterial": "unknown"
       }
     },
     "custom-motor-ms2-a-r3-thru": {
@@ -968,6 +980,18 @@
         "threadEndMm": 4,
         "flangeDiameterMm": 4,
         "flangeThicknessMm": 1
+      },
+      "stockName": "M3toH2-11",
+      "oneInchDrive": {
+        "originalAxis": "high",
+        "quantity": 1,
+        "process": "custom_machining",
+        "drawing": {
+          "revision": "2026-09-24 REV B",
+          "material": "6061",
+          "finish": "黑色阳极氧化"
+        },
+        "asBuiltMaterial": "unknown"
       }
     },
     "mpbs24-532": {
@@ -2396,7 +2420,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 180,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-louc1-dr-motor-45": {
@@ -2425,7 +2459,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 180,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "LOUC1-LL": {
@@ -2494,7 +2538,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 0,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-louc1-ll-motor-45": {
@@ -2523,7 +2577,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 0,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-louc1-ll-motor-front-0": {
@@ -2550,7 +2614,17 @@
           "short": 11
         },
         "lowRailOffsetMm": 2.711689,
-        "supportId": "llf1-uma1-r1"
+        "supportId": "llf1-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-louc1-ll-motor-front-45": {
@@ -2577,7 +2651,17 @@
           "short": 11
         },
         "lowRailOffsetMm": 2.711689,
-        "supportId": "llf1-uma1-r1"
+        "supportId": "llf1-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-mt-am1s5-0": {
@@ -2651,7 +2735,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-mt-am1s5-h2-45": {
@@ -2677,7 +2771,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-mt-am1s5-h2-flip-0": {
@@ -2703,7 +2807,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r10-mt-am1s5-h2-flip-45": {
@@ -2729,7 +2843,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       }
     },
     "uma1-r8-mt-flf1s-dm10-h625-0": {
@@ -2950,6 +3074,57 @@
         "holderId": "LOUC1-LL",
         "boardId": "UMA1-R10"
       }
+    },
+    "hiwonder-hx-30hm": {
+      "name": "幻尔 HX-30HM 磁编码串行总线舵机",
+      "kind": "standard",
+      "brand": "Hiwonder",
+      "model": "HX-30HM",
+      "manufacturerSku": "21100237",
+      "role": "bus_servo",
+      "evidence": "purchase_and_bus_test",
+      "manufacturerSpecs": {
+        "encoderBits": 12,
+        "connector": "5264-3P",
+        "operatingVoltageV": [
+          9,
+          12.6
+        ],
+        "factoryBaud": 1000000,
+        "positionFeedback": true,
+        "stallCurrentA": 3
+      },
+      "testedControllerId": "hiwonder-buslinker-v3",
+      "type": "part",
+      "revision": "R1"
+    },
+    "hiwonder-buslinker-v3": {
+      "name": "幻尔 BusLinker V3.0 舵机控制板（串行总线调试板）",
+      "kind": "standard",
+      "brand": "Hiwonder",
+      "model": "BusLinker V3.0",
+      "manufacturerSku": "21090270",
+      "role": "bus_interface",
+      "evidence": "bus_test_and_board_identification",
+      "manufacturerSpecs": {
+        "interfaces": [
+          "USB",
+          "UART",
+          "single_wire_TTL"
+        ],
+        "boardInputVoltageV": [
+          5,
+          14
+        ],
+        "maxBaud": 1000000
+      },
+      "testedServoId": "hiwonder-hx-30hm",
+      "allocation": "per_bus",
+      "testedBaud": 1000000,
+      "uniqueIdsPerBus": true,
+      "validatedCapacity": "unknown",
+      "type": "part",
+      "revision": "R1"
     }
   },
   "components": {
@@ -3124,6 +3299,18 @@
         "threadEndMm": 4,
         "flangeDiameterMm": 4,
         "flangeThicknessMm": 1
+      },
+      "stockName": "M3toH2-11",
+      "oneInchDrive": {
+        "originalAxis": "high",
+        "quantity": 1,
+        "process": "custom_machining",
+        "drawing": {
+          "revision": "2026-09-24 REV B",
+          "material": "6061",
+          "finish": "黑色阳极氧化"
+        },
+        "asBuiltMaterial": "unknown"
       }
     },
     "laser-308nm": {
@@ -4223,6 +4410,18 @@
         "threadEndMm": 4,
         "flangeDiameterMm": 4,
         "flangeThicknessMm": 1
+      },
+      "stockName": "H2D1-L",
+      "oneInchDrive": {
+        "originalAxis": "low",
+        "quantity": 1,
+        "process": "custom_machining",
+        "drawing": {
+          "revision": "2026-10-07 R2",
+          "material": "316L",
+          "finish": "退磁、钝化"
+        },
+        "asBuiltMaterial": "unknown"
       }
     },
     "custom-motor-h2d2-b-r2": {
@@ -5758,6 +5957,53 @@
       "name": "工术 LOUC1-LL 前置双电机一体支架 · UMA1-R10",
       "kind": "custom",
       "model": "LLF1-UMA1-R1"
+    },
+    "hiwonder-hx-30hm": {
+      "name": "幻尔 HX-30HM 磁编码串行总线舵机",
+      "kind": "standard",
+      "brand": "Hiwonder",
+      "model": "HX-30HM",
+      "manufacturerSku": "21100237",
+      "role": "bus_servo",
+      "evidence": "purchase_and_bus_test",
+      "manufacturerSpecs": {
+        "encoderBits": 12,
+        "connector": "5264-3P",
+        "operatingVoltageV": [
+          9,
+          12.6
+        ],
+        "factoryBaud": 1000000,
+        "positionFeedback": true,
+        "stallCurrentA": 3
+      },
+      "testedControllerId": "hiwonder-buslinker-v3"
+    },
+    "hiwonder-buslinker-v3": {
+      "name": "幻尔 BusLinker V3.0 舵机控制板（串行总线调试板）",
+      "kind": "standard",
+      "brand": "Hiwonder",
+      "model": "BusLinker V3.0",
+      "manufacturerSku": "21090270",
+      "role": "bus_interface",
+      "evidence": "bus_test_and_board_identification",
+      "manufacturerSpecs": {
+        "interfaces": [
+          "USB",
+          "UART",
+          "single_wire_TTL"
+        ],
+        "boardInputVoltageV": [
+          5,
+          14
+        ],
+        "maxBaud": 1000000
+      },
+      "testedServoId": "hiwonder-hx-30hm",
+      "allocation": "per_bus",
+      "testedBaud": 1000000,
+      "uniqueIdsPerBus": true,
+      "validatedCapacity": "unknown"
     }
   },
   "kits": {
@@ -20111,7 +20357,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 180,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20200,7 +20456,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 180,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20446,7 +20712,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 0,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20536,7 +20812,17 @@
         "lowRailOffsetMm": 2.711689,
         "bridgeId": "ks1-m01-h2d1-r1",
         "bridgeYawDeg": 0,
-        "supportId": "ks1-m02-uma1-r1"
+        "supportId": "ks1-m02-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20629,7 +20915,17 @@
           "short": 11
         },
         "lowRailOffsetMm": 2.711689,
-        "supportId": "llf1-uma1-r1"
+        "supportId": "llf1-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20718,7 +21014,17 @@
           "short": 11
         },
         "lowRailOffsetMm": 2.711689,
-        "supportId": "llf1-uma1-r1"
+        "supportId": "llf1-uma1-r1",
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "openSurfaces": true,
       "referenceCenterUVmm": [
@@ -20953,7 +21259,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "frontOffsetMm": 0.2
     },
@@ -21034,7 +21350,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "frontOffsetMm": 0.2
     },
@@ -21116,7 +21442,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "frontOffsetMm": 0.2
     },
@@ -21198,7 +21534,17 @@
           "long": 46.731689,
           "short": 11
         },
-        "lowRailOffsetMm": 0
+        "lowRailOffsetMm": 0,
+        "motorDrive": {
+          "motorId": "hiwonder-hx-30hm",
+          "motorCount": 2,
+          "controllerId": "hiwonder-buslinker-v3",
+          "controllerAllocation": "per_bus",
+          "selectionBasis": "design_confirmed",
+          "motorBracketProcess": "3d_printing",
+          "loadedValidation": "unknown",
+          "opticalCalibration": "unknown"
+        }
       },
       "frontOffsetMm": 0.2
     },

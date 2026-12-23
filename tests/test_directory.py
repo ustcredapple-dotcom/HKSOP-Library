@@ -13,7 +13,7 @@ MIRROR = "motor-1-45-flip-3dp-r1"
 class Directory(unittest.TestCase):
     def test_indices_do_not_become_inventory(self):
         stats = directory.summary()
-        self.assertEqual(stats["directory"], dict(boards=33, components=560, records=298, kits=352))
+        self.assertEqual(stats["directory"], dict(boards=33, components=562, records=300, kits=352))
         self.assertEqual(stats["kit_tiers"], {"1": 144, "2": 75})
         self.assertEqual(stats["selection_lbtek"], 89)
         self.assertEqual(stats["selection_skus"], 92)

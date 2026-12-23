@@ -10,8 +10,8 @@ Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接�
 
 | 入口 | 本次公开范围 | 可用于 |
 | --- | --- | --- |
-| `records` | 298 条整理记录，含 23 个理想模型 | 检索名称、型号与版本 |
-| `components`、`kits`、`boards` | 560 条零件、352 条组件、33 条板件目录 | 查 ID 和类别，部分含名义光高和驱动类型 |
+| `records` | 300 条整理记录，含 23 个理想模型 | 检索名称、型号与版本 |
+| `components`、`kits`、`boards` | 562 条零件、352 条组件、33 条板件目录 | 查 ID 和类别，部分含名义光高和驱动类型 |
 | `kits.tier` | 主选 144，备选 75 | 布局候选筛选 |
 | `teaching` | 183 个可回放的局部算例，覆盖全部 144 个主选 ID 和部分备选、历史 ID | 检验端口、单位和正反算，不能代替逐件标定 |
 | `ideal` | 23 个理想模型 | 估算光程、群延迟、偏振、光斑等 |
@@ -33,7 +33,15 @@ hksop-library mirror --model LL --motor-position front --surface-deg 45
 hksop-library mirror --role dichroic --diameter-mm 25.4 --thickness-mm 3.2
 ```
 
-一英寸电动镜架每套用一根 H2D1-L 和一根 11 mm M3 转 H2 短杆。工术换杆时搭配台阶支架。参见[杆件、支架和光面基准](docs/mirror-mounts.zh-CN.md)。旧 ID 仍可用 `show` 查阅，批量检索旧版时使用 `search --include-legacy`。
+一英寸电动镜架每套用一根 H2D1-L 和一根 M3toH2-11。工术换杆时搭配台阶支架。参见[杆件、支架和光面基准](docs/mirror-mounts.zh-CN.md)。旧 ID 仍可用 `show` 查阅，批量检索旧版时使用 `search --include-legacy`。
+
+五种一英寸电动构型均选用两台 **Hiwonder HX-30HM**，每条独立总线配一块 **BusLinker V3.0**。UMA1-R10 是机械安装板。用 `mount.motorDrive` 查选型和验收状态，按[电机、控制板与制作记录](docs/mirror-drive.zh-CN.md)核对打印支架、自加工驱动杆和接线。
+
+```sh
+hksop-library show uma1-r10-mt-am1s5-h2-45
+hksop-library show hiwonder-hx-30hm
+hksop-library show hiwonder-buslinker-v3
+```
 
 ## 先查安装基准
 
