@@ -1,17 +1,18 @@
 """Search a public directory, replay a teaching model, or check a local module."""
 
 import argparse
+from pathlib import Path
 
 from hksop_language import core
 
-from hksop_library import directory, module, mounts, objectives
+from hksop_library import directory, module, mounts, objectives, review
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
     actions.add_parser("summary")
-    actions.add_parser("mount-blocks", help="Nominal Creator block interfaces and travel")
+    actions.add_parser("mount-blocks", help="Registered original control interfaces and travel")
     p = actions.add_parser("search")
     p.add_argument("term", nargs="?", default="")
     p.add_argument("--table", choices=(*directory.TABLES, "objectives"))
@@ -39,11 +40,12 @@ def main():
         elif args.action == "request":
             report = directory.request(args.id, args.for_action)
         elif args.action == "read":
-            report = (
-                module.read(args.folder)
-                if args.id is None
-                else objectives.read(args.folder, args.id)
-            )
+            if args.id is not None:
+                report = objectives.read(args.folder, args.id)
+            elif (Path(args.folder) / review.REPORT).exists():
+                report = review.read(args.folder)
+            else:
+                report = module.read(args.folder)
         elif args.action == "route":
             report = directory.route(args.id, args.incident)
         else:

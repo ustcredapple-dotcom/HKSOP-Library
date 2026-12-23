@@ -1,9 +1,7 @@
-"""Portable interface between a reserved Layer station and a Creator-built mount.
+"""Mount geometry and direction math shared by Library, Creator and Layer.
 
-All coordinates use the board frame in mm. The two carriages move along board
-X and Y. Yaw is about +Z. Pitch is about the yawed horizontal tangent. Both
-pivots pass through the mirror front centre, so they never silently translate
-the optical datum. No CAD import or trusted executable code in a request.
+New plans use the registered controls. The v1 parametric construction is retained
+only to validate old paired modules. It is never a fallback for a missing asset.
 """
 
 import hashlib
@@ -20,8 +18,8 @@ WISH = "HKSOP-MountWish/1"
 MOUNT = "HKSOP-Mount/1"
 EPS = 1e-8
 TRANSMISSION = {"lens", "hwp", "qwp", "window", "filter"}
-# New, nominal, manual preset parts. Never aliases of a supplier or a lab kit.
-BLOCKS = {
+# Retained exclusively for validating archived v1 packages.
+LEGACY_BLOCKS = {
     "x": dict(id="SlideX7", unit="mm", limit=7, height_mm=8, bottom="Deck", top="Deck"),
     "y": dict(id="SlideY7", unit="mm", limit=7, height_mm=8, bottom="Deck", top="Deck"),
     "yaw": dict(id="Turn10", unit="deg", limit=10, height_mm=12, bottom="Deck", top="RotatedDeck"),
@@ -164,17 +162,18 @@ def demand(wish):
         wish,
         "format station project_sha256 reference kind anchor_mm target_mm normal_az_deg "
         "incident outgoing radius_mm axes live stock_only reserve",
-        "blocks board_hole_diameter_mm",
+        "blocks board_hole_diameter_mm board_pitch_mm board_origin_mm",
     )
     core.check(
-        wish["format"] == WISH and re.fullmatch("[0-9a-f]{64}", wish["project_sha256"]),
+        wish["format"] in (WISH, "HKSOP-MountWish/2")
+        and re.fullmatch("[0-9a-f]{64}", wish["project_sha256"]),
         "Expected a project-bound mount wish",
     )
     for k in ("station", "reference", "kind"):
         core.label(wish[k])
     for k in ("live", "stock_only"):
         core.check(type(wish[k]) is bool, f"Expected boolean {k}")
-    core.check(core.ids(wish["axes"]) <= BLOCKS.keys(), "Unknown required axis")
+    core.check(core.ids(wish["axes"]) <= {"x", "y", "yaw", "pitch"}, "Unknown required axis")
     core.keys(wish["reserve"], "", "x y yaw pitch")
     core.keys(wish.get("blocks", {}), "", "x y yaw pitch")
     for sku in wish.get("blocks", {}).values():
@@ -213,10 +212,10 @@ def demand(wish):
     )
 
 
-def catalog():
+def legacy_catalog():
     return dict(
         format="HKSOP-MountBlocks/1",
-        blocks=deepcopy(BLOCKS),
+        blocks=deepcopy(LEGACY_BLOCKS),
         revision="1",
         scope="Creator parametric candidates, not registered hardware",
         live=False,
@@ -239,10 +238,11 @@ def _element(key, base, top, height, **kw):
     return dict(id=key, revision="1", bottom=base, top=top, height_mm=height, **kw)
 
 
-def solve(wish):
+def legacy_solve(wish):
     """Select compatible blocks, verify remaining travel and independently trace the face."""
     w = exact(wish)
-    if w.get("format") == WISH and "missing" in w:
+    core.check(w.get("format") == WISH, "Legacy replay requires an archived v1 wish")
+    if "missing" in w:
         return dict(state="unknown", reason=core.label(w["missing"]), manufacturing_released=False)
     try:
         settings = demand(w)
@@ -262,10 +262,10 @@ def solve(wish):
     for axis, sku in w.get("blocks", {}).items():
         if sku in _blocked():
             problems.append(f"{sku} is blocked in Library")
-        elif sku != BLOCKS[axis]["id"]:
+        elif sku != LEGACY_BLOCKS[axis]["id"]:
             problems.append(f"No compatible {axis} interface for {sku}")
     active = {}
-    for axis, item in BLOCKS.items():
+    for axis, item in LEGACY_BLOCKS.items():
         value = settings[axis]
         reserve = w["reserve"].get(axis, 0)
         if axis not in needs and not value and not reserve:
@@ -312,7 +312,7 @@ def solve(wish):
             state="unknown", settings=settings, issues=problems, manufacturing_released=False
         )
     # Read the angle back from linear nut travel, not the demanded angle.
-    actual = dict.fromkeys(BLOCKS, 0.0)
+    actual = dict.fromkeys(LEGACY_BLOCKS, 0.0)
     for key, item in active.items():
         travel = float(item["drive"]["feed_mm"])
         actual[key] = (
@@ -362,10 +362,10 @@ def solve(wish):
     )
 
 
-def recipe(wish):
+def legacy_recipe(wish):
     """Produce a direction-cosine mapping at the installed reflective surface, in board axes."""
     w = exact(wish)
-    s = solve(w)
+    s = legacy_solve(w)
     if s["state"] != "candidate":
         raise core.Unknown("; ".join(s.get("issues", [])) or s["reason"])
     normal = s["normal"]
@@ -411,7 +411,7 @@ def validate(request):
     core.keys(meta, "mount layout module step manufacturing_released")
     payload = meta["mount"]
     core.keys(payload, "format wish wish_sha256 solution")
-    canonical = recipe(payload["wish"])
+    canonical = legacy_recipe(payload["wish"])
     info = meta.pop("module")
     meta.pop("step")
     core.check(
@@ -430,3 +430,15 @@ def validate(request):
         "Mount setting, identity or transfer mismatch",
     )
     return payload
+
+
+def solve(wish):
+    from hksop_library import controls
+
+    return controls.solve(wish)
+
+
+def catalog():
+    from hksop_library import controls
+
+    return controls.catalog()

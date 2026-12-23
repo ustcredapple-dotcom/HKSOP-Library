@@ -29,6 +29,10 @@
 - `collisionBoundsMm` 给出向外取到 0.1 mm 的静态矩形，适合早期排除冲突。实际外形、运动范围、工具与光束净空另验。`opticalSlots` 只保留几何选配信息。镜架、所装光学件和实测标定各自有独立证据。
 - 已登记板型有明确 `pitchMm` 和 `edgeOffsetMm` 时保留这两项。真实板的缺孔、沉孔和禁用区仍需读对应版本的完整孔表。此公开目录不分发原始 CAD、投影、生产图或实验装配表。
 
+## 原件微调
+
+`hksop-library mount-blocks` 列出 [8 种原有调节机构](docs/mounts.zh-CN.md)。按原库型号、修订、接口和 STEP 校验值选择。`hksop-library read` 可以复核工位的两文件评审包。回读成功不解除装配限制。
+
 ## 从端口到算例
 
 ```sh

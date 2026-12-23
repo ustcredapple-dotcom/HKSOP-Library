@@ -1,0 +1,794 @@
+{
+  "format": "HKSOP-OriginalControls/1",
+  "parts": {
+    "LX7-R0": {
+      "record_id": "lx7-r0",
+      "axis": "translation",
+      "mode": "continuous",
+      "mount": "post",
+      "range": [
+        0,
+        7
+      ],
+      "step": null,
+      "bases": [
+        "H12.5-B4-R3"
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": null
+    },
+    "AI21-C-R0": {
+      "record_id": "ai21c-r0",
+      "axis": "yaw",
+      "mode": "continuous",
+      "mount": "post",
+      "range": [
+        -10,
+        10
+      ],
+      "step": null,
+      "bases": [
+        "H12.5-B4-R3",
+        "H25-B6-R2"
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": null,
+      "reference_heights_mm": {
+        "H12.5-B4-R3": {
+          "$q": [
+            125,
+            2
+          ]
+        },
+        "H25-B6-R2": 75
+      }
+    },
+    "AI21-D-R0": {
+      "record_id": "ai21d-r0",
+      "axis": "yaw",
+      "mode": "continuous",
+      "mount": "board",
+      "range": [
+        -10,
+        10
+      ],
+      "step": null,
+      "bases": [
+        "M6-grid-25"
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": null,
+      "reference_heights_mm": {
+        "M6-grid-25": 50
+      }
+    },
+    "AI21-R2-M1": {
+      "record_id": "ai21-angle-index-r1",
+      "axis": "yaw",
+      "mode": "indexed",
+      "mount": "post",
+      "range": [
+        -10,
+        10
+      ],
+      "step": 1,
+      "bases": [
+        "H12.5-B4-R3",
+        "H25-B6-R2"
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": null,
+      "reference_heights_mm": {
+        "H12.5-B4-R3": {
+          "$q": [
+            125,
+            2
+          ]
+        },
+        "H25-B6-R2": 75
+      },
+      "settings": {
+        "-10": [
+          0,
+          1
+        ],
+        "-9": [
+          1,
+          2
+        ],
+        "-8": [
+          2,
+          3
+        ],
+        "-7": [
+          3,
+          4
+        ],
+        "-6": [
+          4,
+          5
+        ],
+        "-5": [
+          -5,
+          -5
+        ],
+        "-4": [
+          -4,
+          -4
+        ],
+        "-3": [
+          -3,
+          -3
+        ],
+        "-2": [
+          -2,
+          -2
+        ],
+        "-1": [
+          -1,
+          -1
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          2,
+          2
+        ],
+        "3": [
+          3,
+          3
+        ],
+        "4": [
+          4,
+          4
+        ],
+        "5": [
+          5,
+          5
+        ],
+        "6": [
+          -4,
+          -5
+        ],
+        "7": [
+          -3,
+          -4
+        ],
+        "8": [
+          -2,
+          -3
+        ],
+        "9": [
+          -1,
+          -2
+        ],
+        "10": [
+          0,
+          -1
+        ]
+      }
+    },
+    "L50-AI21C-S5-R1": {
+      "record_id": "l50-ai21c-s5-r1",
+      "axis": "pitch",
+      "mode": "continuous",
+      "mount": "side",
+      "range": [
+        -10,
+        10
+      ],
+      "step": null,
+      "bases": [
+        "H12.5-B4-R3"
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": null,
+      "height_mm": {
+        "$q": [
+          125,
+          2
+        ]
+      },
+      "pivot_mm": [
+        0,
+        0,
+        {
+          "$q": [
+            125,
+            2
+          ]
+        }
+      ],
+      "axis_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    "AI21-D-R1": {
+      "record_id": "ai21d-r1",
+      "axis": "yaw",
+      "mode": "continuous",
+      "mount": "board",
+      "range": [
+        {
+          "$q": [
+            -45,
+            2
+          ]
+        },
+        {
+          "$q": [
+            45,
+            2
+          ]
+        }
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": 50,
+      "bases": [
+        "M6-grid-25"
+      ],
+      "reference_heights_mm": {
+        "M6-grid-25": 50
+      }
+    },
+    "AI21-C-R1": {
+      "record_id": "ai21c-r1",
+      "axis": "yaw",
+      "mode": "continuous",
+      "mount": "post",
+      "range": [
+        {
+          "$q": [
+            -45,
+            2
+          ]
+        },
+        {
+          "$q": [
+            45,
+            2
+          ]
+        }
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": {
+        "$q": [
+          25,
+          2
+        ]
+      },
+      "height_mm": null,
+      "bases": [
+        "H12.5-B4-R3",
+        "H25-B6-R2"
+      ],
+      "reference_heights_mm": {
+        "H12.5-B4-R3": {
+          "$q": [
+            125,
+            2
+          ]
+        },
+        "H25-B6-R2": 75
+      }
+    },
+    "L50-UP-C-R1": {
+      "record_id": "l50-up-ai21c-r1",
+      "axis": "pitch",
+      "mode": "continuous",
+      "mount": "side",
+      "range": [
+        {
+          "$q": [
+            -45,
+            2
+          ]
+        },
+        {
+          "$q": [
+            45,
+            2
+          ]
+        }
+      ],
+      "top": "UMA1-R10-S5",
+      "stack_mm": null,
+      "height_mm": {
+        "$q": [
+          125,
+          2
+        ]
+      },
+      "bases": [
+        "L50-R0"
+      ],
+      "reference_heights_mm": {
+        "L50-R0": {
+          "$q": [
+            125,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "records": {
+    "lx7-r0": {
+      "revision": "R0",
+      "status": "review",
+      "definition_sha256": "86f94e5db98705bf6ae4c203929063dca6100e5bb75fb0cc316c131cfcabfabe",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "25a96403be04208b5a1fbb7bac4b33f9cd3747409ffe77f4d2237d6d0d6b532a",
+          "bytes": 673738,
+          "extension": "step"
+        },
+        "forward": {
+          "role": "reference",
+          "sha256": "e201621f9179c2c6872571102d4abf51c04f28e69cf316a75302841849dc5436",
+          "bytes": 16220717,
+          "extension": "step"
+        },
+        "reverse": {
+          "role": "reference",
+          "sha256": "f52dad2a0bb740ec48fb604d821755569101f0e1f17de55bbee33b13570ab183",
+          "bytes": 16220994,
+          "extension": "step"
+        }
+      },
+      "requires": [
+        "custom-lx7-l-r0",
+        "custom-lx7-u-r0"
+      ]
+    },
+    "custom-lx7-l-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "c0e28eb6b38a9e6bc752a46bd1d803467cf4d9b58599bc214f9b4da5c772a8c4",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "ca2daf5deb7e14e40c2ae179ee884d695c683d8bf0cf9a5b6be348d896bcf5b5",
+          "bytes": 245896,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "custom-lx7-u-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "3aad2721cdb3cee8959d243db2eefdc724b1ab6c0540d90d233f4d079a6f1a0e",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "8707c7616460ce50db5bcd718f1fe6ef1e6026903d8233bb1c3b2f55c8075819",
+          "bytes": 220262,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "ai21c-r0": {
+      "revision": "R0",
+      "status": "review",
+      "definition_sha256": "ae107755fdd6df25397f75c75d268241f5884c269ec55696716bf5eb74fc2565",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "c839da6d09ca74282976b3f00e080cf989b4a55a924c09aca12642243f1659ca",
+          "bytes": 132309,
+          "extension": "step"
+        },
+        "mounted": {
+          "role": "reference",
+          "sha256": "3f69abfc5ab0770518ab0b73268e56edb0b92b4d094973374394d21875dc248b",
+          "bytes": 15626324,
+          "extension": "step"
+        }
+      },
+      "requires": [
+        "custom-ai21c-l-r0",
+        "custom-ai21c-u-r0"
+      ]
+    },
+    "custom-ai21c-l-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "049e4a2d1250b1db551f926b8812002d2daa141b989783987378ad1f029bb8cf",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "6c5dc970034335f75261707c8f18a6d764574bf321ed7951fdb3863f97d10097",
+          "bytes": 31762,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "custom-ai21c-u-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "8d40268cb90f471cb2826c752e33b262b27872eb372e8d77a240cfdcfe4482aa",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "3a09867d5fe2c487ed660326c974579a705aa92ccf529ee886ed95db3e4d8007",
+          "bytes": 95783,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "ai21d-r0": {
+      "revision": "R0",
+      "status": "review",
+      "definition_sha256": "19bd56afe8ec4e38289b627fe07e4f541b66678af9bad6cf225b7168fff70329",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "5f12d16c294923ec4814f31041588d071605eefc980cd88666122f06bb4cb53e",
+          "bytes": 348355,
+          "extension": "step"
+        },
+        "mounted": {
+          "role": "reference",
+          "sha256": "a6ce02a3c3941fa4db36df5b6de45f41fa6187ee49c369e46a202d7a6614a415",
+          "bytes": 11072350,
+          "extension": "step"
+        }
+      },
+      "requires": [
+        "custom-ai21d-l-r0",
+        "custom-ai21d-u-r0"
+      ]
+    },
+    "custom-ai21d-l-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "f7a0c6c1aaeee8f57ab539a8b038fe10c6304358113837b0db3c627f703ab4c2",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "a9733607a1ac408abfe47ec21cc84f0a4d4365f0b0a492b53cfb74ea43b3c3d7",
+          "bytes": 113065,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "custom-ai21d-u-r0": {
+      "revision": "R0",
+      "status": "reference",
+      "definition_sha256": "2ab0b15dbe3dff8e85e5cbbcea3f7707a3f5172e06a88b630f157900aeec8c6d",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "963865b510989ea7562564c45199632ff91a59967ef20a547de6f62690744523",
+          "bytes": 229075,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "ai21-angle-index-r1": {
+      "revision": "R2-M1",
+      "status": "review",
+      "definition_sha256": "bdd05bbe18a499df3032e3e25cfb797634f19391fa108fae9bcd47b7ba495eb1",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "a511335dfc7db3355b7b960a578088e3ac22e8c753f00955e23e86753ad60de0",
+          "extension": "step",
+          "bytes": 193353
+        }
+      },
+      "requires": [
+        "custom-ai21-l-r1",
+        "custom-ai21-u-r1",
+        "hardware-ai21-d1p5x10",
+        "metric-m1-post-pin-d2x8",
+        "metric-m1-post-m4x14",
+        "hardware-ai21-m4x30"
+      ]
+    },
+    "custom-ai21-l-r1": {
+      "revision": "R2-M1",
+      "status": "review",
+      "definition_sha256": "c3cecd1bcc933037f1a895da813baa4880d65db08c0d2f20f02777373fefe54c",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "9947b6e0095e0b97658936ae5b36b305b8db07298373d3a4920796c6bae2f19b",
+          "extension": "step",
+          "bytes": 75006
+        }
+      },
+      "requires": []
+    },
+    "custom-ai21-u-r1": {
+      "revision": "R2-M1",
+      "status": "review",
+      "definition_sha256": "95bf52b6f74d8c751fe2a87baf2cb07e3b7f07b6dca14055f34af87f6f7e6bf8",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "2cba71b901e0ae71b48435e6ec19a5a14597a2f87b1e45b73fe8f0b4915ea812",
+          "extension": "step",
+          "bytes": 113134
+        }
+      },
+      "requires": []
+    },
+    "hardware-ai21-d1p5x10": {
+      "revision": "R1",
+      "status": "reference",
+      "definition_sha256": "7a8cec7596604de43637408eab127b7dfb3b158e0e1bed6eb5a21fb8b9b08dcd",
+      "assets": {},
+      "requires": []
+    },
+    "metric-m1-post-pin-d2x8": {
+      "revision": "hksop-20261216T023630Z-5a95c95c",
+      "status": "reference",
+      "definition_sha256": "d15917c29af1ddaad5ea1c8c1a2deb2263f071195be35ce9d8c24d795516893a",
+      "assets": {},
+      "requires": []
+    },
+    "metric-m1-post-m4x14": {
+      "revision": "hksop-20261216T023630Z-5a95c95c",
+      "status": "reference",
+      "definition_sha256": "ae3e7af3b66564bce09fb5b9dfe8a7f5fecfb432e862675052b3a34629c8e909",
+      "assets": {},
+      "requires": []
+    },
+    "hardware-ai21-m4x30": {
+      "revision": "R2-M1",
+      "status": "reference",
+      "definition_sha256": "fe797b3ab56f763e51f97b1f76894f07f04f1c3306fb8ec94f4cd4e3cf9918e6",
+      "assets": {},
+      "requires": []
+    },
+    "l50-ai21c-s5-r1": {
+      "revision": "R1",
+      "status": "blocked",
+      "definition_sha256": "8904958329d30663b7990776191ccbdc04d6244f1502f86935b9346de8a50e0d",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "7bfb3992a1738c45d895ce2211f728c5b8bff2654a5f0848d5b86d637e398b9b",
+          "bytes": 24074816,
+          "extension": "step"
+        }
+      },
+      "requires": [
+        "custom-l50-r0",
+        "ai21c-r0"
+      ]
+    },
+    "custom-l50-r0": {
+      "revision": "R0",
+      "status": "blocked",
+      "definition_sha256": "a89ea2c1f5a7be6865871415b285670250792aa38b8b898294f6ecd394fe7bea",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "c5e0868ff94d383b7906096ebc650ec13b5aca0aa4e5acd77c3001d97956c0ce",
+          "bytes": 250508,
+          "extension": "step"
+        }
+      },
+      "requires": []
+    },
+    "ai21d-r1": {
+      "revision": "R1",
+      "status": "blocked",
+      "definition_sha256": "5e8ee6e0ec649d83d52de8f90e09fc2bc05edc042efbf25a9a5d2e9dd2af738e",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "287397e43612b45e96cbdd1c11e3c2882af92d2a4c07511b6e79828a91a1ae07",
+          "bytes": 19069102
+        }
+      },
+      "requires": [
+        "custom-ai21d-l-r1",
+        "custom-ai21d-u-r1",
+        "custom-uma1-r10",
+        "mt-am1s5"
+      ]
+    },
+    "custom-ai21d-l-r1": {
+      "revision": "R1",
+      "status": "reference",
+      "definition_sha256": "5d73c0c6d198c3df9595cd7ac1546fa3cdde6d7e09e78789d880c04ced05ece3",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "db0a1e1ea28fc665022599aa03d8a9ae7c6718bcee700095e327fb769da64313",
+          "bytes": 140686
+        }
+      },
+      "requires": []
+    },
+    "custom-ai21d-u-r1": {
+      "revision": "R1",
+      "status": "reference",
+      "definition_sha256": "da3b42f4182cbc7b8aff5faafc6d09f586f34bf582e344772322cd7f62449fe9",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "3eb4ac1bc594db79da3f59a6531ba6778b5c85a5a9e0c97a6fd8490b1a90eb39",
+          "bytes": 122501
+        }
+      },
+      "requires": []
+    },
+    "custom-uma1-r10": {
+      "revision": "UMA1-R10",
+      "status": "review",
+      "definition_sha256": "4bae8c59d20bcae0939be47ae8fc021829dc3b10a996c8240eaf0ac2021d7b16",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "56de6a760e2ee14b7910a979cdae52324f5f8952816b54845d26ecf893880923",
+          "extension": "step",
+          "bytes": 10204053
+        }
+      },
+      "requires": []
+    },
+    "mt-am1s5": {
+      "revision": "hksop-20261216T023630Z-5a95c95c",
+      "status": "review",
+      "definition_sha256": "9e55b9703af2f93cf7422d6b6921a62dc61b35030b02cf94c814c53091c7a8b3",
+      "assets": {
+        "step": {
+          "extension": "step",
+          "sha256": "ec7d407aa84e6c51ccd300ba90fb1823c48ff3de053560d1d5db3b3e8da790f3",
+          "role": "step",
+          "bytes": 7101555
+        }
+      },
+      "requires": []
+    },
+    "ai21c-r1": {
+      "revision": "R1",
+      "status": "blocked",
+      "definition_sha256": "f1daf29087f91f6c089831d7ff1cf4071461037ce638734aecfa95e32d2e5b4d",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "2a3a0bd165962674ea1efe78af21c97ac4d5920f08431569368951c1c5cb59b4",
+          "bytes": 23895978
+        }
+      },
+      "requires": [
+        "custom-ai21c-l-r0",
+        "custom-ai21c-u-r1",
+        "custom-post-metric-12p5mm-m1",
+        "custom-uma1-r10",
+        "mt-am1s5"
+      ]
+    },
+    "custom-ai21c-u-r1": {
+      "revision": "R1",
+      "status": "reference",
+      "definition_sha256": "53c1d6680b328ba7612239950380c0550e792c136c44455b7a1ea891de16a375",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "2f13f2176d99845d697061160e722d8d38ae0dd0174252c6f1b711f73fd3d489",
+          "bytes": 95773
+        }
+      },
+      "requires": []
+    },
+    "custom-post-metric-12p5mm-m1": {
+      "revision": "B4-R3-C03",
+      "status": "review",
+      "definition_sha256": "4b289b79cce8b2e1ba4d8793a5f7980bcd3970b3059b7550769b57c423c37aaa",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "563d4e32316feb5cdafeccc8c12b44b3612d77bce651fdff382421cc93daff01",
+          "extension": "step",
+          "bytes": 4944479
+        }
+      },
+      "requires": []
+    },
+    "l50-up-ai21c-r1": {
+      "revision": "R1",
+      "status": "blocked",
+      "definition_sha256": "8998e38158e9955ca457b7b3234c170e48c95cc9864fd27297adb434aaf4490b",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "9de17883a7c7cff10b05ca0ebf9dff2a7e2f5b6f9591416e1dbc818fa33f4873",
+          "bytes": 24057768
+        }
+      },
+      "requires": [
+        "custom-l50-r0",
+        "custom-ai21c-l-r0",
+        "custom-ai21c-u-l50-r1",
+        "custom-post-metric-12p5mm-m1",
+        "custom-uma1-r10",
+        "mt-am1s5"
+      ]
+    },
+    "custom-ai21c-u-l50-r1": {
+      "revision": "R1",
+      "status": "reference",
+      "definition_sha256": "ff353fa8f0c93a7ac56e0c499e4b8464c294e37fb210f4ec585cfe92659a3f35",
+      "assets": {
+        "step": {
+          "role": "step",
+          "extension": "step",
+          "sha256": "0973d39751812527fd727b0168d55e7a299e37211446aec6d9271c11b8eb24dc",
+          "bytes": 101544
+        }
+      },
+      "requires": []
+    },
+    "custom-post-metric-25mm-m1": {
+      "revision": "B6-R2-C03",
+      "status": "review",
+      "definition_sha256": "2779efd9a664c60aae92c4117d05d46f4d0aab602d2a75958b11b703446f7933",
+      "assets": {
+        "step": {
+          "role": "step",
+          "sha256": "00a48e49560838f810f325e560688f62f8f3a3fe3acc098f7d4122cad9538ba8",
+          "extension": "step",
+          "bytes": 9532015
+        }
+      },
+      "requires": []
+    }
+  }
+}
