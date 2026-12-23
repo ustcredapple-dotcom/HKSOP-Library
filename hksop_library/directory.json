@@ -16,7 +16,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "adjustable-1-45",
-      "revision": "CURRENT-B6R1"
+      "revision": "CURRENT-B6R1",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "adjustable-1-90": {
       "name": "可调反射镜 · 1 inch · 90°",
@@ -24,7 +29,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "adjustable-1-90",
-      "revision": "CURRENT-B6R1"
+      "revision": "CURRENT-B6R1",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "ai21-angle-index-r1": {
       "name": "AI21 双片角度微调块 · ±10°",
@@ -352,7 +362,15 @@
       "kind": "custom",
       "brand": "Custom",
       "model": "H2D1-L",
-      "revision": "H2-Direct-Hex-R2"
+      "revision": "H2-Direct-Hex-R2",
+      "driveRod": {
+        "totalLengthMm": 46.731689,
+        "hexAFmm": 1.98,
+        "thread": "M3x0.5",
+        "threadEndMm": 4,
+        "flangeDiameterMm": 4,
+        "flangeThicknessMm": 1
+      }
     },
     "custom-motor-ms2-a-r3-thru": {
       "name": "MS2-A R3-THRU · 两孔贯通螺纹支架",
@@ -536,7 +554,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "fixed-1-45",
-      "revision": "CURRENT-B6R1"
+      "revision": "CURRENT-B6R1",
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-h625-45",
+        "yawCorrectionDeg": -180.0,
+        "recheckAnchor": true
+      }
     },
     "fixed-dichroic-1inch-45-r1": {
       "name": "固定双色镜 · 1 inch · 45° · R1",
@@ -544,7 +567,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "fixed-dichroic-1inch-45-r1",
-      "revision": "R1"
+      "revision": "R1",
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "hardware-ai21-d1p5x10": {
       "name": "AI21 分度销 Ø1.5×10",
@@ -672,7 +700,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "kungshu-louc1-dr-manual-45-r1",
-      "revision": "R2-COMPACT-2B-B6R1"
+      "revision": "R2-COMPACT-2B-B6R1",
+      "supersededBy": {
+        "id": "uma1-r10-louc1-dr-manual-45",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "l50-ai21c-s5-r1": {
       "name": "L50 横装连续俯仰 +3.5°",
@@ -888,7 +921,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "motor-1-45",
-      "revision": "MS2-A-R3-THRU-B6R1"
+      "revision": "MS2-A-R3-THRU-B6R1",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "motor-1-45-flip-3dp-r1": {
       "name": "电动反射镜 · 1 inch · 45° · 前摆共面 3DP R1",
@@ -896,7 +934,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "motor-1-45-flip-3dp-r1",
-      "revision": "R1"
+      "revision": "R1",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-flip-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-1-90-flip-3dp-r1": {
       "name": "电动反射镜 · 1 inch · 90° · 前摆共面 3DP R1",
@@ -904,7 +947,12 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "motor-1-90-flip-3dp-r1",
-      "revision": "R1"
+      "revision": "R1",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-flip-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-adapter-m3": {
       "name": "转接螺纹 m3toh2",
@@ -912,7 +960,15 @@
       "kind": "custom",
       "brand": "Custom",
       "model": "转接螺纹 m3toh2（11 mm）",
-      "revision": "hksop-20261216T023630Z-5a95c95c"
+      "revision": "hksop-20261216T023630Z-5a95c95c",
+      "driveRod": {
+        "totalLengthMm": 11,
+        "hexAFmm": 1.98,
+        "thread": "M3x0.5",
+        "threadEndMm": 4,
+        "flangeDiameterMm": 4,
+        "flangeThicknessMm": 1
+      }
     },
     "mpbs24-532": {
       "name": "带安装座偏振分束立方体",
@@ -1392,15 +1448,28 @@
       "kind": "mirror",
       "brand": "Assembly",
       "model": "uma1-r8-mt-am1s5-45",
-      "revision": "UMA1-R8"
+      "revision": "UMA1-R8",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "uma2-r3-mt-flf2s-dm20-45": {
-      "name": "MT-FLF2S · 5 mm 双色镜 · 45°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
       "type": "kit",
       "kind": "mirror",
       "brand": "Assembly",
       "model": "uma2-r3-mt-flf2s-dm20-45",
-      "revision": "UMA2-R3"
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uvfc46-uma1-r1": {
       "name": "近紫外光纤准直器 · 4.6 mm · UMA1-R10",
@@ -1793,6 +1862,1094 @@
       "brand": "generic",
       "model": "M4x12",
       "revision": "unversioned"
+    },
+    "ks1-m02-uma1-r1": {
+      "name": "工术 LL / DR 后置电机共用侧支脚 · UMA1-R10",
+      "type": "part",
+      "kind": "adapter",
+      "brand": "Custom",
+      "model": "KS1-M02-UMA1-R1",
+      "revision": "R1"
+    },
+    "ks1-m01-h2d1-r1": {
+      "name": "工术 LL / DR 共用换向桥板 · 低轴座上移 2.711689 mm",
+      "type": "part",
+      "kind": "adapter",
+      "brand": "Custom",
+      "model": "KS1-M01-H2D1-R1",
+      "revision": "R1"
+    },
+    "ps25-s04-uma1-r1": {
+      "name": "PS25 同孔精调垫片 · 0.40 mm",
+      "type": "part",
+      "kind": "shim",
+      "brand": "Custom",
+      "model": "PS25-S04-UMA1-R1",
+      "revision": "R1"
+    },
+    "llf1-uma1-r1": {
+      "name": "工术 LOUC1-LL 前置双电机一体支架 · UMA1-R10",
+      "type": "part",
+      "kind": "adapter",
+      "brand": "Custom",
+      "model": "LLF1-UMA1-R1",
+      "revision": "R1"
+    },
+    "uma1-r8-mt-am1-0": {
+      "name": "LBTEK MT-AM1 · 手动可调反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-am1-0",
+      "revision": "UMA1-R8",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am1-purchased",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "uma1-r8-mt-am1-45": {
+      "name": "LBTEK MT-AM1 · 手动可调反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-am1-45",
+      "revision": "UMA1-R8",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am1-purchased",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "metric-m1-post-pin-d2x14": {
+      "name": "柱顶圆垫接口定位销 Ø2×14",
+      "type": "part",
+      "kind": "standard",
+      "brand": "Unknown",
+      "model": "Ø2×14",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "metric-m1-post-m4x20": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×20",
+      "type": "part",
+      "kind": "standard",
+      "brand": "Unknown",
+      "model": "M4×20",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "custom-ps25-s6-r1": {
+      "name": "柱顶圆垫片 Ø25.4×6 PS25-S6-R1",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "PS25-S6-R1",
+      "revision": "PS25-S6-R1"
+    },
+    "uma1-r8-mt-flf1s-0": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.1",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-0",
+      "revision": "UMA1-R8",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "uma1-r8-mt-flf1s-45": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.1",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-45",
+      "revision": "UMA1-R8",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "louc2-dl-user-r1": {
+      "name": "LOUC2-DL · 2英寸镜架",
+      "type": "part",
+      "kind": "mount",
+      "brand": "Kungshu",
+      "model": "LOUC2-DL",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "custom-lc2m-s-r1": {
+      "name": "LC2M-S-R1 · 短杆侧支架",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "LC2M-S-R1",
+      "revision": "R1"
+    },
+    "custom-lc2m-b-r1": {
+      "name": "LC2M-B-R1 · 双电机桥板",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "LC2M-B-R1",
+      "revision": "R1"
+    },
+    "custom-lc2m-d64-r1": {
+      "name": "LC2M-D64-R1 · 长驱动杆 64.34 mm",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "LC2M-D64-R1",
+      "revision": "R1"
+    },
+    "custom-lc2m-d11-r1": {
+      "name": "LC2M-D11-R1 · 短驱动杆 11.00 mm",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "LC2M-D11-R1",
+      "revision": "R1"
+    },
+    "hardware-iso4762-m3x8": {
+      "name": "ISO 4762 M3x8 内六角圆柱头螺钉",
+      "type": "part",
+      "kind": "standard",
+      "brand": "Unknown",
+      "model": "M3×8",
+      "revision": "R1-A7075"
+    },
+    "hardware-iso4762-m3x10": {
+      "name": "ISO 4762 M3x10 内六角圆柱头螺钉",
+      "type": "part",
+      "kind": "standard",
+      "brand": "Unknown",
+      "model": "M3×10",
+      "revision": "R1-A7075"
+    },
+    "uma2-r3-lc2m-0": {
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 90° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-lc2m-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-lc2m-45": {
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 45° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-lc2m-45",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-lc2m-90": {
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 0° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-lc2m-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-louc2-dl-0": {
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-louc2-dl-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-louc2-dl-45": {
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-louc2-dl-45",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-louc2-dl-90": {
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.46",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-louc2-dl-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "lbtek-mt-am2-purchased": {
+      "name": "MT-AM2 · 厂家原件",
+      "type": "part",
+      "kind": "mount",
+      "brand": "LBTEK",
+      "model": "MT-AM2",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "uma2-r3-mt-am2-0": {
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-am2-45": {
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2-45",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-am2-90": {
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "new-r3-vendor-mt-am2s5": {
+      "name": "2 inch 可调反射镜架",
+      "type": "part",
+      "kind": "mount",
+      "brand": "LBTEK",
+      "model": "MT-AM2S5",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "new-r3-vendor-lpm20-532-hp": {
+      "name": "高功率激光线反射镜 · Ø50.8 mm · 532 nm",
+      "type": "part",
+      "kind": "lubang",
+      "brand": "LBTEK",
+      "model": "LPM20-532-HP",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    },
+    "uma2-r3-mt-am2s5-0": {
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-am2s5-45": {
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-45",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-am2s5-90": {
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-flf2s-0": {
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-flf2s-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-flf2s-45": {
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-flf2s-45",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-flf2s-90": {
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-flf2s-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-flf2s-dm20-0": {
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-flf2s-dm20-0",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma2-r3-mt-flf2s-dm20-90": {
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-flf2s-dm20-90",
+      "revision": "UMA2-R3",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
+    },
+    "uma1-r10-louc1-dr-manual-0": {
+      "name": "Kungshu LOUC1-DR · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-dr-manual-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "uma1-r10-louc1-dr-manual-45": {
+      "name": "Kungshu LOUC1-DR · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-dr-manual-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "uma1-r10-louc1-dr-motor-0": {
+      "name": "Kungshu LOUC1-DR · 电动反射镜 · 双电机 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-dr-motor-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 180,
+        "supportId": "ks1-m02-uma1-r1"
+      }
+    },
+    "uma1-r10-louc1-dr-motor-45": {
+      "name": "Kungshu LOUC1-DR · 电动反射镜 · 双电机 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-dr-motor-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 180,
+        "supportId": "ks1-m02-uma1-r1"
+      }
+    },
+    "LOUC1-LL": {
+      "name": "工术 LOUC1-LL 原厂开放曲面",
+      "type": "part",
+      "kind": "mount",
+      "brand": "Kungshu",
+      "model": "LOUC1-LL",
+      "revision": "OEM-LL-R1"
+    },
+    "uma1-r10-louc1-ll-manual-0": {
+      "name": "Kungshu LOUC1-LL · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-manual-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "uma1-r10-louc1-ll-manual-45": {
+      "name": "Kungshu LOUC1-LL · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-manual-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "uma1-r10-louc1-ll-motor-0": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-motor-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 0,
+        "supportId": "ks1-m02-uma1-r1"
+      }
+    },
+    "uma1-r10-louc1-ll-motor-45": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-motor-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 0,
+        "supportId": "ks1-m02-uma1-r1"
+      }
+    },
+    "uma1-r10-louc1-ll-motor-front-0": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机前置 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-motor-front-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "supportId": "llf1-uma1-r1"
+      }
+    },
+    "uma1-r10-louc1-ll-motor-front-45": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机前置 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-louc1-ll-motor-front-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "supportId": "llf1-uma1-r1"
+      }
+    },
+    "uma1-r10-mt-am1s5-0": {
+      "name": "LBTEK MT-AM1S5 · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "uma1-r10-mt-am1s5-45": {
+      "name": "LBTEK MT-AM1S5 · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10"
+      }
+    },
+    "custom-motor-h2d1-b-r3": {
+      "name": "H2D1-B R3 · 舵机下紧凑共面桥板",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "H2D1-B_R3",
+      "revision": "H2-Compact-Support-R3"
+    },
+    "custom-motor-h2d1-s-r3": {
+      "name": "H2D1-S R3 · 内缩竖槽侧板",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "H2D1-S_R3",
+      "revision": "H2-Compact-Support-R3"
+    },
+    "uma1-r10-mt-am1s5-h2-0": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机 H2 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-h2-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      }
+    },
+    "uma1-r10-mt-am1s5-h2-45": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机 H2 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-h2-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      }
+    },
+    "uma1-r10-mt-am1s5-h2-flip-0": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机前摆 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-h2-flip-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      }
+    },
+    "uma1-r10-mt-am1s5-h2-flip-45": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机前摆 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r10-mt-am1s5-h2-flip-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      }
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-0": {
+      "name": "LBTEK MT-FLF1S · 固定双色镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-dm10-h625-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-45": {
+      "name": "LBTEK MT-FLF1S · 固定双色镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-dm10-h625-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "uma1-r8-mt-flf1s-h625-0": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-h625-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "uma1-r8-mt-flf1s-h625-45": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma1-r8-mt-flf1s-h625-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
+    },
+    "custom-motor-h2d2-b-r4": {
+      "name": "H2D2-B R4 · 180°回转桥板",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "H2D2-B_R4",
+      "revision": "H2D2-FLIP-R4"
+    },
+    "custom-motor-h2d2-s-r4": {
+      "name": "H2D2-S R4 · 180°回转侧板",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "H2D2-S_R4",
+      "revision": "H2D2-FLIP-R4"
+    },
+    "custom-motor-h2d2-l-r2": {
+      "name": "H2D2-L · 低位加长 M3→H2 一体杆",
+      "type": "part",
+      "kind": "custom",
+      "brand": "Custom",
+      "model": "H2D2-L",
+      "revision": "H2-Direct-Hex-R2"
+    },
+    "uma2-r3-mt-am2s5-h2-0": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-h2-0",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-mt-am2s5-h2-45": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 45° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-h2-45",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-mt-am2s5-h2-90": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "type": "kit",
+      "kind": "mirror",
+      "brand": "Assembly",
+      "model": "uma2-r3-mt-am2s5-h2-90",
+      "revision": "UMA-20261223-R1",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "AI21C": {
+      "name": "AI21C 上下盘及随附紧固件与定位销",
+      "type": "part",
+      "kind": "adjuster",
+      "brand": "HKSOP",
+      "model": "AI21C",
+      "revision": "unversioned"
+    },
+    "FLT-D25p4-t3p2": {
+      "name": "Ø25.4 × 3.2 名义参考片",
+      "type": "part",
+      "kind": "filter",
+      "brand": "reference",
+      "model": "FLT-D25p4-t3p2",
+      "revision": "unversioned"
+    },
+    "UMA1-R10": {
+      "name": "UMA1 多功能板 S5 孔排",
+      "type": "part",
+      "kind": "adapter",
+      "brand": "HKSOP",
+      "model": "UMA1-R10",
+      "revision": "R10"
+    },
+    "M4x30": {
+      "name": "M4×30 螺钉",
+      "type": "part",
+      "kind": "fastener",
+      "brand": "generic",
+      "model": "M4x30",
+      "revision": "unversioned"
+    },
+    "LL-UMA1-LP": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · LP",
+      "type": "kit",
+      "kind": "filter",
+      "brand": "HKSOP",
+      "model": "LL-UMA1-LP",
+      "revision": "R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
+      }
+    },
+    "LL-UMA1-N13": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N13",
+      "type": "kit",
+      "kind": "filter",
+      "brand": "HKSOP",
+      "model": "LL-UMA1-N13",
+      "revision": "R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
+      }
+    },
+    "LL-UMA1-N2": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N2",
+      "type": "kit",
+      "kind": "filter",
+      "brand": "HKSOP",
+      "model": "LL-UMA1-N2",
+      "revision": "R1",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
+      }
     }
   },
   "components": {
@@ -1959,7 +3116,15 @@
     "motor-adapter-m3": {
       "name": "转接螺纹 m3toh2",
       "kind": "custom",
-      "model": "转接螺纹 m3toh2（11 mm）"
+      "model": "转接螺纹 m3toh2（11 mm）",
+      "driveRod": {
+        "totalLengthMm": 11,
+        "hexAFmm": 1.98,
+        "thread": "M3x0.5",
+        "threadEndMm": 4,
+        "flangeDiameterMm": 4,
+        "flangeThicknessMm": 1
+      }
     },
     "laser-308nm": {
       "name": "308 nm 激光器 · 频准激光",
@@ -3050,7 +4215,15 @@
     "custom-motor-h2d1-l-r2": {
       "name": "H2D1-L · 低位加长 M3→H2 一体杆",
       "kind": "custom",
-      "model": "H2D1-L"
+      "model": "H2D1-L",
+      "driveRod": {
+        "totalLengthMm": 46.731689,
+        "hexAFmm": 1.98,
+        "thread": "M3x0.5",
+        "threadEndMm": 4,
+        "flangeDiameterMm": 4,
+        "flangeThicknessMm": 1
+      }
     },
     "custom-motor-h2d2-b-r2": {
       "name": "H2D2-B · 共面电机桥板",
@@ -3345,7 +4518,12 @@
     "custom-kungshu-33-dr-m03-r1": {
       "name": "33-DR-M03 定制转接件",
       "kind": "custom",
-      "model": "33-DR-M03"
+      "model": "33-DR-M03",
+      "supersededBy": {
+        "id": "custom-motor-h2d1-l-r2",
+        "requiresMatchedSupport": true,
+        "lowRailOffsetMm": 2.711689
+      }
     },
     "custom-kungshu-34-ll-m00-r1": {
       "name": "34-LL-M00 定制转接件",
@@ -3365,7 +4543,12 @@
     "custom-kungshu-34-ll-m03-r1": {
       "name": "34-LL-M03 定制转接件",
       "kind": "custom",
-      "model": "34-LL-M03"
+      "model": "34-LL-M03",
+      "supersededBy": {
+        "id": "custom-motor-h2d1-l-r2",
+        "requiresMatchedSupport": true,
+        "lowRailOffsetMm": 2.711689
+      }
     },
     "hx-30hm-10hm-servo": {
       "name": "完整舵机 HX-30HM / 10HM",
@@ -4555,6 +5738,26 @@
       "name": "AI21 中心内六角圆柱头螺钉 M4×30",
       "kind": "standard",
       "model": "M4×0.7×30"
+    },
+    "ks1-m02-uma1-r1": {
+      "name": "工术 LL / DR 后置电机共用侧支脚 · UMA1-R10",
+      "kind": "custom",
+      "model": "KS1-M02-UMA1-R1"
+    },
+    "ks1-m01-h2d1-r1": {
+      "name": "工术 LL / DR 共用换向桥板 · 低轴座上移 2.711689 mm",
+      "kind": "custom",
+      "model": "KS1-M01-H2D1-R1"
+    },
+    "ps25-s04-uma1-r1": {
+      "name": "PS25 同孔精调垫片 · 0.40 mm",
+      "kind": "custom",
+      "model": "PS25-S04-UMA1-R1"
+    },
+    "llf1-uma1-r1": {
+      "name": "工术 LOUC1-LL 前置双电机一体支架 · UMA1-R10",
+      "kind": "custom",
+      "model": "LLF1-UMA1-R1"
     }
   },
   "kits": {
@@ -4798,7 +6001,7 @@
       "category": "fixed",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -4850,14 +6053,22 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF05S",
+        "board": "ZZ-14-M1",
+        "multifunction": false,
+        "holderId": "mt-flf05s",
+        "boardId": "custom-14"
+      }
     },
     "fixed-05-45": {
       "name": "固定式反射镜 · 0.5 inch · 45°",
       "category": "fixed",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -4909,14 +6120,21 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF05S",
+        "board": "ZZ-14-M1",
+        "multifunction": false,
+        "holderId": "mt-flf05s",
+        "boardId": "custom-14"
+      }
     },
     "fixed-1-90": {
       "name": "固定式反射镜 · 1 inch · 90°",
       "category": "fixed",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -4967,14 +6185,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-h625-0",
+        "yawCorrectionDeg": -180.0,
+        "recheckAnchor": true
+      }
     },
     "fixed-1-45": {
       "name": "固定式反射镜 · 1 inch · 45°",
       "category": "fixed",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -5025,14 +6247,19 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-h625-45",
+        "yawCorrectionDeg": -180.0,
+        "recheckAnchor": true
+      }
     },
     "adjustable-05-90": {
       "name": "可调反射镜 · 0.5 inch · 90°",
       "category": "adjustable",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -5084,14 +6311,22 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM05S5",
+        "board": "ZZ-12-M1",
+        "multifunction": false,
+        "holderId": "mt-am05s5",
+        "boardId": "custom-12"
+      }
     },
     "adjustable-05-45": {
       "name": "可调反射镜 · 0.5 inch · 45°",
       "category": "adjustable",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -5143,14 +6378,21 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM05S5",
+        "board": "ZZ-12-M1",
+        "multifunction": false,
+        "holderId": "mt-am05s5",
+        "boardId": "custom-12"
+      }
     },
     "adjustable-1-90": {
       "name": "可调反射镜 · 1 inch · 90°",
       "category": "adjustable",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -5201,14 +6443,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "adjustable-1-45": {
       "name": "可调反射镜 · 1 inch · 45°",
       "category": "adjustable",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -5259,14 +6505,19 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "motor-05-90": {
       "name": "电动反射镜 · 0.5 inch · 90°",
       "category": "motor",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -5318,14 +6569,22 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM05S5",
+        "board": "ZZ-11-M1",
+        "multifunction": false,
+        "holderId": "mt-am05s5",
+        "boardId": "custom-11"
+      }
     },
     "motor-05-45": {
       "name": "电动反射镜 · 0.5 inch · 45°",
       "category": "motor",
       "variant": "0.5 inch",
       "primitive": "mirror",
-      "tier": 1,
+      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -5377,14 +6636,21 @@
           "type": "mirror",
           "diameterMm": 12.7
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM05S5",
+        "board": "ZZ-11-M1",
+        "multifunction": false,
+        "holderId": "mt-am05s5",
+        "boardId": "custom-11"
+      }
     },
     "motor-1-90": {
       "name": "电动反射镜 · 1 inch · 90° · MS2-A R3-THRU",
       "category": "motor",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -5435,14 +6701,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-1-45": {
       "name": "电动反射镜 · 1 inch · 45° · MS2-A R3-THRU",
       "category": "motor",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -5493,7 +6763,12 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "cage-90": {
       "name": "笼式结构 12.5 · 90°",
@@ -6399,7 +7674,6 @@
       "category": "fixed",
       "variant": "公制 M1 · 名义光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -6450,14 +7724,18 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-flf2s-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "new-mirror-fixed-2inch-45": {
       "name": "固定反射镜 · 2 inch · −45° · M1",
       "category": "fixed",
       "variant": "公制 M1 · 名义光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
@@ -6508,14 +7786,18 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-flf2s-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "new-mirror-adjustable-2inch": {
       "name": "可调反射镜 · 2 inch · 0° · M1",
       "category": "adjustable",
       "variant": "公制 M1 · 名义光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -6566,14 +7848,18 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "new-mirror-adjustable-2inch-45": {
       "name": "可调反射镜 · 2 inch · −45° · M1",
       "category": "adjustable",
       "variant": "公制 M1 · 名义光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -6624,7 +7910,12 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "new-waveplate-single-2inch": {
       "name": "单波片旋转架 · 2 inch · 0° · M1",
@@ -7331,7 +8622,6 @@
       "category": "motor",
       "variant": "1 inch / 0° / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -7385,14 +8675,19 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-0",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true,
+        "holderChanged": true
+      }
     },
     "motor-v7-1in-45": {
       "name": "V7 1英寸电动镜架 / 45° · 公制柱 R1",
       "category": "motor",
       "variant": "1 inch / 45° / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -7446,14 +8741,19 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-45",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true,
+        "holderChanged": true
+      }
     },
     "motor-v7-2in-0": {
       "name": "V7 2英寸电动镜架 / 0° · 公制柱 R1",
       "category": "motor",
       "variant": "2 inch / 0° / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -7507,14 +8807,19 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-90",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true,
+        "holderChanged": true
+      }
     },
     "motor-v7-2in-45": {
       "name": "V7 2英寸电动镜架 / 45° · 公制柱 R1",
       "category": "motor",
       "variant": "2 inch / 45° / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -7568,7 +8873,13 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-45",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true,
+        "holderChanged": true
+      }
     },
     "periscope-straight-h100-to50-r3": {
       "name": "标准 直向爬架 · 100→50 · R3",
@@ -11348,7 +12659,6 @@
       "category": "motor",
       "variant": "2 inch / V2-style M2S / 18-S2 / H12.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -11399,14 +12709,18 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-90",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-2-45-slot-split-r2": {
       "name": "电动反射镜 · 2 inch · 45° · M2S r2",
       "category": "motor",
       "variant": "2 inch / V2-style M2S / 18-S2 / H12.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -11457,7 +12771,12 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "mt-cube-pbs-1inch-m1-r1": {
       "name": "MT立方体PBS模块 · 1 inch · H25 · M1-R2",
@@ -11713,7 +13032,6 @@
       "category": "adjustable",
       "variant": "H25 / 62.5mm / dual M4 / R4",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -11765,7 +13083,12 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-am1-0",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true
+      }
     },
     "stage-board-zolix-ls35x-lab-e": {
       "name": "LS35x.Lab.E 标准压电位移面包板",
@@ -11796,7 +13119,6 @@
       "category": "motor",
       "variant": "1 inch / H2 direct-hex compact R3",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -11848,7 +13170,12 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "stage-board-lbtek-ls30-6l1-r3": {
       "name": "麓邦 LS30-6L1 位移小面包板 · 外露固定孔",
@@ -12335,7 +13662,6 @@
       "category": "adjustable",
       "variant": "R2 · 0° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -12387,14 +13713,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-dr-manual-0",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-dr-manual-45-r1": {
       "name": "kungshu-LOUC1-DR-Manual · 45° · 紧凑双螺钉",
       "category": "adjustable",
       "variant": "R2 · 45° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -12447,14 +13777,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-dr-manual-45",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-ll-manual-0-r1": {
       "name": "kungshu-LOUC1-LL-Manual · 0° · 紧凑双螺钉",
       "category": "adjustable",
       "variant": "R2 · 0° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -12506,14 +13840,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-ll-manual-0",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-ll-manual-45-r1": {
       "name": "kungshu-LOUC1-LL-Manual · 45° · 紧凑双螺钉",
       "category": "adjustable",
       "variant": "R2 · 45° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -12565,14 +13903,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-ll-manual-45",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-dr-motorized-0-r1": {
       "name": "kungshu-LOUC1-DR-Motorized · 0° · 紧凑双螺钉",
       "category": "motor",
       "variant": "R2 · 0° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -12624,14 +13966,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-dr-motor-0",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-dr-motorized-45-r1": {
       "name": "kungshu-LOUC1-DR-Motorized · 45° · 紧凑双螺钉",
       "category": "motor",
       "variant": "R2 · 45° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -12683,14 +14029,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-dr-motor-45",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-ll-motorized-0-r1": {
       "name": "kungshu-LOUC1-LL-Motorized · 0° · 紧凑双螺钉",
       "category": "motor",
       "variant": "R2 · 0° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -12742,14 +14092,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-ll-motor-0",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "kungshu-louc1-ll-motorized-45-r1": {
       "name": "kungshu-LOUC1-LL-Motorized · 45° · 紧凑双螺钉",
       "category": "motor",
       "variant": "R2 · 45° · H25 B6 · 光高62.5 · 双螺钉",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -12801,7 +14155,12 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-louc1-ll-motor-45",
+        "yawCorrectionDeg": -90,
+        "recheckAnchor": true
+      }
     },
     "servo-detector-gate-r2": {
       "name": "舵机摆入式探测器 · 紧凑 R2",
@@ -14108,7 +15467,6 @@
       "category": "motor",
       "variant": "45° / 原H2双电机 / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -14160,14 +15518,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "rotated-motor-2-90-h2-coplanar-r1-08b83c3853": {
       "name": "电动反射镜 · 2 inch · H2直连45° R1",
       "category": "motor",
       "variant": "45° / 原H2双电机 / 光高62.5 mm",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -14220,7 +15582,12 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "qp1-aom-amp1r-forward-r1": {
       "name": "QP1 AOM · AMP-1R 前伸薄板 R1",
@@ -15231,7 +16598,6 @@
       "category": "fixed",
       "variant": "MT-FLF1S · Ø25.4×3.2 · H62.5",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": false,
       "actuation": "fixed",
@@ -15284,14 +16650,18 @@
           "type": "optic",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-dm10-h625-0",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "fixed-dichroic-1inch-45-r1": {
       "name": "固定双色镜 · 1 inch · 45° · R1",
       "category": "fixed",
       "variant": "MT-FLF1S · Ø25.4×3.2 · H62.5",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": false,
       "actuation": "fixed",
@@ -15344,14 +16714,18 @@
           "type": "optic",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "fixed-dichroic-2inch-0-r1": {
       "name": "固定双色镜 · 2 inch · 0° · R1",
       "category": "fixed",
       "variant": "MT-FLF2S · Ø50.8×5 · H62.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": false,
       "actuation": "fixed",
@@ -15403,14 +16777,18 @@
           "type": "optic",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-flf2s-dm20-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "fixed-dichroic-2inch-45-r1": {
       "name": "固定双色镜 · 2 inch · 45° · R1",
       "category": "fixed",
       "variant": "MT-FLF2S · Ø50.8×5 · H62.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": false,
       "actuation": "fixed",
@@ -15462,14 +16840,18 @@
           "type": "optic",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-flf2s-dm20-45",
+        "yawCorrectionDeg": 90,
+        "recheckAnchor": true
+      }
     },
     "mt-am1-h25-dual-m4-45-r4": {
       "name": "MT-AM1 · 45° · H25双螺钉紧凑版",
       "category": "adjustable",
       "variant": "H25 / 62.5mm / dual M4 / R4",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -15521,7 +16903,12 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-am1-45",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true
+      }
     },
     "mt-am1t-h25-dual-m4-45-r4": {
       "name": "MT-AM1T · 45° · H25双螺钉紧凑版",
@@ -15594,7 +16981,6 @@
       "category": "adjustable",
       "variant": "H25 / 62.5mm / dual M4 / R4",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -15646,14 +17032,18 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-am1-0",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true
+      }
     },
     "mt-am1-45-compact-r11": {
       "name": "MT-AM1 · 45° · H25双螺钉紧凑版",
       "category": "adjustable",
       "variant": "H25 / 62.5mm / dual M4 / R4",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -15705,7 +17095,12 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r8-mt-am1-45",
+        "yawCorrectionDeg": 0.0,
+        "recheckAnchor": true
+      }
     },
     "p08-mt-am1-h75-r11": {
       "name": "P08 · MT-AM1手动镜架 · 原光心与双孔 R11",
@@ -16008,7 +17403,6 @@
       "category": "adjustable",
       "variant": "0deg",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16061,14 +17455,18 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-louc2-dl-0",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "louc2-dl-lc2a-h62p5-45-r1": {
       "name": "LOUC2-DL · 2英寸 · 45° · LC2-A R2 · H62.5",
       "category": "adjustable",
       "variant": "45deg",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16121,7 +17519,12 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-louc2-dl-45",
+        "yawCorrectionDeg": -180,
+        "recheckAnchor": true
+      }
     },
     "periscope-fixed-25s4-h62p5-to312p5-r1": {
       "name": "直向光爬架 · 四孔窄底双固定镜 · 62.5→312.5 mm",
@@ -16248,26 +17651,24 @@
       ]
     },
     "uma1-r8-mt-flf1s-0": {
-      "name": "MT-FLF1S · 0° · UMA1-R8",
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.1",
       "category": "fixed",
-      "variant": "0deg / H62.1 / UMA1-R8",
+      "variant": "UMA1-R8 / H62.1 / 固定反射镜",
       "primitive": "mirror",
-      "tier": 1,
-      "opticalAxisHeightMm": 62.5,
+      "tier": 2,
+      "opticalAxisHeightMm": 62.1,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
       "apertureInch": 1,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16286,6 +17687,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16294,40 +17697,48 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 17.7,
           "yMin": -20.7,
+          "xMax": 17.7,
           "yMax": 19.2
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 25.4,
-          "thicknessMm": 6
+          "thicknessMm": 6.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
     },
     "uma1-r8-mt-flf1s-45": {
-      "name": "MT-FLF1S · 45° · UMA1-R8",
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.1",
       "category": "fixed",
-      "variant": "45deg / H62.1 / UMA1-R8",
+      "variant": "UMA1-R8 / H62.1 / 固定反射镜",
       "primitive": "mirror",
-      "tier": 1,
-      "opticalAxisHeightMm": 62.5,
+      "tier": 2,
+      "opticalAxisHeightMm": 62.1,
       "opticalBackfaceBlocking": true,
       "actuation": "fixed",
       "apertureInch": 1,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16346,6 +17757,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16354,25 +17767,34 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.8,
-          "xMax": 20.0,
           "yMin": -20.0,
+          "xMax": 20.0,
           "yMax": 17.8
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 25.4,
-          "thicknessMm": 6
+          "thicknessMm": 6.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      }
     },
     "uma1-r8-mt-am1s5-0": {
       "name": "MT-AM1S5 · 0° · UMA1-R8",
       "category": "adjustable",
       "variant": "0deg / H62.5 / UMA1-R8",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16425,14 +17847,18 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "uma1-r8-mt-am1s5-45": {
       "name": "MT-AM1S5 · 45° · UMA1-R8",
       "category": "adjustable",
       "variant": "45deg / H62.5 / UMA1-R8",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16485,12 +17911,17 @@
           "diameterMm": 25.4,
           "thicknessMm": 6
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "uma1-r8-mt-am1-0": {
-      "name": "MT-AM1 · 0° · UMA1-R8",
+      "name": "LBTEK MT-AM1 · 手动可调反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "0deg / H62.5 / UMA1-R8",
+      "variant": "UMA1-R8 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
       "opticalAxisHeightMm": 62.5,
@@ -16498,15 +17929,13 @@
       "actuation": "manual",
       "apertureInch": 1,
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16525,6 +17954,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16533,18 +17964,29 @@
         },
         "collisionBoundsMm": {
           "xMin": -25.6,
-          "xMax": 25.6,
           "yMin": -39.6,
+          "xMax": 25.6,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 25.4,
-          "thicknessMm": 6
+          "thicknessMm": 6.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am1-purchased",
+        "boardId": "custom-uma1-r8"
+      }
     },
     "uma1-r8-pbs05-0": {
       "name": "MT-AM05 + MT-CSB05 + PBS621 · 0° · UMA1-R8",
@@ -16610,9 +18052,9 @@
       ]
     },
     "uma1-r8-mt-am1-45": {
-      "name": "MT-AM1 · 45° · UMA1-R8",
+      "name": "LBTEK MT-AM1 · 手动可调反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "45deg / H62.5 / UMA1-R8",
+      "variant": "UMA1-R8 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
       "opticalAxisHeightMm": 62.5,
@@ -16620,15 +18062,13 @@
       "actuation": "manual",
       "apertureInch": 1,
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16647,6 +18087,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16655,25 +18097,35 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 45.7,
           "yMin": -45.7,
+          "xMax": 45.7,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 25.4,
-          "thicknessMm": 6
+          "thicknessMm": 6.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am1-purchased",
+        "boardId": "custom-uma1-r8"
+      }
     },
     "motor-2-90-h2-coplanar-r1": {
       "name": "电动反射镜 · 2 inch · H2直连 · R4紧凑",
       "category": "motor",
       "variant": "2 inch / H2 direct-hex / 180deg flip R4",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -16726,7 +18178,12 @@
           "type": "mirror",
           "diameterMm": 50.8
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2s5-h2-90",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-2-90-h2-coplanar-r1--history-d00861ff901a": {
       "name": "电动反射镜 · 2 inch · H2直连",
@@ -16773,7 +18230,6 @@
       "category": "adjustable",
       "variant": "0° / AM2-A R1 / H12.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16826,14 +18282,18 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "mt-am2-h62p5-45-r1": {
       "name": "MT-AM2 · 2英寸 · 45° · H62.5",
       "category": "adjustable",
       "variant": "45° / AM2-A R1 / H12.5",
       "primitive": "mirror",
-      "tier": 2,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
@@ -16886,12 +18346,17 @@
           "diameterMm": 50.8,
           "thicknessMm": 12
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma2-r3-mt-am2-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "uma2-r3-mt-am2-0": {
-      "name": "MT-AM2 · 0°（多功能板版本）",
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "0° / 底销 AM2",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
       "opticalAxisHeightMm": 62.5,
@@ -16899,17 +18364,13 @@
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16928,6 +18389,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16936,23 +18399,34 @@
         },
         "collisionBoundsMm": {
           "xMin": -18.6,
-          "xMax": 47.8,
           "yMin": -35.8,
-          "yMax": 34.3
-        }
+          "xMax": 47.9,
+          "yMax": 34.4
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-am2-90": {
-      "name": "MT-AM2 · 90°（多功能板版本）",
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "90° / 底销 AM2",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
       "opticalAxisHeightMm": 62.5,
@@ -16960,17 +18434,13 @@
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -16989,6 +18459,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -16997,23 +18469,34 @@
         },
         "collisionBoundsMm": {
           "xMin": -35.8,
-          "xMax": 34.3,
-          "yMin": -47.8,
+          "yMin": -47.9,
+          "xMax": 34.4,
           "yMax": 18.6
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-am2-45": {
-      "name": "MT-AM2 · 45°（多功能板版本）",
+      "name": "LBTEK MT-AM2 · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "45° / 底销 AM2",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
       "opticalAxisHeightMm": 62.5,
@@ -17021,17 +18504,13 @@
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17050,6 +18529,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17058,23 +18539,34 @@
         },
         "collisionBoundsMm": {
           "xMin": -23.5,
-          "xMax": 57.6,
           "yMin": -57.6,
-          "yMax": 23.5
-        }
+          "xMax": 57.6,
+          "yMax": 23.6
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "lbtek-mt-am2-purchased",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-am2s5-0": {
-      "name": "MT-AM2S5 · 0°（多功能板版本）",
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "0° / 底销 S5",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17083,17 +18575,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": -0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17112,6 +18600,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17120,23 +18610,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 38.0,
           "yMin": -34.2,
+          "xMax": 38.0,
           "yMax": 35.8
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-am2s5-90": {
-      "name": "MT-AM2S5 · 90°（多功能板版本）",
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "90° / 底销 S5",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17145,17 +18645,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17174,6 +18670,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17182,23 +18680,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -34.2,
-          "xMax": 35.8,
           "yMin": -38.0,
+          "xMax": 35.8,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-am2s5-45": {
-      "name": "MT-AM2S5 · 45°（多功能板版本）",
+      "name": "LBTEK MT-AM2S5 · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
       "category": "adjustable",
-      "variant": "45° / 底销 S5",
+      "variant": "UMA2-R3 / H62.5 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17207,17 +18715,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": -0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17236,6 +18740,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17244,23 +18750,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -22.4,
-          "xMax": 51.3,
           "yMin": -50.2,
-          "yMax": 23.4
-        }
+          "xMax": 51.3,
+          "yMax": 23.5
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-flf2s-0": {
-      "name": "MT-FLF2S · 12 mm 反射镜 · 0°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "0° / 底销 F12",
+      "variant": "UMA2-R3 / H62.5 / 固定反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17269,17 +18785,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": -0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17298,6 +18810,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17306,23 +18820,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 42.5,
           "yMin": -29.2,
+          "xMax": 42.5,
           "yMax": 29.2
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-flf2s-90": {
-      "name": "MT-FLF2S · 12 mm 反射镜 · 90°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "90° / 底销 F12",
+      "variant": "UMA2-R3 / H62.5 / 固定反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17331,17 +18855,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17360,6 +18880,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17368,23 +18890,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -29.2,
-          "xMax": 29.2,
           "yMin": -42.5,
+          "xMax": 29.2,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-flf2s-45": {
-      "name": "MT-FLF2S · 12 mm 反射镜 · 45°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "45° / 底销 F12",
+      "variant": "UMA2-R3 / H62.5 / 固定反射镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17393,17 +18925,13 @@
       "apertureInch": 2,
       "family": "mirror",
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": -0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17422,6 +18950,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17429,42 +18959,48 @@
           "yMax": 17.5
         },
         "collisionBoundsMm": {
-          "xMin": -18.0,
-          "xMax": 35.8,
+          "xMin": -18.1,
           "yMin": -35.8,
-          "yMax": 18.0
-        }
+          "xMax": 35.8,
+          "yMax": 18.1
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-louc2-dl-0": {
-      "name": "LOUC2-DL 手动 · 0°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 90° · UMA2-R3 多功能板 · H62.46",
       "category": "adjustable",
-      "variant": "0° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17483,6 +19019,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17491,41 +19029,49 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 35.2,
           "yMin": -34.5,
-          "yMax": 35.7
-        }
+          "xMax": 35.2,
+          "yMax": 35.8
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-louc2-dl-90": {
-      "name": "LOUC2-DL 手动 · 90°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 0° · UMA2-R3 多功能板 · H62.46",
       "category": "adjustable",
-      "variant": "90° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17544,6 +19090,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17552,41 +19100,49 @@
         },
         "collisionBoundsMm": {
           "xMin": -34.5,
-          "xMax": 35.7,
           "yMin": -35.2,
+          "xMax": 35.8,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-louc2-dl-45": {
-      "name": "LOUC2-DL 手动 · 45°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 手动可调反射镜 · 面角 45° · UMA2-R3 多功能板 · H62.46",
       "category": "adjustable",
-      "variant": "45° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 手动可调反射镜",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "manual",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17605,6 +19161,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17612,42 +19170,50 @@
           "yMax": 17.5
         },
         "collisionBoundsMm": {
-          "xMin": -25.0,
-          "xMax": 49.0,
+          "xMin": -25.1,
           "yMin": -49.0,
-          "yMax": 25.0
-        }
+          "xMax": 49.0,
+          "yMax": 25.1
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-lc2m-0": {
-      "name": "LOUC2-DL 双电机 · 0°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 90° · UMA2-R3 多功能板 · H62.46",
       "category": "motor",
-      "variant": "0° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 电动反射镜 · 双电机",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17666,6 +19232,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17674,41 +19242,50 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 38.4,
           "yMin": -39.6,
+          "xMax": 38.4,
           "yMax": 45.6
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-lc2m-90": {
-      "name": "LOUC2-DL 双电机 · 90°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 0° · UMA2-R3 多功能板 · H62.46",
       "category": "motor",
-      "variant": "90° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 电动反射镜 · 双电机",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17727,6 +19304,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17735,41 +19314,50 @@
         },
         "collisionBoundsMm": {
           "xMin": -39.6,
-          "xMax": 45.6,
           "yMin": -38.4,
+          "xMax": 45.6,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-lc2m-45": {
-      "name": "LOUC2-DL 双电机 · 45°（多功能板版本）",
+      "name": "Kungshu LOUC2-DL · 电动反射镜 · 双电机 · 面角 45° · UMA2-R3 多功能板 · H62.46",
       "category": "motor",
-      "variant": "45° / 底销 DL",
+      "variant": "UMA2-R3 / H62.46 / 电动反射镜 · 双电机",
       "primitive": "mirror",
       "tier": 2,
-      "opticalAxisHeightMm": 62.5,
+      "opticalAxisHeightMm": 62.46,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
       "apertureInch": 2,
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": true,
-        "opticalClearApertureVerified": false,
-        "opticalType": "mirror",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17788,6 +19376,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17795,24 +19385,37 @@
           "yMax": 17.5
         },
         "collisionBoundsMm": {
-          "xMin": -34.2,
+          "xMin": -34.3,
+          "yMin": -54.8,
           "xMax": 54.9,
-          "yMin": -54.7,
           "yMax": 34.1
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "mirror",
           "diameterMm": 50.8,
-          "thicknessMm": 12
+          "thicknessMm": 12.0
         }
-      ]
+      ],
+      "family": "mirror",
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC2-DL",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "louc2-dl-user-r1",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      },
+      "openSurfaces": true
     },
     "uma2-r3-mt-flf2s-dm20-0": {
-      "name": "MT-FLF2S · 5 mm 双色镜 · 0°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 90° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "0° / 底销 D5",
+      "variant": "UMA2-R3 / H62.5 / 固定双色镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17821,17 +19424,13 @@
       "apertureInch": 2,
       "family": "dichroic",
       "layout": {
-        "opticalSurfaceAngleDeg": 90,
-        "opticalFrontNormalDeg": 180,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": false,
-        "opticalClearApertureVerified": false,
-        "opticalType": "dichroic",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": false,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17850,6 +19449,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "dichroic",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17858,23 +19459,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -17.7,
-          "xMax": 35.5,
           "yMin": -29.2,
+          "xMax": 35.5,
           "yMax": 29.2
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "optic",
           "diameterMm": 50.8,
-          "thicknessMm": 5
+          "thicknessMm": 5.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-flf2s-dm20-90": {
-      "name": "MT-FLF2S · 5 mm 双色镜 · 90°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 0° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "90° / 底销 D5",
+      "variant": "UMA2-R3 / H62.5 / 固定双色镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17883,17 +19494,13 @@
       "apertureInch": 2,
       "family": "dichroic",
       "layout": {
-        "opticalSurfaceAngleDeg": 0,
-        "opticalFrontNormalDeg": 90,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": false,
-        "opticalClearApertureVerified": false,
-        "opticalType": "dichroic",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": 0.0
         },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": false,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17912,6 +19519,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "dichroic",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17920,23 +19529,33 @@
         },
         "collisionBoundsMm": {
           "xMin": -29.2,
-          "xMax": 29.2,
           "yMin": -35.5,
+          "xMax": 29.2,
           "yMax": 17.7
-        }
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "optic",
           "diameterMm": 50.8,
-          "thicknessMm": 5
+          "thicknessMm": 5.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "uma2-r3-mt-flf2s-dm20-45": {
-      "name": "MT-FLF2S · 5 mm 双色镜 · 45°（多功能板版本）",
+      "name": "LBTEK MT-FLF2S · 固定双色镜 · 面角 45° · UMA2-R3 多功能板 · H62.5",
       "category": "fixed",
-      "variant": "45° / 底销 D5",
+      "variant": "UMA2-R3 / H62.5 / 固定双色镜",
       "primitive": "mirror",
       "tier": 1,
       "opticalAxisHeightMm": 62.5,
@@ -17945,17 +19564,13 @@
       "apertureInch": 2,
       "family": "dichroic",
       "layout": {
-        "opticalSurfaceAngleDeg": 45,
-        "opticalFrontNormalDeg": 135,
-        "minimumAlignedMountingHoles": 4,
-        "placementAllowed": true,
-        "opticalBackfaceBlocking": false,
-        "opticalClearApertureVerified": false,
-        "opticalType": "dichroic",
         "opticalCenterMm": {
-          "xMm": 0,
-          "yMm": 0
+          "xMm": 0.0,
+          "yMm": -0.0
         },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": false,
         "mountingHoleOffsetsMm": [
           {
             "xMm": -12.5,
@@ -17974,6 +19589,8 @@
             "yMm": 12.5
           }
         ],
+        "opticalType": "dichroic",
+        "placementAllowed": true,
         "baseBoundsMm": {
           "xMin": -17.5,
           "xMax": 17.5,
@@ -17981,24 +19598,39 @@
           "yMax": 17.5
         },
         "collisionBoundsMm": {
-          "xMin": -21.3,
-          "xMax": 30.8,
+          "xMin": -21.4,
           "yMin": -30.8,
-          "yMax": 21.3
-        }
+          "xMax": 30.8,
+          "yMax": 21.4
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
       },
       "opticalSlots": [
         {
           "type": "optic",
           "diameterMm": 50.8,
-          "thicknessMm": 5
+          "thicknessMm": 5.0
         }
-      ]
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF2S",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-flf2s",
+        "boardId": "custom-uma2-r3"
+      }
     },
     "l532-mt-am1s5-45-h2-uma1-r10": {
       "name": "MT-AM1S5 · 双电机 H2 · 45° · UMA1-R10",
       "category": "motor",
-      "variant": "H2 双电机 / 45° / UMA1-R10"
+      "variant": "H2 双电机 / 45° / UMA1-R10",
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "waveplate-motorized-yxra40-r1": {
       "name": "电动旋转波片架 YXRA40-A1 R1",
@@ -18065,7 +19697,6 @@
       "category": "motor",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -18119,14 +19750,18 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-flip-0",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "motor-1-45-flip-3dp-r1": {
       "name": "电动反射镜 · 1 inch · 45° · 前摆共面 3DP R1",
       "category": "motor",
       "variant": "1 inch",
       "primitive": "mirror",
-      "tier": 1,
       "opticalAxisHeightMm": 62.5,
       "opticalBackfaceBlocking": true,
       "actuation": "motorized",
@@ -18180,7 +19815,12 @@
           "type": "mirror",
           "diameterMm": 25.4
         }
-      ]
+      ],
+      "supersededBy": {
+        "id": "uma1-r10-mt-am1s5-h2-flip-45",
+        "yawCorrectionDeg": 0,
+        "recheckAnchor": true
+      }
     },
     "uvfc46-uma1-r1": {
       "name": "近紫外光纤准直器 · 4.6 mm · UMA1-R10",
@@ -18239,6 +19879,2031 @@
       "layout": {
         "placementAllowed": false,
         "opticalType": "empty"
+      }
+    },
+    "uma1-r10-louc1-dr-manual-0": {
+      "name": "Kungshu LOUC1-DR · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0038,
+          "yMm": -1.80600346
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -25.6,
+          "yMin": -32.4,
+          "xMax": 24.4,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        -1.80600346,
+        -0.0038
+      ]
+    },
+    "uma1-r10-louc1-dr-manual-45": {
+      "name": "Kungshu LOUC1-DR · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 1.2797243,
+          "yMm": -1.27435029
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -39.8,
+          "xMax": 39.8,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        -1.80600346,
+        -0.0038
+      ]
+    },
+    "uma1-r10-louc1-dr-motor-0": {
+      "name": "Kungshu LOUC1-DR · 电动反射镜 · 双电机 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0038,
+          "yMm": -1.80600346
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -29.2,
+          "yMin": -61.0,
+          "xMax": 29.2,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 180,
+        "supportId": "ks1-m02-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        -1.80600346,
+        -0.0038
+      ],
+      "motorSupport": "KS1-M02-UMA1-R1"
+    },
+    "uma1-r10-louc1-dr-motor-45": {
+      "name": "Kungshu LOUC1-DR · 电动反射镜 · 双电机 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 1.2797243,
+          "yMm": -1.27435029
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -63.3,
+          "xMax": 63.3,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-DR",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "kungshu-louc1-dr",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 180,
+        "supportId": "ks1-m02-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        -1.80600346,
+        -0.0038
+      ],
+      "motorSupport": "KS1-M02-UMA1-R1"
+    },
+    "uma1-r10-louc1-ll-manual-0": {
+      "name": "Kungshu LOUC1-LL · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.0038,
+          "yMm": 0.09340593
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -24.4,
+          "yMin": -35.7,
+          "xMax": 25.6,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "smallOffsetRequiresCompensator": false
+    },
+    "uma1-r10-louc1-ll-manual-45": {
+      "name": "Kungshu LOUC1-LL · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.06873497,
+          "yMm": 0.06336096
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -42.1,
+          "xMax": 42.1,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "smallOffsetRequiresCompensator": false,
+      "apertureReview": {
+        "outgoingDiameterMm": 16,
+        "sectionHitsHolder": true,
+        "calibrated": false
+      }
+    },
+    "uma1-r10-louc1-ll-motor-0": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.0038,
+          "yMm": 0.09340593
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -29.2,
+          "yMin": -64.2,
+          "xMax": 29.2,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 0,
+        "supportId": "ks1-m02-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "motorSupport": "KS1-M02-UMA1-R1",
+      "smallOffsetRequiresCompensator": false
+    },
+    "uma1-r10-louc1-ll-motor-45": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.06873497,
+          "yMm": 0.06336096
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -65.7,
+          "xMax": 65.7,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "bridgeId": "ks1-m01-h2d1-r1",
+        "bridgeYawDeg": 0,
+        "supportId": "ks1-m02-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "motorSupport": "KS1-M02-UMA1-R1",
+      "smallOffsetRequiresCompensator": false,
+      "apertureReview": {
+        "outgoingDiameterMm": 16,
+        "sectionHitsHolder": true,
+        "calibrated": false
+      }
+    },
+    "uma1-r10-louc1-ll-motor-front-0": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机前置 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机前置",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.0038,
+          "yMm": 0.09340593
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -32.5,
+          "yMin": -38.7,
+          "xMax": 29.2,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "supportId": "llf1-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "motorSupport": "LLF1-UMA1-R1",
+      "driveModule": "LLFrontDrive0",
+      "smallOffsetRequiresCompensator": false
+    },
+    "uma1-r10-louc1-ll-motor-front-45": {
+      "name": "Kungshu LOUC1-LL · 电动反射镜 · 双电机前置 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机前置",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.06873497,
+          "yMm": 0.06336096
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -28.5,
+          "yMin": -48.0,
+          "xMax": 48.0,
+          "yMax": 25.3
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 2.711689,
+        "supportId": "llf1-uma1-r1"
+      },
+      "openSurfaces": true,
+      "referenceCenterUVmm": [
+        0.09340593,
+        0.0038
+      ],
+      "motorSupport": "LLF1-UMA1-R1",
+      "driveModule": "LLFrontDrive45",
+      "smallOffsetRequiresCompensator": false,
+      "apertureReview": {
+        "outgoingDiameterMm": 16,
+        "sectionHitsHolder": true,
+        "calibrated": false
+      }
+    },
+    "uma1-r10-mt-am1s5-0": {
+      "name": "LBTEK MT-AM1S5 · 手动可调反射镜 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.2
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -25.6,
+          "yMin": -30.6,
+          "xMax": 25.6,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10"
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r10-mt-am1s5-45": {
+      "name": "LBTEK MT-AM1S5 · 手动可调反射镜 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "adjustable",
+      "variant": "UMA1-R10 / H62.5 / 手动可调反射镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "manual",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.14142136,
+          "yMm": 0.14142136
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -39.0,
+          "xMax": 39.0,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10"
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r10-mt-am1s5-h2-0": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机 H2 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机 H2",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.2
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -30.6,
+          "yMin": -58.5,
+          "xMax": 32.1,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r10-mt-am1s5-h2-45": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机 H2 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机 H2",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.14142136,
+          "yMm": 0.14142136
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -62.9,
+          "xMax": 64.0,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "rear",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r10-mt-am1s5-h2-flip-0": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机前摆 · 面角 0° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机前摆",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.2
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -30.6,
+          "yMin": -33.5,
+          "xMax": 30.6,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false,
+        "planningApertureMm": 25.4
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r10-mt-am1s5-h2-flip-45": {
+      "name": "LBTEK MT-AM1S5 · 电动反射镜 · 双电机前摆 · 面角 45° · UMA1-R10 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA1-R10 / H62.5 / 电动反射镜 · 双电机前摆",
+      "primitive": "mirror",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.14142136,
+          "yMm": -0.14142136
+        },
+        "opticalFrontNormalDeg": -45,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -45.3,
+          "yMin": -30.0,
+          "xMax": 30.0,
+          "yMax": 45.3
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false,
+        "planningApertureMm": 25.4
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM1S5",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "mt-am1s5",
+        "boardId": "custom-uma1-r10",
+        "motorPosition": "front",
+        "driveRodIds": {
+          "long": "custom-motor-h2d1-l-r2",
+          "short": "motor-adapter-m3"
+        },
+        "driveRodLengthsMm": {
+          "long": 46.731689,
+          "short": 11
+        },
+        "lowRailOffsetMm": 0
+      },
+      "frontOffsetMm": 0.2
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-0": {
+      "name": "LBTEK MT-FLF1S · 固定双色镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
+      "category": "fixed",
+      "variant": "UMA1-R8 / H62.5 / 固定双色镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": false,
+      "actuation": "fixed",
+      "apertureInch": 1,
+      "family": "dichroic",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": -2.8
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": false,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "dichroic",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -20.7,
+          "xMax": 17.7,
+          "yMax": 19.2
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "optic",
+          "diameterMm": 25.4,
+          "thicknessMm": 3.2
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      },
+      "heightShimMm": 0.4
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-45": {
+      "name": "LBTEK MT-FLF1S · 固定双色镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
+      "category": "fixed",
+      "variant": "UMA1-R8 / H62.5 / 固定双色镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": false,
+      "actuation": "fixed",
+      "apertureInch": 1,
+      "family": "dichroic",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 1.97989899,
+          "yMm": -1.97989899
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": false,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "dichroic",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.8,
+          "yMin": -20.0,
+          "xMax": 20.0,
+          "yMax": 17.8
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "optic",
+          "diameterMm": 25.4,
+          "thicknessMm": 3.2
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      },
+      "heightShimMm": 0.4
+    },
+    "uma1-r8-mt-flf1s-h625-0": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 0° · UMA1-R8 多功能板 · H62.5",
+      "category": "fixed",
+      "variant": "UMA1-R8 / H62.5 / 固定反射镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "fixed",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.0
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -20.7,
+          "xMax": 17.7,
+          "yMax": 19.2
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      },
+      "heightShimMm": 0.4
+    },
+    "uma1-r8-mt-flf1s-h625-45": {
+      "name": "LBTEK MT-FLF1S · 固定反射镜 · 面角 45° · UMA1-R8 多功能板 · H62.5",
+      "category": "fixed",
+      "variant": "UMA1-R8 / H62.5 / 固定反射镜",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "fixed",
+      "apertureInch": 1,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.0
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.8,
+          "yMin": -20.0,
+          "xMax": 20.0,
+          "yMax": 17.8
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 25.4,
+          "thicknessMm": 6.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-FLF1S",
+        "board": "UMA1-R8",
+        "multifunction": true,
+        "holderId": "mt-flf1s",
+        "boardId": "custom-uma1-r8"
+      },
+      "heightShimMm": 0.4
+    },
+    "uma2-r3-mt-am2s5-h2-0": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 90° · UMA2-R3 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA2-R3 / H62.5 / 电动反射镜 · 双电机 H2",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 2,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": -0.0,
+          "yMm": 0.0
+        },
+        "opticalFrontNormalDeg": 180,
+        "opticalSurfaceAngleDeg": 90,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -17.7,
+          "yMin": -39.2,
+          "xMax": 40.7,
+          "yMax": 42.2
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 50.8,
+          "thicknessMm": 12.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-mt-am2s5-h2-45": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 45° · UMA2-R3 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA2-R3 / H62.5 / 电动反射镜 · 双电机 H2",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 2,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": -0.0
+        },
+        "opticalFrontNormalDeg": 135,
+        "opticalSurfaceAngleDeg": 45,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -31.0,
+          "yMin": -56.4,
+          "xMax": 56.4,
+          "yMax": 32.9
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 50.8,
+          "thicknessMm": 12.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "uma2-r3-mt-am2s5-h2-90": {
+      "name": "LBTEK MT-AM2S5 · 电动反射镜 · 双电机 H2 · 面角 0° · UMA2-R3 多功能板 · H62.5",
+      "category": "motor",
+      "variant": "UMA2-R3 / H62.5 / 电动反射镜 · 双电机 H2",
+      "primitive": "mirror",
+      "tier": 1,
+      "opticalAxisHeightMm": 62.5,
+      "opticalBackfaceBlocking": true,
+      "actuation": "motorized",
+      "apertureInch": 2,
+      "family": "mirror",
+      "layout": {
+        "opticalCenterMm": {
+          "xMm": 0.0,
+          "yMm": 0.0
+        },
+        "opticalFrontNormalDeg": 90,
+        "opticalSurfaceAngleDeg": 0,
+        "opticalBackfaceBlocking": true,
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5
+          }
+        ],
+        "opticalType": "mirror",
+        "placementAllowed": true,
+        "baseBoundsMm": {
+          "xMin": -17.5,
+          "xMax": 17.5,
+          "yMin": -17.5,
+          "yMax": 17.5
+        },
+        "collisionBoundsMm": {
+          "xMin": -39.2,
+          "yMin": -40.7,
+          "xMax": 42.2,
+          "yMax": 17.7
+        },
+        "minimumAlignedMountingHoles": 4,
+        "opticalClearApertureVerified": false
+      },
+      "opticalSlots": [
+        {
+          "type": "mirror",
+          "diameterMm": 50.8,
+          "thicknessMm": 12.0
+        }
+      ],
+      "mount": {
+        "brand": "LBTEK",
+        "model": "MT-AM2S5",
+        "board": "UMA2-R3",
+        "multifunction": true,
+        "holderId": "new-r3-vendor-mt-am2s5",
+        "boardId": "custom-uma2-r3",
+        "motorPosition": "front"
+      }
+    },
+    "LL-UMA1-LP": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · LP",
+      "category": "filter",
+      "primitive": "lens_filter",
+      "family": "LL-UMA1",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "actuation": "manual",
+      "layout": {
+        "opticalFrontNormalDeg": -91.8,
+        "opticalSurfaceAngleDeg": -181.8,
+        "opticalCenterMm": {
+          "xMm": 0.0008641737062306198,
+          "yMm": -0.09347920258862762
+        },
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          }
+        ],
+        "opticalType": "filter",
+        "collisionBoundsMm": {
+          "xMin": -24.904297615027097,
+          "yMin": -17.500000000000007,
+          "xMax": 25.223572378739995,
+          "yMax": 36.05977491900662
+        },
+        "placementAllowed": true
+      },
+      "opticalSlots": [
+        {
+          "type": "filter",
+          "diameterMm": 25.4,
+          "thicknessMm": 3.2
+        }
+      ],
+      "presetDeg": -1.8,
+      "openSurfaces": true,
+      "kitMap": "LL-UMA1-LP",
+      "referenceCenterUVmm": [
+        0.0934059318930025,
+        0.0038
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
+      }
+    },
+    "LL-UMA1-N13": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N13",
+      "category": "filter",
+      "primitive": "lens_filter",
+      "family": "LL-UMA1",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "actuation": "manual",
+      "layout": {
+        "opticalFrontNormalDeg": -9.217474411461007,
+        "opticalSurfaceAngleDeg": -99.21747441146101,
+        "opticalCenterMm": {
+          "xMm": 0.09280851636395149,
+          "yMm": -0.01121103934175467
+        },
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          }
+        ],
+        "opticalType": "filter",
+        "collisionBoundsMm": {
+          "xMin": -38.695099390183564,
+          "yMin": -22.623671250641454,
+          "xMax": 17.500000000000004,
+          "yMax": 29.440301224610774
+        },
+        "placementAllowed": true
+      },
+      "opticalSlots": [
+        {
+          "type": "filter",
+          "diameterMm": 25.4,
+          "thicknessMm": 3.2
+        }
+      ],
+      "presetDeg": -9.217474411461005,
+      "openSurfaces": true,
+      "kitMap": "LL-UMA1-N13",
+      "referenceCenterUVmm": [
+        0.0934059318930025,
+        0.0038
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
+      }
+    },
+    "LL-UMA1-N2": {
+      "name": "工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N2",
+      "category": "filter",
+      "primitive": "lens_filter",
+      "family": "LL-UMA1",
+      "tier": 2,
+      "opticalAxisHeightMm": 62.5,
+      "actuation": "manual",
+      "layout": {
+        "opticalFrontNormalDeg": 9.217474411461007,
+        "opticalSurfaceAngleDeg": -80.78252558853899,
+        "opticalCenterMm": {
+          "xMm": 0.09159113131709853,
+          "yMm": 0.018712904019799644
+        },
+        "mountingHoleOffsetsMm": [
+          {
+            "xMm": -12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": -12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": -12.5,
+            "boreDiameterMm": 6.4
+          },
+          {
+            "xMm": 12.5,
+            "yMm": 12.5,
+            "boreDiameterMm": 6.4
+          }
+        ],
+        "opticalType": "filter",
+        "collisionBoundsMm": {
+          "xMin": -38.69631675880324,
+          "yMin": -30.20118222532906,
+          "xMax": 17.500000000000004,
+          "yMax": 21.810395014491952
+        },
+        "placementAllowed": true
+      },
+      "opticalSlots": [
+        {
+          "type": "filter",
+          "diameterMm": 25.4,
+          "thicknessMm": 3.2
+        }
+      ],
+      "presetDeg": 9.217474411461005,
+      "openSurfaces": true,
+      "kitMap": "LL-UMA1-N2",
+      "referenceCenterUVmm": [
+        0.0934059318930025,
+        0.0038
+      ],
+      "mount": {
+        "brand": "Kungshu",
+        "model": "LOUC1-LL",
+        "board": "UMA1-R10",
+        "multifunction": true,
+        "holderId": "LOUC1-LL",
+        "boardId": "UMA1-R10"
       }
     }
   },

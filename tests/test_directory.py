@@ -13,8 +13,8 @@ MIRROR = "motor-1-45-flip-3dp-r1"
 class Directory(unittest.TestCase):
     def test_indices_do_not_become_inventory(self):
         stats = directory.summary()
-        self.assertEqual(stats["directory"], dict(boards=33, components=556, records=224, kits=326))
-        self.assertEqual(stats["kit_tiers"], {"1": 149, "2": 88})
+        self.assertEqual(stats["directory"], dict(boards=33, components=560, records=298, kits=352))
+        self.assertEqual(stats["kit_tiers"], {"1": 144, "2": 75})
         self.assertEqual(stats["selection_lbtek"], 89)
         self.assertEqual(stats["selection_skus"], 92)
         self.assertEqual(stats["families"], 28)
@@ -43,10 +43,10 @@ class Directory(unittest.TestCase):
         def kit(k):
             return directory.lookup(k)["entries"]["kits"]
 
-        self.assertEqual(directory.summary()["kits_with_holes"], 226)
+        self.assertEqual(directory.summary()["kits_with_holes"], 252)
         primary = [r for r in directory.search(table="kits") if r.get("tier") == 1]
         self.assertEqual(
-            sum(bool(r.get("layout", {}).get("mountingHoleOffsetsMm")) for r in primary), 142
+            sum(bool(r.get("layout", {}).get("mountingHoleOffsetsMm")) for r in primary), 137
         )
         for k in (MIRROR, "uma1-r8-mt-am1s5-45"):
             part = kit(k)
@@ -79,9 +79,12 @@ class Directory(unittest.TestCase):
         kit = directory.lookup("compact-beam-dump-bd1-r2")["entries"]["kits"]
         self.assertEqual(kit["layout"]["opticalGeometryEvidence"]["incomingAxis"], [1, 0, 0])
 
-    def test_all_149_projections_and_replays(self):
-        names = [x["id"] for x in directory.search(table="kits") if x.get("tier") == 1]
-        self.assertEqual(len(names), 149)
+    def test_all_projections_and_replays_including_legacy(self):
+        rows = directory.search(table="kits", include_legacy=True)
+        names = {r["id"] for r in rows if "teaching" in directory.lookup(r["id"])["entries"]}
+        self.assertEqual(len(names), 183)
+        self.assertEqual(len(names), directory.summary()["teaching_cases"])
+        self.assertTrue({r["id"] for r in rows if r.get("tier") == 1} <= names)
         for name in names:
             with self.subTest(name=name):
                 item = directory.lookup(name)["entries"]

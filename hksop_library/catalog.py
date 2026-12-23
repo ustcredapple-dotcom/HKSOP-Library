@@ -8,7 +8,15 @@ from urllib.parse import urlsplit
 
 from hksop_language.core import PI, ident, ids, loads
 
-__all__ = ["catalog", "lookup", "select", "check_part", "native_lens", "native_mount"]
+__all__ = [
+    "catalog",
+    "lookup",
+    "select",
+    "select_mounts",
+    "check_part",
+    "native_lens",
+    "native_mount",
+]
 
 
 @lru_cache(maxsize=1)
@@ -94,6 +102,8 @@ def _matches(row, name, requested):
         return len(actual) == len(requested) and all(
             _number(v) is not None and v == _number(t) for v, t in zip(actual, requested)
         )
+    if name == "brand" and isinstance(actual, str):
+        return actual.casefold() == requested.casefold()
     return actual == requested
 
 
@@ -101,7 +111,8 @@ def select(kind, wavelength_nm, **filters):
     """Match an inclusive wavelength band and exact, min_ or max_ filters.
 
     For a mechanical mount the wavelength may be None. Unspecified catalog
-    quantities never satisfy a filter. Results have deterministic SKU order.
+    quantities never satisfy a filter. Return stable SKU order, not a recommendation.
+    Use select_mounts for ranked bare holders or directory.mirror_mounts for assemblies.
     """
     wave = _number(wavelength_nm)
     if not (kind == "mount" and wavelength_nm is None) and (wave is None or wave <= 0):
@@ -117,6 +128,19 @@ def select(kind, wavelength_nm, **filters):
         if all(_matches(row, name, value) for name, value in filters.items()):
             found.append(sku)
     return sorted(found)
+
+
+def select_mounts(**filters):
+    """Rank eligible bare holders, preferring LBTEK over unverified mechanical proxies."""
+    return sorted(
+        select("mount", None, **filters),
+        key=lambda sku: (
+            _parts()[sku]["brand"] != "LBTEK",
+            _parts()[sku]["diameter_mm"] != Fraction(127, 5),
+            sku == "LOUC1-DR",
+            sku,
+        ),
+    )
 
 
 def check_part(sku, kind, wavelength_nm, **filters):

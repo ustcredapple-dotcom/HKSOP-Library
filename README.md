@@ -2,7 +2,7 @@
 
 **按 ID 找器件，按端口找能力，按证据决定能否用于设计。** 日常摆放以完整模块为单位。例如光高 62.5 mm 和 75 mm 的两个装配版本应保留各自的几何、映射和版本。镜片提供光学性质，镜架提供可调范围，执行器提供控制能力。
 
-[公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md) · [可调器件与回装](docs/mounts.zh-CN.md)
+[镜架选型与一英寸通用杆](docs/mirror-mounts.zh-CN.md) · [公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md) · [可调器件与回装](docs/mounts.zh-CN.md)
 
 Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接合同)。标准件不能满足时，先按原 LX7、AI21、L50 组合求解。回执必须覆盖全部工位，保留未完成的设计与受阻的实模。
 
@@ -10,10 +10,10 @@ Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接�
 
 | 入口 | 本次公开范围 | 可用于 |
 | --- | --- | --- |
-| `records` | 224 条整理记录，含 23 个理想模型 | 检索名称、型号与版本 |
-| `components`、`kits`、`boards` | 556 条零件、326 条组件、33 条板件目录 | 查 ID 和类别，部分含名义光高和驱动类型 |
-| `kits.tier` | 主选 149，备选 88 | 布局候选筛选 |
-| `teaching` | 149 个主选 ID 关联 149 个可回放的局部算例 | 检验端口、单位和正反算，不能代替逐件标定 |
+| `records` | 298 条整理记录，含 23 个理想模型 | 检索名称、型号与版本 |
+| `components`、`kits`、`boards` | 560 条零件、352 条组件、33 条板件目录 | 查 ID 和类别，部分含名义光高和驱动类型 |
+| `kits.tier` | 主选 144，备选 75 | 布局候选筛选 |
+| `teaching` | 183 个可回放的局部算例，覆盖全部 144 个主选 ID 和部分备选、历史 ID | 检验端口、单位和正反算，不能代替逐件标定 |
 | `ideal` | 23 个理想模型 | 估算光程、群延迟、偏振、光斑等 |
 | `standard_kits` | 21 个原有标准光学装配姿态 | 在原模型的适用域内调用 `bench_kit` |
 | `lbtek` | 89 个 LBTEK 记录，另列 3 个未证实可互换的代理记录 | 以 LBTEK 为优先来源，按波段、类别和口径筛选 |
@@ -22,12 +22,25 @@ Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接�
 
 这些索引存在重叠，不能相加作为库存。公开目录按字段选取，不包含实验项目源文件、私有 CAD、生产图、厂商附件或完整装配清单。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
 
+## 选择镜架
+
+按镜片尺寸、光高、镜面角、朝向和驱动方式匹配总装，再优先选多功能板和 LBTEK 镜架。手动默认 MT-AM1S5 配 UMA1-R10，电动默认同型号的 H2 版。指定前置、后置或工术 LL、DR 时保留明确要求。没有合适的装配时 `selected` 为 `null`。
+
+```sh
+hksop-library mirror
+hksop-library mirror --actuation motorized --diameter-mm 25.4 --surface-deg 45
+hksop-library mirror --model LL --motor-position front --surface-deg 45
+hksop-library mirror --role dichroic --diameter-mm 25.4 --thickness-mm 3.2
+```
+
+一英寸电动镜架每套用一根 H2D1-L 和一根 11 mm M3 转 H2 短杆。工术换杆时搭配台阶支架。参见[杆件、支架和光面基准](docs/mirror-mounts.zh-CN.md)。旧 ID 仍可用 `show` 查阅，批量检索旧版时使用 `search --include-legacy`。
+
 ## 先查安装基准
 
-`hksop-library show uma1-r8-mt-am1s5-45` 给出该装配的目录条目。`entries.kits.layout` 保留底座孔偏移、光心和静态包络等可公开的安装接口。立方分束器的分光面角度取 `pbsDiagonalAngleLocalDeg`。部分构型的 `opticalSurfaceAngleDeg` 相差 90°，不可代用。光高在 `entries.kits.opticalAxisHeightMm`。同一 ID 的 `teaching` 只提供算例。检查 `placementAllowed`、修订、适用口径与选装镜片。具体排板与验收规则由 [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) 维护。
+`hksop-library show uma1-r10-mt-am1s5-45` 给出该装配的目录条目。`entries.kits.layout` 保留底座孔偏移、光心和静态包络等可公开的安装接口。立方分束器的分光面角度取 `pbsDiagonalAngleLocalDeg`。部分构型的 `opticalSurfaceAngleDeg` 相差 90°，不可代用。光高在 `entries.kits.opticalAxisHeightMm`。同一 ID 的 `teaching` 只提供算例。检查 `placementAllowed`、修订、适用口径与选装镜片。具体排板与验收规则由 [Layer](https://github.com/ustcredapple-dotcom/HKSOP-Layer) 维护。
 
-- 在 149 个主选 ID 中，142 个提供非空孔位。包含备选在内共有 226 个 ID 提供孔位。没有给出的字段保留未知，不能由另一个型号补齐。`status` 为 `blocked` 或 `reference` 的套件不能按已有可用装配参与验收。
-- `mountingHoleOffsetsMm` 和 `opticalCenterMm` 都在同一个安装基准下。旋转套件时一起旋转。落孔后按光心计算传播。UMA1 的柱轴与名义光心重合，后置 MFT 头的参考点则沿局部 Y 偏 9.55 mm。
+- 在 144 个主选 ID 中，137 个提供非空孔位。主选与备选合计 207 个有孔位，全目录含历史条目共 252 个有孔位。没有给出的字段保留未知，不能由另一个型号补齐。`status` 为 `blocked` 或 `reference` 的套件不能按已有可用装配参与验收。
+- `mountingHoleOffsetsMm` 和 `opticalCenterMm` 都在同一个安装基准下。旋转套件时一起旋转。落孔后按光心计算传播。UMA1 的柱轴与光心可能有偏移。以各装配的实际光面基准为准。后置 MFT 头的参考点沿局部 Y 偏 9.55 mm。
 - `collisionBoundsMm` 给出向外取到 0.1 mm 的静态矩形，适合早期排除冲突。实际外形、运动范围、工具与光束净空另验。`opticalSlots` 只保留几何选配信息。镜架、所装光学件和实测标定各自有独立证据。
 - 已登记板型有明确 `pitchMm` 和 `edgeOffsetMm` 时保留这两项。真实板的缺孔、沉孔和禁用区仍需读对应版本的完整孔表。此公开目录不分发原始 CAD、投影、生产图或实验装配表。
 
@@ -44,22 +57,22 @@ hksop-library search 电动反射镜 --table kits
 hksop-library mount-blocks
 hksop-library search --field tg
 hksop-library trace ideal-delay
-hksop-library show motor-1-45-flip-3dp-r1
-hksop-library route motor-1-45-flip-3dp-r1 +Y
-hksop-library route motor-1-45-flip-3dp-r1 +X
-hksop-library solve motor-1-45-flip-3dp-r1
+hksop-library show uma1-r10-mt-am1s5-h2-flip-45
+hksop-library route uma1-r10-mt-am1s5-h2-flip-45 +Y
+hksop-library route uma1-r10-mt-am1s5-h2-flip-45 +X
+hksop-library solve uma1-r10-mt-am1s5-h2-flip-45
 python3 -B -m unittest discover -s tests
 ```
 
 该 45° 模块的 `+Y` 入射沿 `+X` 出射。`+X` 入射打到背面，状态为 `blocked`。未列明的方向返回 `unknown`。`route` 只查名义方向，实际命中、光斑和净口径另验。`solve` 展示在正面局部坐标系内反求入射角的教学问题，算例的输入变量不能当作电机行程。
 
-85 个主选算例只覆盖名义正面光线或升降段，另 64 个是附条件的子问题。查看 `show` 获取假设、缺口和省略端口。它们没有被作为同 ID 标定器件注册。已有 `bench@1` 等物理操作和通用程序继续独立维护。
+80 个主选算例只覆盖名义正面光线或升降段，另 64 个是附条件的子问题。查看 `show` 获取假设、缺口和省略端口。它们没有被作为同 ID 标定器件注册。已有 `bench@1` 等物理操作和通用程序继续独立维护。
 
 已安装 Layer 时可以把同一份请求直接交给它。
 
 ```sh
 hksop-library request ideal-delay | hksop trace
-hksop-library request motor-1-45-flip-3dp-r1 --for-action solve | hksop solve
+hksop-library request uma1-r10-mt-am1s5-h2-flip-45 --for-action solve | hksop solve
 hksop-library read ./module | hksop trace
 ```
 

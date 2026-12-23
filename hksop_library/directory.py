@@ -47,7 +47,98 @@ def _inputs_and_outputs(d):
     return {"in": m["in"], "out": m["out"], "fields": sorted(d.get("units", {}))}
 
 
-def search(term="", *, table=None, field=None):
+def _mount_order(row):
+    """Rank complete assemblies after matching their physical constraints."""
+    mount = row["mount"]
+    return (
+        not mount["multifunction"],
+        mount["brand"] != "LBTEK",
+        row.get("apertureInch") != 1,
+        row["tier"],
+        mount["model"] == "LOUC1-DR",
+        row["layout"].get("opticalSurfaceAngleDeg", 0) % 90 != 45,
+        mount.get("motorPosition") == "front",
+        row["id"],
+    )
+
+
+def mirror_mounts(
+    *,
+    actuation=None,
+    motor_position=None,
+    diameter_mm=None,
+    height_mm=None,
+    surface_deg=None,
+    normal_deg=None,
+    thickness_mm=None,
+    brand=None,
+    model=None,
+    board=None,
+    role="mirror",
+):
+    """Find current complete mirror seats. Angles describe the local optical plane.
+
+    Filter the glass, pose, actuation and explicit choices before applying either
+    preference. An absent size means that the caller permits any registered size.
+    Never infer the mounting plate from a kit's name or an optic's brand.
+    """
+    core.check(motor_position in (None, "front", "rear"), "Unknown motor position")
+    if actuation is None:
+        actuation = "fixed" if role == "dichroic" else "motorized" if motor_position else "manual"
+    core.check(actuation in ("manual", "fixed", "motorized"), "Unknown actuation")
+    core.check(role in ("mirror", "dichroic"), "Unknown reflecting interface")
+    labels = {
+        k: core.label(v).casefold()
+        for k, v in (("brand", brand), ("model", model), ("board", board))
+        if v is not None
+    }
+    if labels.get("model") in {"ll", "dr"}:
+        labels["model"] = "louc1-" + labels["model"]
+    limits = {
+        "diameterMm": diameter_mm,
+        "thicknessMm": thickness_mm,
+        "opticalAxisHeightMm": height_mm,
+        "opticalSurfaceAngleDeg": surface_deg,
+        "opticalFrontNormalDeg": normal_deg,
+    }
+    periods = {"opticalSurfaceAngleDeg": 180, "opticalFrontNormalDeg": 360}
+    requested = {}
+    for key, value in limits.items():
+        if value is not None:
+            n = catalog._number(value)
+            core.check(n is not None and (key in periods or n > 0), f"Invalid {key}")
+            requested[key] = n
+
+    def matches(key, value):
+        if value is None:
+            return False
+        diff = value - requested[key]
+        return diff % periods[key] == 0 if key in periods else diff == 0
+
+    result = []
+    for key, row in _data("directory")["kits"].items():
+        seat = row.get("mount")
+        layout = row.get("layout", {})
+        if (
+            not seat
+            or row.get("tier") not in (1, 2)
+            or row.get("actuation") != actuation
+            or (motor_position is not None and seat.get("motorPosition") != motor_position)
+            or row.get("family") != role
+            or layout.get("opticalType") != role
+            or layout.get("placementAllowed") is not True
+            or any((seat.get(k) or "").casefold() != v for k, v in labels.items())
+        ):
+            continue
+        if any(
+            all(matches(k, slot.get(k, layout.get(k, row.get(k)))) for k in requested)
+            for slot in row.get("opticalSlots", ())
+        ):
+            result.append(dict(id=key, **row))
+    return deepcopy(sorted(result, key=_mount_order))
+
+
+def search(term="", *, table=None, field=None, include_legacy=False):
     """Match names and filter ideal models by actual input/output field names."""
     if table == "objectives":
         core.check(field is None, "--field filters ideal models only")
@@ -57,9 +148,15 @@ def search(term="", *, table=None, field=None):
     if field is not None:
         core.ident(field)
     matches = []
+    query = term.casefold()
+    if query in {"ll", "dr"}:
+        query = "louc1-" + query
     for key in TABLES if table is None else [table]:
         for name, row in _data("directory")[key].items():
-            if term.casefold() not in " ".join([name, *map(str, row.values())]).casefold():
+            archived = row.get("supersededBy") or "--history-" in name
+            if archived and not include_legacy and term.casefold() != name.casefold():
+                continue
+            if query not in " ".join([name, *map(str, row.values())]).casefold():
                 continue
             data = dict(table=key, id=name, **row)
             if key == "records" and name in _data("ideal"):
@@ -70,6 +167,11 @@ def search(term="", *, table=None, field=None):
             matches.append(data)
     if table is None and term and field is None:
         matches.extend(objectives.search(term))
+    # Reorder just the matched seat positions, keeping unrelated results stable.
+    positions = [i for i, v in enumerate(matches) if v.get("table") == "kits" and "mount" in v]
+    seats = sorted((matches[i] for i in positions), key=_mount_order)
+    for i, seat in zip(positions, seats, strict=True):
+        matches[i] = seat
     return deepcopy(matches)
 
 

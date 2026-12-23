@@ -28312,5 +28312,5026 @@
       "inputs": [],
       "outputs": []
     }
+  },
+  "uma1-r8-mt-am1-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_am1_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-am1-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-am1-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_am1_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-am1-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-am1-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r8-mt-am1-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_am1_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-am1-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-am1-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_am1_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-am1-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-am1-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-lc2m-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "grazing",
+        "-Y": "grazing",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-lc2m-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-lc2m-90": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_lc2m_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-lc2m-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-lc2m-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma2-r3-louc2-dl-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "grazing",
+        "-Y": "grazing",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-louc2-dl-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-louc2-dl-90": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_louc2_dl_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-louc2-dl-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-louc2-dl-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma2-r3-mt-am2-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "grazing",
+        "-Y": "grazing",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-mt-am2-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-mt-am2-90": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-dr-manual-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_manual_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-manual-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-manual-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_manual_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-manual-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-manual-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-dr-manual-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_manual_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-manual-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-manual-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_manual_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-manual-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-manual-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-louc1-dr-motor-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_motor_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-motor-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-motor-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_motor_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-motor-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-motor-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-dr-motor-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_motor_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-motor-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-motor-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_dr_motor_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-dr-motor-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-dr-motor-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-manual-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_manual_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-manual-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-manual-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_manual_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-manual-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-manual-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-manual-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_manual_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-manual-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-manual-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_manual_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-manual-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-manual-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-motor-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-motor-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-motor-front-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_front_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-front-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-front-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_front_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-front-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-front-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-louc1-ll-motor-front-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_front_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-front-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-front-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_louc1_ll_motor_front_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-louc1-ll-motor-front-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-louc1-ll-motor-front-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-h2-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-h2-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-h2-flip-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_flip_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-flip-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-flip-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_flip_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-flip-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-flip-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r10-mt-am1s5-h2-flip-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_flip_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-flip-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-flip-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r10_mt_am1s5_h2_flip_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r10-mt-am1s5-h2-flip-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r10-mt-am1s5-h2-flip-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+Y",
+          "+X"
+        ],
+        [
+          "-X",
+          "-Y"
+        ]
+      ],
+      "excluded": {
+        "+X": "back",
+        "-Y": "back"
+      }
+    }
+  },
+  "uma1-r8-mt-flf1s-dm10-h625-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "dichroic",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Conditional_7",
+      "mode": "candidate",
+      "root": "F",
+      "maps": {
+        "F": {
+          "op": "bench_sampler",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "T",
+            "R"
+          ],
+          "params": {
+            "fields": [
+              "power"
+            ],
+            "reflectance": 0.25,
+            "eta": 1
+          }
+        }
+      },
+      "vectors": {
+        "I": {
+          "v": {
+            "power": "@u"
+          }
+        },
+        "T": {},
+        "R": {}
+      },
+      "factors": {
+        "u": {
+          "role": "control",
+          "unit": "mW",
+          "value": 10,
+          "range": [
+            0,
+            20
+          ],
+          "source": "条件算例，入射功率。不表示新增实物控制或已标定行程。"
+        }
+      },
+      "meta": {
+        "scope": "teaching_subproblem",
+        "note": "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+        "primary_id": "uma1-r8-mt-flf1s-dm10-h625-0",
+        "example_for": "uma1-r8-mt-flf1s-dm10-h625-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Conditional_7",
+      "mode": "candidate",
+      "root": "F",
+      "maps": {
+        "F": {
+          "op": "bench_sampler",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "T",
+            "R"
+          ],
+          "params": {
+            "fields": [
+              "power"
+            ],
+            "reflectance": 0.25,
+            "eta": 1
+          }
+        }
+      },
+      "vectors": {
+        "I": {
+          "v": {
+            "power": "@u"
+          }
+        },
+        "T": {},
+        "R": {}
+      },
+      "factors": {
+        "u": {
+          "role": "control",
+          "unit": "mW",
+          "value": 0,
+          "range": [
+            0,
+            20
+          ],
+          "source": "条件算例，入射功率。不表示新增实物控制或已标定行程。"
+        }
+      },
+      "meta": {
+        "scope": "teaching_subproblem",
+        "note": "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+        "primary_id": "uma1-r8-mt-flf1s-dm10-h625-0",
+        "example_for": "uma1-r8-mt-flf1s-dm10-h625-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "T.power",
+          "cmp": "==",
+          "rhs": {
+            "$q": [
+              15,
+              2
+            ]
+          }
+        },
+        {
+          "use": "target",
+          "lhs": "R.power",
+          "cmp": "==",
+          "rhs": {
+            "$q": [
+              5,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "assumptions": [
+      "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+      "输入、解域、效率与系数若不在 source_values 中，均为教学假设，非硬件标定。"
+    ],
+    "remaining": [
+      "入射面、膜系曲线、角带宽和偏振",
+      "基片折射率、实际厚度与主光线侧移"
+    ],
+    "omitted_ports": {
+      "inputs": [],
+      "outputs": []
+    }
+  },
+  "uma1-r8-mt-flf1s-dm10-h625-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "dichroic",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Conditional_8",
+      "mode": "candidate",
+      "root": "F",
+      "maps": {
+        "F": {
+          "op": "bench_sampler",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "T",
+            "R"
+          ],
+          "params": {
+            "fields": [
+              "power"
+            ],
+            "reflectance": 0.25,
+            "eta": 1
+          }
+        }
+      },
+      "vectors": {
+        "I": {
+          "v": {
+            "power": "@u"
+          }
+        },
+        "T": {},
+        "R": {}
+      },
+      "factors": {
+        "u": {
+          "role": "control",
+          "unit": "mW",
+          "value": 10,
+          "range": [
+            0,
+            20
+          ],
+          "source": "条件算例，入射功率。不表示新增实物控制或已标定行程。"
+        }
+      },
+      "meta": {
+        "scope": "teaching_subproblem",
+        "note": "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+        "primary_id": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "example_for": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Conditional_8",
+      "mode": "candidate",
+      "root": "F",
+      "maps": {
+        "F": {
+          "op": "bench_sampler",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "T",
+            "R"
+          ],
+          "params": {
+            "fields": [
+              "power"
+            ],
+            "reflectance": 0.25,
+            "eta": 1
+          }
+        }
+      },
+      "vectors": {
+        "I": {
+          "v": {
+            "power": "@u"
+          }
+        },
+        "T": {},
+        "R": {}
+      },
+      "factors": {
+        "u": {
+          "role": "control",
+          "unit": "mW",
+          "value": 0,
+          "range": [
+            0,
+            20
+          ],
+          "source": "条件算例，入射功率。不表示新增实物控制或已标定行程。"
+        }
+      },
+      "meta": {
+        "scope": "teaching_subproblem",
+        "note": "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+        "primary_id": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "example_for": "uma1-r8-mt-flf1s-dm10-h625-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "T.power",
+          "cmp": "==",
+          "rhs": {
+            "$q": [
+              15,
+              2
+            ]
+          }
+        },
+        {
+          "use": "target",
+          "lhs": "R.power",
+          "cmp": "==",
+          "rhs": {
+            "$q": [
+              5,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "assumptions": [
+      "单一入射面、波长及偏振条件下假设 T=0.75、R=0.25，未推定分色谱。",
+      "输入、解域、效率与系数若不在 source_values 中，均为教学假设，非硬件标定。"
+    ],
+    "remaining": [
+      "入射面、膜系曲线、角带宽和偏振",
+      "基片折射率、实际厚度与主光线侧移",
+      "同 ID 的 bench_mirror 仅能表示反射几何，须另给透射支路与膜系。"
+    ],
+    "omitted_ports": {
+      "inputs": [],
+      "outputs": []
+    }
+  },
+  "uma1-r8-mt-flf1s-h625-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_flf1s_h625_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-flf1s-h625-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-flf1s-h625-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_flf1s_h625_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-flf1s-h625-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-flf1s-h625-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
+  },
+  "uma1-r8-mt-flf1s-h625-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_flf1s_h625_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-flf1s-h625-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-flf1s-h625-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma1_r8_mt_flf1s_h625_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma1-r8-mt-flf1s-h625-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma1-r8-mt-flf1s-h625-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-mt-am2s5-h2-0": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_0",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-0",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-0",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "grazing",
+        "-Y": "grazing",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-mt-am2s5-h2-45": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_45",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-45",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-45",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "+X",
+          "+Y"
+        ],
+        [
+          "-Y",
+          "-X"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "-X": "back"
+      }
+    }
+  },
+  "uma2-r3-mt-am2s5-h2-90": {
+    "scope": "teaching_only",
+    "calibrated": false,
+    "manufacturing_released": false,
+    "family": "mirror",
+    "models": [
+      "bench@1"
+    ],
+    "trace": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 40,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "solve": {
+      "format": "HKSOP/0.7",
+      "id": "Case_uma2_r3_mt_am2s5_h2_90",
+      "mode": "candidate",
+      "root": "M",
+      "vectors": {
+        "I": {
+          "v": {
+            "dx": 0,
+            "da": "@input_da"
+          }
+        },
+        "O": {}
+      },
+      "maps": {
+        "M": {
+          "op": "bench_mirror",
+          "in": [
+            "I"
+          ],
+          "out": [
+            "O"
+          ],
+          "params": {
+            "fields": [
+              "dx",
+              "da"
+            ],
+            "turn": [
+              0
+            ]
+          }
+        }
+      },
+      "factors": {
+        "input_da": {
+          "role": "control",
+          "unit": "urad",
+          "value": 0,
+          "range": [
+            -100,
+            100
+          ],
+          "source": "External input variable for this numerical inversion only. No device control or travel inferred."
+        }
+      },
+      "constraints": [
+        {
+          "use": "target",
+          "lhs": "O.da",
+          "cmp": "==",
+          "rhs": 40
+        }
+      ],
+      "meta": {
+        "candidate": "uma2-r3-mt-am2s5-h2-90",
+        "scope": "Ideal unfolded local ray near a separately checked front hit. No calibration or SKU binding.",
+        "example_for": "uma2-r3-mt-am2s5-h2-90",
+        "calibrated": false,
+        "manufacturing_released": false
+      }
+    },
+    "axis": {
+      "front_pairs": [
+        [
+          "-Y",
+          "+Y"
+        ]
+      ],
+      "excluded": {
+        "+Y": "back",
+        "+X": "grazing",
+        "-X": "grazing"
+      }
+    }
   }
 }
