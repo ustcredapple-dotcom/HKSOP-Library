@@ -4,6 +4,7 @@ Paths are supplied by the host. Only selected digest-named assets are opened.
 Never follow a path from a wish or execute content from a library.
 """
 
+import math
 import os
 from fractions import Fraction as Q
 from hashlib import file_digest
@@ -15,6 +16,28 @@ from hksop_library import controls, module, mounts, records
 
 REPORT = "review.json"
 STEP = "review.step"
+
+
+# Original S5 reference pairs whose common changes with operand order or a
+# rigid change of frame. Keep both measurements even when this pose agrees.
+_SENSITIVE_S5 = {frozenset(("S5-12", "S5-29")), frozenset(("S5-15", "S5-16"))}
+
+
+def intersection_issue(left, right, forward, reverse):
+    """Classify bidirectional STEP intersections in mm³ for a held review."""
+    core.check(
+        all(math.isfinite(v) and v >= 0 for v in (forward, reverse)),
+        "Invalid intersection volume",
+    )
+    if (forward > 1e-6) != (reverse > 1e-6) or not math.isclose(
+        forward, reverse, rel_tol=1e-5, abs_tol=1e-6
+    ):
+        return "order_dependent"
+    a, _, x = left.rpartition("/")
+    b, _, y = right.rpartition("/")
+    if a == b and frozenset((x, y)) in _SENSITIVE_S5:
+        return "unstable_in_original_s5"
+    return None
 
 
 def attached(root=None):

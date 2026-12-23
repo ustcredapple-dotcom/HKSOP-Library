@@ -22,3 +22,7 @@
 Creator 核对 `controls.json` 中的修订、记录和依赖摘要、精确姿态、字节数与 STEP 哈希。库的位置由 `--library`、`HKSOP_LIBRARY` 或 Layer 的 `library.path` 提供。只打开选中的原始模型。S5、名义镜片和紧固件可以从已登记总装中按实体名取用。引用总装的来源见 `source_records`，实际采用的微调机构见 `blocks`，逐体来源见 Creator 核验输出。
 
 `hksop-library read 工位目录` 复算 `review.json` 中的选型、项目指纹、HKSOP/0.7 方向映射、受阻状态和 `review.step` 绑定。实体检查另用 `hksop-creator verify 工位目录`。原 S5 后座与名义 Ø25.4 × 6 mm 镜片有交叠。所有装镜结果保持 `blocked`，仅可回到原工位评审。旧版 `HKSOP-Mount/1` 归档仍能单独核验。通用平面模块仍使用 `module.step` 和 `mapping.json`。
+
+### 原装镜架的求交复核
+
+Creator 与 Layer 评审按两个方向求实体交集。体积阈值为 0.000001 mm³，两次结果跨越阈值或相差超过绝对容差 0.000001 mm³ 与相对容差 0.00001 中的较大值时，保留为 `order_dependent`。原始 S5 的 S5-12 与 S5-29、S5-15 与 S5-16 两对在原始 STEP 上交换顺序也可产生不同体积。同一工位即使此次双向读数一致，仍单列 `unstable_in_original_s5` 供人工复核。该规则不跨工位，不豁免镜片与后座、螺钉与滑块的交叠。

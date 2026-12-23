@@ -40,6 +40,19 @@ def wish(az=0, pitch=0, x=0, y=0, z=62.5, datum=0, **args):
 
 
 class Original(unittest.TestCase):
+    def test_ambiguous_common_is_not_a_confirmed_hit_or_clearance(self):
+        check = review.intersection_issue
+        self.assertIsNone(check("A", "B", 0, 0))
+        self.assertIsNone(check("A", "B", 0.54705939, 0.54705938))
+        self.assertEqual(check("A", "B", 0, 2.238), "order_dependent")
+        self.assertEqual(check("A", "B", 1.01e-6, 0.99e-6), "order_dependent")
+        self.assertEqual(check("A", "B", 2.0, 4.0), "order_dependent")
+        self.assertEqual(check("S5-29", "S5-12", 0, 0), "unstable_in_original_s5")
+        self.assertEqual(check("M/S5-15", "M/S5-16", 0, 0), "unstable_in_original_s5")
+        self.assertIsNone(check("M/S5-15", "N/S5-16", 1, 1))
+        with self.assertRaisesRegex(ValueError, "volume"):
+            check("A", "B", math.nan, 0)
+
     def test_pins(self):
         data = mounts.catalog()
         self.assertEqual(set(data["blocks"]), {c.C0, c.D0, c.C1, c.D1, c.L50, c.UP, c.LX, c.INDEX})
