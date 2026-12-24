@@ -1,6 +1,6 @@
 {
   "format": "HKSOP-Library/1",
-  "revision": "public-1.7.0",
+  "revision": "public-1.8.0",
   "records": [
     {
       "id": "32-XYZ-B_R2_T10_REVIEW",
@@ -19391,48 +19391,47 @@
       "name": "TXB-R6 · H12.5 · 固定孔偏置−2 mm",
       "model": "TXB-R6",
       "kind": "standard",
-      "brand": "Unknown",
-      "revision": "unversioned",
+      "brand": "Custom",
+      "revision": "R6",
       "source": {
         "id": "custom-txb-r6-offset2"
       },
-      "status": "reference",
+      "status": "review",
       "physics": {},
       "interfaces": {},
       "geometry": {
-        "planning_model": {
-          "solids": 1,
-          "bounds_mm": [
-            -32.5,
-            -32.5,
-            0.0,
-            32.5,
-            32.5,
-            12.5
-          ],
-          "manufacturing_released": false,
-          "source_sha256": "531459bdf181f6a2b0a080c34b0a2860ce6fafb6099d5be1b1481f6ccaed2e99",
-          "sha256": "4b3a36cef52fe820d5c465c4764a20e10e2f9e299b4981ae4511760e3ed6eaf1",
-          "free_surfaces": false,
-          "representation": "instance_boxes",
-          "placement_allowed": false,
-          "source_solids": 1,
-          "file": "assets/4b3a36cef52fe820d5c465c4764a20e10e2f9e299b4981ae4511760e3ed6eaf1.step"
-        }
+        "offset_mm": -2
       },
-      "manufacturing": {},
+      "manufacturing": {
+        "drawing": "34e08e547628cb0f384aaf2456d75f174626413aef64e0a55a6b9014364595b7.pdf",
+        "drawing_pages": [
+          1
+        ],
+        "projection": "first_angle",
+        "step_sha256": "7eca992b1c194068b954ee0662acde40558f7643f13dd9b0ec192b9849a85306",
+        "revision": "R6 / drawing D1",
+        "manufacturing_released": false,
+        "marking": [],
+        "evidence": "由偏孔版 STEP 核对四组通孔与沉孔及两处模型孔，材料、表面处理、螺纹及关键公差待定。"
+      },
       "bom": [],
       "assets": [
         {
-          "role": "reference",
-          "sha256": "4b3a36cef52fe820d5c465c4764a20e10e2f9e299b4981ae4511760e3ed6eaf1",
+          "role": "step",
+          "sha256": "7eca992b1c194068b954ee0662acde40558f7643f13dd9b0ec192b9849a85306",
           "extension": "step",
-          "bytes": 15535
+          "bytes": 53673
+        },
+        {
+          "role": "drawing",
+          "sha256": "34e08e547628cb0f384aaf2456d75f174626413aef64e0a55a6b9014364595b7",
+          "extension": "pdf",
+          "bytes": 88144
         }
       ],
       "limitations": [
-        "未确认对应产品页。",
-        "自建名义外形，仅供占位。复核实物型号、孔位、行程及净空。"
+        "由偏孔版 STEP 核对四组通孔与沉孔及两处模型孔，材料、表面处理、螺纹及关键公差待定。",
+        "不得用于未偏孔的 MTL1-B-R1。"
       ],
       "manufacturing_released": false
     },

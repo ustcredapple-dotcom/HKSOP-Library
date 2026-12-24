@@ -1,0 +1,400 @@
+{
+  "mt-cube-pbs-1inch-m1-r1": [
+    {
+      "id": "lbtek-pbs641-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-bs-1inch-m1-r1": [
+    {
+      "id": "lbtek-bs1455-a-purchased",
+      "quantity": 1
+    }
+  ],
+  "objective-post-ls30-6l1-r2": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "objective-post-ls30-6r1-r2": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "lbtek-ls30-6r1-purchased-stage",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-T",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-B",
+      "quantity": 1
+    }
+  ],
+  "objective-post-mt1m-r2": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "thorlabs-mt1m-purchased-stage",
+      "quantity": 1
+    },
+    {
+      "id": "MT1-T",
+      "quantity": 1
+    }
+  ],
+  "objective-post-pt1m-r2": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "thorlabs-pt1m-purchased-stage",
+      "quantity": 1
+    },
+    {
+      "id": "PT1-T",
+      "quantity": 1
+    },
+    {
+      "id": "PT1-B",
+      "quantity": 1
+    }
+  ],
+  "objective-post-ls30-6l1-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "lbtek-ls30-6l1-purchased-stage",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-T-R3-doc",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-B-R3",
+      "quantity": 1
+    }
+  ],
+  "objective-post-ls30-6r1-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "lbtek-ls30-6r1-purchased-stage",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-T-R3-doc",
+      "quantity": 1
+    },
+    {
+      "id": "LS30-B-R3",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-0p5inch-m1-r2": [
+    {
+      "id": "lbtek-pbs621-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-2inch-m1-r2": [
+    {
+      "id": "lbtek-pbs651-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-0p5inch-vertical-r1": [
+    {
+      "id": "lbtek-pbs621-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-1inch-vertical-r1": [
+    {
+      "id": "lbtek-pbs641-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-2inch-vertical-r1": [
+    {
+      "id": "lbtek-pbs651-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-0p5inch-motorized-r1": [
+    {
+      "id": "lbtek-pbs621-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-1inch-motorized-r1": [
+    {
+      "id": "lbtek-pbs641-purchased",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-2inch-motorized-r1": [
+    {
+      "id": "lbtek-pbs651-purchased",
+      "quantity": 1
+    }
+  ],
+  "xbk-objective-pt1m-ac-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "xbk-objective-mt1m-ac-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "xbk-objective-mt1m-ac-right12p5-h62p5-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "xbk-objective-pt1m-ac-right12p5-h62p5-r3": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "mt-cube-pbs-0p5inch-m1-r2-45": [
+    {
+      "id": "lbtek-pbs621-purchased",
+      "quantity": 1
+    }
+  ],
+  "uma1-r8-pbs05-0": [
+    {
+      "id": "lbtek-pbs621-purchased",
+      "quantity": 1
+    }
+  ],
+  "waveplate-single-05-m1": [
+    {
+      "id": "HWP13-532A",
+      "quantity": 1
+    }
+  ],
+  "waveplate-double-05-m1": [
+    {
+      "id": "HWP13-532A",
+      "quantity": 1
+    },
+    {
+      "id": "QWP13-532A",
+      "quantity": 1
+    }
+  ],
+  "waveplate-mixed-051-r1": [
+    {
+      "id": "HWP13-532A",
+      "quantity": 1
+    },
+    {
+      "id": "WP25-reference",
+      "quantity": 1
+    }
+  ],
+  "fiber-coupling-double-waveplate-m1": [
+    {
+      "id": "HWP13-532A",
+      "quantity": 1
+    }
+  ],
+  "suruga-xyz-grid-reference-r1": [
+    {
+      "id": "suruga-xyz-grid-reference-r1",
+      "quantity": 1
+    }
+  ],
+  "suruga-xyz-motor-2in-left-r2": [
+    {
+      "id": "suruga-xyz-grid-reference-r1",
+      "quantity": 1
+    },
+    {
+      "id": "new-r3-vendor-lpm20-532-hp",
+      "quantity": 1
+    }
+  ],
+  "suruga-xyz-post25-left-r2": [
+    {
+      "id": "suruga-xyz-grid-reference-r1",
+      "quantity": 1
+    }
+  ],
+  "xbk-xyz-b10-zlow7-h62p5-review": [
+    {
+      "id": "xbk-xyz-b10-zlow7-h62p5-review",
+      "quantity": 1
+    }
+  ],
+  "objective-motorized-backmount-ac-r1": [
+    {
+      "id": "lbtek-mt-am1t-purchased",
+      "quantity": 1
+    },
+    {
+      "id": "TL_MY20X_824",
+      "quantity": 1
+    }
+  ],
+  "cage-f100-qwp780-r1": [
+    {
+      "id": "CX10613-B",
+      "quantity": 1
+    },
+    {
+      "id": "QWP25-780A",
+      "quantity": 1
+    }
+  ],
+  "cavity-mirror-127-r3": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-piezo-h62p5-r1": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front25-h62p5-r3": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front37p5-h62p5-r3": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front25-c0-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front25-l12p5-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front25-r12p5-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front37p5-c0-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front37p5-l12p5-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "xbk-cavity-front37p5-r12p5-h62p5-r4": [
+    {
+      "id": "cavity-D12p7-R20",
+      "quantity": 1
+    }
+  ],
+  "d-mirror-dm1v-0-r1": [
+    {
+      "id": "BDM1D-A",
+      "quantity": 1
+    }
+  ],
+  "d-mirror-dm1v-45-r1": [
+    {
+      "id": "BDM1D-A",
+      "quantity": 1
+    }
+  ],
+  "d-mirror-dm1f-0-r1": [
+    {
+      "id": "BDM1D-A",
+      "quantity": 1
+    }
+  ],
+  "d-mirror-dm1f-45-r1": [
+    {
+      "id": "BDM1D-A",
+      "quantity": 1
+    }
+  ],
+  "precool-txy-cx20612uv-short-front-r9": [
+    {
+      "id": "CX20612-UV",
+      "quantity": 1
+    }
+  ],
+  "lens-stage-cx10813-hcls60-h75-r1": [
+    {
+      "id": "CX10813",
+      "quantity": 1
+    }
+  ],
+  "pcf-fixed-base-h62p5-r1": [
+    {
+      "id": "PCF-OEM_base",
+      "quantity": 1
+    },
+    {
+      "id": "PCF-OEM_clamp",
+      "quantity": 2
+    },
+    {
+      "id": "pcf-collimator-r1-envelope",
+      "quantity": 1
+    }
+  ]
+}

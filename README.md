@@ -1,5 +1,7 @@
 # HKSOP Library
 
+[按装配关系重建 302 套 STEP](engineering/assemblies/README.md) · [厂家和零件来源](engineering/assemblies/sources.json)
+
 **[工程资料与按光路导出](engineering/README.md)** · [自制件 STEP 和图纸](engineering/parts.md) · [商购件](engineering/buy.md) · [套件和数量](engineering/kits.md) · [物镜](engineering/objectives.md) · [缺项](engineering/gaps.md)
 
 **按 ID 找器件，按端口找能力，按证据决定能否用于设计。** 日常摆放以完整模块为单位。例如光高 62.5 mm 和 75 mm 的两个装配版本应保留各自的几何、映射和版本。镜片提供光学性质，镜架提供可调范围，执行器提供控制能力。

@@ -1,0 +1,440 @@
+{
+  "servo": "hiwonder-hx-30hm",
+  "sku": "21100237",
+  "variant": "HX-30HM_10HM.stp",
+  "source": {
+    "url": "https://www.hiwonder.com/products/hx-30hm",
+    "cad_url": "https://drive.usercontent.google.com/download?id=1LS3cizvNKFOIIMLmUDeMT0-VcW8TMGUd&export=download",
+    "cad_sha256": "64c17dbf7908d6c366313953af0a575f27ebea98ee428cfb2405415b63ca2547",
+    "sku": "HX-30HM",
+    "source": "Hiwonder",
+    "cad_page": "https://drive.google.com/drive/folders/1WeF3Ga8rRt9uU-nJ7m2RQI-ReSUGvYFW?usp=sharing"
+  },
+  "resource_chain": [
+    "https://www.hiwonder.com/products/hx-30hm",
+    "https://www.hiwonder.com.cn/store/learn/43.html",
+    "https://drive.google.com/drive/folders/1yaZ8iRYgWncdHPopioo7OYuHoGhrMxCi?usp=sharing",
+    "https://drive.google.com/drive/folders/1xmsYPLw4wU3SoEZABs0Quua_oJLB2lXZ?usp=sharing",
+    "https://drive.google.com/drive/folders/1UdT4XpbLtkf36iABijZKIIeK78fwiiin?usp=sharing",
+    "https://drive.google.com/drive/folders/1WeF3Ga8rRt9uU-nJ7m2RQI-ReSUGvYFW?usp=sharing"
+  ],
+  "cad_evidence": "厂家 HX-30HM 目录发布双型号文件，STEP 标题 30hm，14 个正体积实体。与归档原件逐字节相同。采购实物修订和装配适用性待核。",
+  "legacy_reference": {
+    "target": "uma1-r10-mt-am1s5-h2-45",
+    "step_sha256": "cbdf481911202401d97dae88ba30af0bd64447c9070f16e1269a0fce2c0b6e5d",
+    "zero_based_solid": 30,
+    "volume_mm3": 35773.36692668,
+    "face_count": 42,
+    "point_count": 78,
+    "source": "旧编码器舵机名义单体。未确认原始供应商和独立设计来源。"
+  },
+  "registration": {
+    "source_sha256": "64c17dbf7908d6c366313953af0a575f27ebea98ee428cfb2405415b63ca2547",
+    "source_size_bytes": 5267342,
+    "origin": [
+      278.0701696801991,
+      63.97243977043085,
+      106.40353481318067
+    ],
+    "source_shaft_toward_body": [
+      0.9999999459727054,
+      -7.922276083189834e-10,
+      -0.0003287165744808301
+    ],
+    "source_lateral_axis": [
+      0.0,
+      0.999999999997096,
+      -2.409991921928026e-06
+    ],
+    "source_mount_x_mm": 279.749991870767,
+    "shaft_tilt_deg": 0.01883407271457661,
+    "shaft_priority": {
+      "matrix": [
+        [
+          -0.0003287165744817848,
+          -2.4099917917226824e-06,
+          -0.9999999459698014,
+          106.49508951087414
+        ],
+        [
+          2.3319212770008125e-14,
+          0.999999999997096,
+          -2.409991921935691e-06,
+          -63.972183338592195
+        ],
+        [
+          0.9999999459727054,
+          -7.922276083189834e-10,
+          -0.0003287165744808301,
+          -278.03517800066294
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "holes": [
+        {
+          "old": [
+            7.5,
+            10.0,
+            4.5
+          ],
+          "official": [
+            8.304969804772327,
+            10.249999999514607,
+            1.682552262696845
+          ],
+          "offset": [
+            0.8049698047723268,
+            0.24999999951460694,
+            -2.817447737303155
+          ],
+          "xy_error_mm": 0.8428976132084498,
+          "mount_face_error_mm": -2.817447737303155,
+          "diameter_mm": 1.599999999999042
+        },
+        {
+          "old": [
+            7.5,
+            -10.0,
+            4.5
+          ],
+          "official": [
+            8.304969804772327,
+            -10.250000000485613,
+            1.6825522626972997
+          ],
+          "offset": [
+            0.8049698047723268,
+            -0.2500000004856133,
+            -2.8174477373027003
+          ],
+          "xy_error_mm": 0.8428976134964463,
+          "mount_face_error_mm": -2.8174477373027003,
+          "diameter_mm": 1.599999999999396
+        },
+        {
+          "old": [
+            32.5,
+            -10.0,
+            4.5
+          ],
+          "official": [
+            32.75496848380777,
+            -10.000000000485128,
+            1.690589382943358
+          ],
+          "offset": [
+            0.2549684838077724,
+            -4.851283819107266e-10,
+            -2.809410617056642
+          ],
+          "xy_error_mm": 0.2549684838077724,
+          "mount_face_error_mm": -2.809410617056642,
+          "diameter_mm": 2.20000000000094
+        },
+        {
+          "old": [
+            32.5,
+            10.0,
+            4.5
+          ],
+          "official": [
+            32.75496848380459,
+            9.999999999512344,
+            1.6905893829429033
+          ],
+          "offset": [
+            0.25496848380458914,
+            -4.876561376931932e-10,
+            -2.8094106170570967
+          ],
+          "xy_error_mm": 0.25496848380458914,
+          "mount_face_error_mm": -2.8094106170570967,
+          "diameter_mm": 2.19999999999828
+        }
+      ],
+      "tip": [
+        0.0,
+        -1.7610153786595806e-15,
+        0.0
+      ],
+      "shaft_unit": [
+        0.0,
+        -2.0679515313825692e-25,
+        1.0
+      ],
+      "bounds_mm": [
+        -10.113439027738783,
+        -12.361704013532146,
+        -1.5446280829387378e-06,
+        35.109966547446255,
+        12.361704008332067,
+        36.28064396424132
+      ]
+    },
+    "mount_priority": {
+      "matrix": [
+        [
+          -0.0,
+          -2.409991921928026e-06,
+          -0.999999999997096,
+          106.40368898593474
+        ],
+        [
+          0.0,
+          0.999999999997096,
+          -2.409991921928026e-06,
+          -63.97218333858571
+        ],
+        [
+          1.0,
+          -0.0,
+          -0.0,
+          -275.249991870767
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "holes": [
+        {
+          "old": [
+            7.5,
+            10.0,
+            4.5
+          ],
+          "official": [
+            8.305522438893433,
+            10.249999999514571,
+            4.5
+          ],
+          "offset": [
+            0.8055224388934334,
+            0.2499999995145714,
+            0.0
+          ],
+          "xy_error_mm": 0.8434253964151844,
+          "mount_face_error_mm": 0.0,
+          "diameter_mm": 1.599999999999042
+        },
+        {
+          "old": [
+            7.5,
+            -10.0,
+            4.5
+          ],
+          "official": [
+            8.305522438893433,
+            -10.250000000485649,
+            4.5
+          ],
+          "offset": [
+            0.8055224388934334,
+            -0.25000000048564885,
+            0.0
+          ],
+          "xy_error_mm": 0.8434253967030217,
+          "mount_face_error_mm": 0.0,
+          "diameter_mm": 1.599999999999396
+        },
+        {
+          "old": [
+            32.5,
+            -10.0,
+            4.5
+          ],
+          "official": [
+            32.755522438896236,
+            -10.000000000485166,
+            4.5
+          ],
+          "offset": [
+            0.2555224388962358,
+            -4.85165685404354e-10,
+            0.0
+          ],
+          "xy_error_mm": 0.2555224388962358,
+          "mount_face_error_mm": 0.0,
+          "diameter_mm": 2.20000000000094
+        },
+        {
+          "old": [
+            32.5,
+            10.0,
+            4.5
+          ],
+          "official": [
+            32.75552243889305,
+            9.999999999512307,
+            4.5
+          ],
+          "offset": [
+            0.2555224388930526,
+            -4.876934411868206e-10,
+            0.0
+          ],
+          "xy_error_mm": 0.2555224388930526,
+          "mount_face_error_mm": 0.0,
+          "diameter_mm": 2.19999999999828
+        }
+      ],
+      "tip": [
+        0.0,
+        1.9323193219122903e-15,
+        2.8201778094320957
+      ],
+      "shaft_unit": [
+        0.0003287165744817848,
+        -2.3319214030010993e-14,
+        0.9999999459727054
+      ],
+      "bounds_mm": [
+        -10.10618157023274,
+        -12.361704013532657,
+        2.819369066657964,
+        35.117226448250626,
+        12.361704008331548,
+        39.10000010000696
+      ]
+    }
+  },
+  "scope": "低配准残差只说明旧单体位姿可复现。OEM 更换后机壳、孔型、孔位、装配面和轴孔均不同。",
+  "index_base": 0,
+  "coefficients": "servo-poses.json 中 matrix 为官方 STEP 至总装，legacy_local_to_world 为旧体局部至总装。均为 3×4 行主序，右乘齐次列向量，单位 mm。",
+  "legacy_frame": "原点取输出轴端面圆心。+Z 从轴端指向机身，+X 指向 45 mm 长边远端，+Y 按右手系。",
+  "oem_frame": "以叶体 3 的轴端面与 Ø6 轴线相交为主基准。沿机身长边远端定 +X，方向由叶体 2 两个直径 1.6 的孔中心连线与轴向确定。",
+  "uncertainty": "绕输出轴的壳体方向沿用旧体长边。未确定花键相位、实际电机零点、孔位版本、线束方向及带载表现。",
+  "rms_definition": "以旧体 42 个面心对照基准旧体面心，按局部坐标一一配对后计算三维距离的均方根。只用于核对图中旧体位置。",
+  "pose_counts": {
+    "targets": 302,
+    "kits": 63,
+    "occurrences": 136,
+    "design_confirmed": 20,
+    "max_legacy_rms_mm": 1.147547836680261e-07
+  },
+  "check": {
+    "scope": "只检查示例套件内两个电机替换后与周边原零件的双向交集，未检查所有工位或全行程。",
+    "volume_threshold_mm3": 1e-06,
+    "bracket_index": 33,
+    "rod_indices": [
+      32,
+      35
+    ],
+    "thread_model_limit": "轴端与驱动杆在螺纹处交叠，未建成套螺纹啮合。体积不能判定有效旋合。",
+    "results": {
+      "shaft_priority": {
+        "kit": "uma1-r10-mt-am1s5-h2-45",
+        "sha256": "cbdf481911202401d97dae88ba30af0bd64447c9070f16e1269a0fce2c0b6e5d",
+        "pairs": [
+          {
+            "servo": 30,
+            "other": 31,
+            "clashes": []
+          },
+          {
+            "servo": 30,
+            "other": 33,
+            "clashes": [
+              {
+                "part": 2,
+                "other": 0,
+                "forward_mm3": 267.95866917888816,
+                "reverse_mm3": 267.9586693083603
+              }
+            ]
+          },
+          {
+            "servo": 30,
+            "other": 35,
+            "clashes": [
+              {
+                "part": 3,
+                "other": 0,
+                "forward_mm3": 3.619844886989688,
+                "reverse_mm3": 3.619844711108652
+              }
+            ]
+          },
+          {
+            "servo": 31,
+            "other": 32,
+            "clashes": [
+              {
+                "part": 3,
+                "other": 0,
+                "forward_mm3": 3.644307281595287,
+                "reverse_mm3": 3.6443059233617183
+              }
+            ]
+          },
+          {
+            "servo": 31,
+            "other": 33,
+            "clashes": [
+              {
+                "part": 2,
+                "other": 0,
+                "forward_mm3": 638.9020271547778,
+                "reverse_mm3": 638.9020324817257
+              }
+            ]
+          }
+        ]
+      },
+      "mount_priority": {
+        "kit": "uma1-r10-mt-am1s5-h2-45",
+        "sha256": "cbdf481911202401d97dae88ba30af0bd64447c9070f16e1269a0fce2c0b6e5d",
+        "pairs": [
+          {
+            "servo": 30,
+            "other": 31,
+            "clashes": []
+          },
+          {
+            "servo": 30,
+            "other": 33,
+            "clashes": []
+          },
+          {
+            "servo": 30,
+            "other": 35,
+            "clashes": [
+              {
+                "part": 3,
+                "other": 0,
+                "forward_mm3": 0.7124416990030255,
+                "reverse_mm3": 0.7120755939019412
+              }
+            ]
+          },
+          {
+            "servo": 31,
+            "other": 32,
+            "clashes": [
+              {
+                "part": 3,
+                "other": 0,
+                "forward_mm3": 0.7271208182781929,
+                "reverse_mm3": 0.7271208182781921
+              }
+            ]
+          },
+          {
+            "servo": 31,
+            "other": 33,
+            "clashes": []
+          }
+        ]
+      }
+    }
+  },
+  "status": "blocked",
+  "manufacturing_released": false
+}

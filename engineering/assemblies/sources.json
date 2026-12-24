@@ -1,0 +1,2527 @@
+{
+  "32-XYZ-B_R2_T10_REVIEW": [
+    {
+      "sha256": "1b740f63df7cc046ac30516b4eda23aac1181c8117510e629ebd74fdaf255581",
+      "kind": "part",
+      "revision": "R2-T10"
+    }
+  ],
+  "32-XYZ-Z_R3_LOW7_REVIEW": [
+    {
+      "sha256": "d740953eb61961f0b1628efab7c599065947fa6147ee800d9d98eb63bb8d81da",
+      "kind": "part",
+      "revision": "R3-LOW7"
+    }
+  ],
+  "LS30-B": [
+    {
+      "sha256": "d089f410fd8027ffffa46459fe04f07a0d6621fa3de00531b694e857195e13fe",
+      "kind": "part",
+      "revision": "R2-A7075"
+    }
+  ],
+  "LS30-B-R3": [
+    {
+      "sha256": "f6a21026771e56c079d6579af4307062474e7ba368af4e33cc768ca9b931fbaa",
+      "kind": "part",
+      "revision": "R3-A7075-TABLE-MOUNT"
+    }
+  ],
+  "LS30-T": [
+    {
+      "sha256": "c2817caae94e20465a3d7a93fc8c5f3a738293abcd5689669a6f193bbc0e423a",
+      "kind": "part",
+      "revision": "R2-A7075"
+    }
+  ],
+  "LS30-T-R3-doc": [
+    {
+      "sha256": "c2817caae94e20465a3d7a93fc8c5f3a738293abcd5689669a6f193bbc0e423a",
+      "kind": "part",
+      "revision": "R2-A7075"
+    }
+  ],
+  "LS35E-B": [
+    {
+      "sha256": "a1033185487042f500408a64e89406735ebb43fe94dcfaafabf47148095cde97",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "LS35E-T": [
+    {
+      "sha256": "874faaf374d1f5aafab61b3d72bc168a6a5a2da1add9da03acb66d723f105335",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "MT1-T": [
+    {
+      "sha256": "1ded0e995b029ce9a944584290d00eb8da3c8f90d1546f1fafbe4954ac667bd2",
+      "kind": "part",
+      "revision": "R1-A7075"
+    }
+  ],
+  "PT1-B": [
+    {
+      "sha256": "c26c0ae26aff16885de442f2a758be9b59f9e7a17f648ad02c2abb8c49f73347",
+      "kind": "part",
+      "revision": "R1-A7075"
+    }
+  ],
+  "PT1-T": [
+    {
+      "sha256": "4b434550cb5b75128e29accea0864d90f7e65ad9aa87017f9bbeaa6b2af6ad12",
+      "kind": "part",
+      "revision": "R1-A7075"
+    }
+  ],
+  "amc-1b": [
+    {
+      "sha256": "d789a2e1d74e144d16bffb01f30bce6b3caf470a9c9e7e8e3c5d3e53db5b7699",
+      "kind": "vendor",
+      "model": "AMC-1B",
+      "url": "https://images.lbtek.com/FnN0cDpRXqmd6JxG6ZnqmFwqxy_1",
+      "product": "https://en.lbtek.com/product/117#AMC-1B"
+    }
+  ],
+  "amp-1r": [
+    {
+      "sha256": "7a39750e38ba40f2228cb5fa5479b06956cce7ae9428a0fe50d35c6a7702686d",
+      "kind": "vendor",
+      "model": "AMP-1R",
+      "url": "https://images.lbtek.com/lsPwi2w-5njOWapzOzOgrCpNXti0",
+      "product": "https://en.lbtek.com/product/154#AMP-1R"
+    }
+  ],
+  "cmrm05s": [
+    {
+      "sha256": "04628d4c55ab6095d2bba4ea7e4df03753523c43a3c15acec121e1bd4b2b86e5",
+      "kind": "vendor",
+      "model": "CMRM05S",
+      "url": "https://images.lbtek.com/mall/product/CMRM05S-loT5vXvI3QqrPaiuaPnES6ZpKsoS.STEP",
+      "product": "https://en.lbtek.com/product/213#CMRM05S"
+    }
+  ],
+  "crm-1as": [
+    {
+      "sha256": "637beced697042846d0743973f485188bda28d092bcbaf77344c3c500f4c2d2c",
+      "kind": "vendor",
+      "model": "CRM-1AS",
+      "url": "https://images.lbtek.com/lmlnQ9BApvZCYS7T-JPR1oXq8yjg",
+      "product": "https://en.lbtek.com/product/116#CRM-1AS"
+    }
+  ],
+  "custom-04": [
+    {
+      "sha256": "999016412889392b18dcd3c72f639298924842b03a8217a84a8e77ba08c6b164",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-05": [
+    {
+      "sha256": "fddd458a55189ceb854a57af6ec5e69d673f3bcf1175bfb2cc25b562f4df9254",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-06": [
+    {
+      "sha256": "300591dd76b0ca2547bc551ca868358eb6aea958bdd3308467ca4ae77511e250",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-07": [
+    {
+      "sha256": "a85b98bd98b992853df79ac6bdd9b9440ef58b1e79814ed0e2039da8f2fff239",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-08": [
+    {
+      "sha256": "e271185df6c104d52d1381f550e4fd36988c21a42093ad402f9ce94c79922140",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-09": [
+    {
+      "sha256": "6fe5df0cf8504c14fdc8795bcc32d0b16312134355dbef06597f25af910b8312",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-10": [
+    {
+      "sha256": "25d6d459b07568db8f5ab438ed7f6ceef13d980ebd1ffc41acac3d24a7b706ac",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-11": [
+    {
+      "sha256": "9e0cce088237f01744e69a152385cdc72e87378a5d90b49f876e4ff6fa29daee",
+      "kind": "part",
+      "revision": "C"
+    }
+  ],
+  "custom-12": [
+    {
+      "sha256": "63af3fd43f90275b9a091b9c6bcb0ff6b01a0f5a30b3e7a67519f99c28a49b3b",
+      "kind": "part",
+      "revision": "C"
+    }
+  ],
+  "custom-13": [
+    {
+      "sha256": "d94c57ab754a7d72130c118e4d3db6eba633c4528a518ab3381b85ff9ea09e52",
+      "kind": "part",
+      "revision": "C"
+    }
+  ],
+  "custom-14": [
+    {
+      "sha256": "1746ad69dd36dc76319e03f031eeaa7c4dc1e051ab10e02c2ae2561dc8904a7b",
+      "kind": "part",
+      "revision": "C"
+    }
+  ],
+  "custom-15": [
+    {
+      "sha256": "8c59063aa3c182887709ac412ce2ab68efea39a31cfb90cb91525ab315e99107",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-30-obj-m-r2": [
+    {
+      "sha256": "65a360e33dba2c9ee3511908e08f158615d62b723520f55c353184c3ecf60f21",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-35-hq-b-r2": [
+    {
+      "sha256": "ec4d55f077843837e239c4b525d3af75d804490d9764bef2ad9019b10289e3c7",
+      "kind": "part",
+      "revision": "R2-TRIAL"
+    }
+  ],
+  "custom-35-hq-c-r2": [
+    {
+      "sha256": "a9f7c7efb5345b0aeacc55848e7d4b59304317641bcd967d6b7accc8467a2112",
+      "kind": "part",
+      "revision": "R2-TRIAL"
+    }
+  ],
+  "custom-35-ls75-h-r2": [
+    {
+      "sha256": "5f75449e1201077b96c2561a3a6562d02e69a25e2658b659bb7d3048aaba46b2",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-36-a65-b-r2": [
+    {
+      "sha256": "758c2994fa32343dba4794695494d69df8a110aeea8ab6c8cd935864ac14fa06",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-36-a65-c-r2": [
+    {
+      "sha256": "ab9613eefd4ae1123741f6368f2fb37622c5e178c508822f3339364347a387cf",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-36-ls75-a-r1": [
+    {
+      "sha256": "1512675d1b464036e407d6afdaf4e39175daca309ff5fc576a985e8a578b85f9",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-aa4b-r1": [
+    {
+      "sha256": "783537efdee36f8a2e0b35f07f5afee5d06d209102ab9d06acb22272a9b727b1",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-aa4s-r1": [
+    {
+      "sha256": "fa29889c5484dbc169b1d7102a300b8bf8303218d44df745de6f10fc53feabab",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-ak4-h-r1": [
+    {
+      "sha256": "5e85b69afe2434c0966633a8cd5c3de397c9c1d22b245487f6e71fb3787e6e49",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-am1b-r3": [
+    {
+      "sha256": "af171e0475cda368f354d4ead289b06815db8f1d60c26eab776cf2f38398ff8e",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-am2-a-r1": [
+    {
+      "sha256": "a43527ae8aee66955fac2cc90ed685113598128f665d489cee6efa59aeaa8fed",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-aom-heatspreader08-rf180-r1": [
+    {
+      "sha256": "3b0bf1385ec892cdd253ab845670e3933a5088bb8e9a3495c1260aeee3220dcb",
+      "kind": "part",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    }
+  ],
+  "custom-bd1-a1-r2": [
+    {
+      "sha256": "703fe5b5518543e082483ce4f821e7f7169c0d98f45409267173b106737551aa",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-bdp-a1-r4": [
+    {
+      "sha256": "87f59e1c3eb1d033d982cbd12a75f7c65ce35b48a39df2d69b193e25c751a1f6",
+      "kind": "part",
+      "revision": "R4"
+    }
+  ],
+  "custom-bdp-s85-r1": [
+    {
+      "sha256": "7e4681bc71d79e283992342047913fa1467c4f8c6ff293c64d8426924559a816",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-cm127-a1-r3": [
+    {
+      "sha256": "6b54c003ad828edcb119fd24ed4201c0d98c98fc6cd8df68c6a79a8d6836e084",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-coupler-fc2a-r1": [
+    {
+      "sha256": "6fd10776a9763a56f661d2a06d96fada8590e8f1f852bce0d8f0f95af719c1cd",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-dc1-f-r1": [
+    {
+      "sha256": "1dab33cdf1c8d434d44ab0db9f1b6bf020705cd9ed18f59e6a4479320ac94899",
+      "kind": "part",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    }
+  ],
+  "custom-dc2-f-r1": [
+    {
+      "sha256": "b0de4cc24fbafc852f57367605985c332f4c899f9759d1f66274e997cf941ca4",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-dm1f-r1": [
+    {
+      "sha256": "d63ad73f23e3f28b5a12af7f452423b8e61c8908ec0091cd605fd2f0aa02818f",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-dm1v-r1": [
+    {
+      "sha256": "7edbe3ca64a74729f637edd4f822324db05a1e8e684a80304a5a75a07eb4e22a",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-f1xs-b-r1": [
+    {
+      "sha256": "03e9bafd271a32674f647b8b7d6ead7ee6f8672b249a36938e9ca6d804c29bd1",
+      "kind": "part",
+      "revision": "F1XS-R1"
+    }
+  ],
+  "custom-f1xs-t-r1": [
+    {
+      "sha256": "73a320b62a59d309a1b5d43b628d4ab0f912cbb8a32e1bd5e0d1a4e471316a64",
+      "kind": "part",
+      "revision": "F1XS-R1"
+    }
+  ],
+  "custom-fc-kz-r3-a": [
+    {
+      "sha256": "121d25c198b06fb03eadc640cdfc8a06e6247d76ca06d8f43ca8a0a64691614b",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-fc-mft-r3-a": [
+    {
+      "sha256": "a94e6f76548ff38970195690ea8b81c072cc066b1131f1980eadcf5711487e21",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-fc75-b-r2": [
+    {
+      "sha256": "a462f9f2ea3cffb09fbd3ba17ce2168b5b3c29bd8e95bc6f0cb856a45250d76b",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-fc75-p-r2": [
+    {
+      "sha256": "9c9197a91523b98ae4f7b4abc0fc16e3d1954348298584c9501a7eaa5851e85f",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-flxs-t-r1": [
+    {
+      "sha256": "f82bb941128c3d0c77e66ba979fad0b1b797395e33ed83705d3a1c4a94ee0b3c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-fz-kz-br-r1": [
+    {
+      "sha256": "044ccf8e498400fdb388d3994c7050d3b42fcae94e35954c138b8886f8a29b9c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-fz-kz-h2-r1": [
+    {
+      "sha256": "60a487b0d3deed5d24b6d7988f7c9c738a59e4ec9f76760e21d600165c435f3c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-fz-kz-sl-r1": [
+    {
+      "sha256": "a3aefc71a2d3bf503a0bb48e783fe55fdb718f31a5f497993d7cafc3de4b98a6",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-fz-mft-br-r1": [
+    {
+      "sha256": "52bb669ef98197b805282096b783c5429a8cd6d2a6ed1927c4801a6c5ac0aa33",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-h05-a3-r3": [
+    {
+      "sha256": "ef06385d487784a06429b551d7b78e86cf3debf474a315463033e24499236168",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-hpb1-a": [
+    {
+      "sha256": "44f849803b821d2c28ea127dac447121b2a415379b8f976441e46937c965ef22",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-i53-a3-r3": [
+    {
+      "sha256": "71fc548daf8bd56750d7d8ad23fe093e316e97d375b2a06c8d50bf30a321abec",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-i53-e3-r3": [
+    {
+      "sha256": "3898a8b2dc190449ce59680eb50bbaad9dc7935513bd4abf3c4253a9df8671a6",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-i53-l3-r3": [
+    {
+      "sha256": "db23259ac8c0b24f2154f930057b2400b2550fa349e20832b95f5a5db6803590",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-i53-s3-r3": [
+    {
+      "sha256": "a902e578fc6c37252bb9abc0a81f1301e30bf10c75af5f84fa0afcb259f11c9e",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-i53-t3-r3": [
+    {
+      "sha256": "ed21f30f6c7b94d154d60c4651c123629dc795be89c5d3aa465ebdc77f1f295b",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-kungshu-33-dr-m01-r1": [
+    {
+      "sha256": "bb95f58203cfff56f6a92bef6c53cb77d1098edecb5d63f93b8f0bbc1bbce185",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-33-dr-m02-r1": [
+    {
+      "sha256": "b2974a8e21de14df59cc777a89af5cfe763732d9fe59703534fa64931dc98c1a",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-33-dr-m03-r1": [
+    {
+      "sha256": "b79f176b92ddb273f06e6e1fe616b219e55dcab073ad17de8d9d0c862a36b0b2",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-33-dr-r1": [
+    {
+      "sha256": "ecf5284797d75c3775f5d5df5b916a4badd801677e191905b09cba8bf3d55b7f",
+      "kind": "part",
+      "revision": "R2-COMPACT-2B"
+    }
+  ],
+  "custom-kungshu-34-ll-m01-r1": [
+    {
+      "sha256": "840d8e52efae208b0cf78c79a4e00e9e0b64084335023ac481e613e0fb165f0e",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-34-ll-m02-r1": [
+    {
+      "sha256": "90260c1426d4f278de9528f2ff495204b6e2e772445d60b26942844c7b1c9794",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-34-ll-m03-r1": [
+    {
+      "sha256": "e30e4cd93dc9663db5afddec1973bcb0a2d97f8d327358af7cc3303c09f668a1",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-kungshu-34-ll-r1": [
+    {
+      "sha256": "228a4deba2d6f2352d84ab8d972fdb48ee1a75795fe149a1c54917e3e9e81bde",
+      "kind": "part",
+      "revision": "R2-COMPACT-2B"
+    }
+  ],
+  "custom-l2-a-h25-r1-h75-r4": [
+    {
+      "sha256": "bedbd6ef8da02dc95f58f351c1addfa8c12e5026f8652b811f6ddf77d1525a4a",
+      "kind": "part",
+      "revision": "H75-R4"
+    }
+  ],
+  "custom-l2-b-h25-r1-h75-r4": [
+    {
+      "sha256": "f3cdd2d612a8b21140eac05d56f562a3af628713373ba4c94b8b6ee6046007a6",
+      "kind": "part",
+      "revision": "H75-R4"
+    }
+  ],
+  "custom-l2-c-centered-h37p5-r5": [
+    {
+      "sha256": "b0365fa8f98bba9bda1f6ab8ec1ccb34103c1641e5bd59dd5326f546ef201de2",
+      "kind": "part",
+      "revision": "CENTER-R5"
+    }
+  ],
+  "custom-laser308-periscope-base28-yfoot-r3": [
+    {
+      "sha256": "0d6c81510dcae922560d559e891954e4a1389af1c931380ea519b8f326104420",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-laser308-periscope-vertical28-g58-r3": [
+    {
+      "sha256": "e1451b9ad6ac5b9f7deed4f846b7bd093963edc4158ae9d363302f064a68579f",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-laser616-10c-r1": [
+    {
+      "sha256": "8f8895ca4a595a973c003de15c4ee5f4da6513a265f5f62a47df7a09c628b9dc",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-laser616-frame-r1": [
+    {
+      "sha256": "3d135eaa53f47db4bbdabc807886764744e32507ab995f54062c7c171e057fe6",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-lc2-a-r1": [
+    {
+      "sha256": "52fdcd6e6551b84f22e6d3442e72d33fc720c6b98021e35d846356b13cb0c0bf",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-lc2m-b-r1": [
+    {
+      "sha256": "26f95cb9b9129920bf0a80427dfd2a2958c533ab2b64ce88620a49a210342f52",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-lc2m-d11-r1": [
+    {
+      "sha256": "5aaf63803323a2eb4439831208d18ebc40860d579de856846b621137ab4476c4",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-lc2m-d64-r1": [
+    {
+      "sha256": "fc1643e492312cc65f0056170450d75292124ee70932655d44e6775ec32667c9",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-lc2m-s-r1": [
+    {
+      "sha256": "9a7a4fec116fad94a6c1d94c5cf7395f9e54223448931f72cd408217d76ad1d4",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-ls75-a-r1": [
+    {
+      "sha256": "096bee47337d83230128ee35479676d0bea403eb477ebdfdc5ad21aa4d1ea19c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-ls75-b-r1": [
+    {
+      "sha256": "1a4fb52d6b7c05f6e742802e302e31a277c748eb89ac0680cb333406df0663f8",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mcv05-r1": [
+    {
+      "sha256": "86089299ee8793bfa8f3dda1947786eeeda488900409f7f42cafbdbd5359eb58",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mcv1-r1": [
+    {
+      "sha256": "f270a2acbc536fa118e3c9c12b562f49d6e5dadf074658409ee6099c1abf7f7f",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mcv2-r1": [
+    {
+      "sha256": "fad158ce4a7c87f7c96c4560fd893805c1c96c494e19f57d2240dd5886f5884f",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mcve05-r1": [
+    {
+      "sha256": "368f829c2c84d5e613f58a3c1be942181b4f65f367a1cff9d98d065f0a7e762b",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mot-ra-m2": [
+    {
+      "sha256": "d7a0b37893eec427409aa3bd571fbf677c5b531346b7b2046e467d9e5f55a66f",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-motor-adapter-10-s2-r2": [
+    {
+      "sha256": "9367959a75eb07c36309bbb25755300a91a32678429cb26f56645ef82983b328",
+      "kind": "part",
+      "revision": "MS2-r2"
+    }
+  ],
+  "custom-motor-adapter-18-s2-r2": [
+    {
+      "sha256": "96ce39527f31fdda2e714defbd578d65d6d3df6d9373da7ede5af3fca3349a16",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-adapter-18-s2-r2--history-535266353af8": [
+    {
+      "sha256": "96ce39527f31fdda2e714defbd578d65d6d3df6d9373da7ede5af3fca3349a16",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-h2d1-3dp-flip-r1": [
+    {
+      "sha256": "c61dba575caeaedd45923e9c69a3ff550ee10e91543bfff91f5702019180ac7c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-motor-h2d1-b-r3": [
+    {
+      "sha256": "981c08bdd300e53824ac989aa334478e5ebe4276d6de8aa3e813ce8ebdbcc0bf",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d1-l-r2": [
+    {
+      "sha256": "7d2993a0c46f66bb191375cf02cdeba2cf66211f22ee31f3793a2a1fe25f2444",
+      "kind": "part",
+      "revision": "H2-Direct-Hex-R2"
+    }
+  ],
+  "custom-motor-h2d1-s-r3": [
+    {
+      "sha256": "01185595ca28e0111383359eeb35895a4ae26905c33ce6f86c1a3c133721eff3",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d2-b-r3": [
+    {
+      "sha256": "099c77085915ca158084abb22ebbfda18203f398608075d0111005cfc959103c",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d2-b-r3--history-50b6a3fb03a3": [
+    {
+      "sha256": "099c77085915ca158084abb22ebbfda18203f398608075d0111005cfc959103c",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d2-b-r4": [
+    {
+      "sha256": "971a74a95762e72c090d9b21169a68f2c11aeeb587b25c9e00af01f367de8916",
+      "kind": "part",
+      "revision": "H2D2-FLIP-R4"
+    }
+  ],
+  "custom-motor-h2d2-l-r2": [
+    {
+      "sha256": "1b6c45eade5707698ce0ee76ec550abc8d10634f599193d3c76d16beffe7b09e",
+      "kind": "part",
+      "revision": "H2-Direct-Hex-R2"
+    }
+  ],
+  "custom-motor-h2d2-l-r2--history-bd9876e78be4": [
+    {
+      "sha256": "1b6c45eade5707698ce0ee76ec550abc8d10634f599193d3c76d16beffe7b09e",
+      "kind": "part",
+      "revision": "H2-Direct-Hex-R2"
+    }
+  ],
+  "custom-motor-h2d2-s-r3": [
+    {
+      "sha256": "607b68fbc67e7210b3a1f1afb25e867de94daa5259ca6f328a1635cb130b509c",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d2-s-r3--history-2e788ac1dc6b": [
+    {
+      "sha256": "607b68fbc67e7210b3a1f1afb25e867de94daa5259ca6f328a1635cb130b509c",
+      "kind": "part",
+      "revision": "H2-Compact-Support-R3"
+    }
+  ],
+  "custom-motor-h2d2-s-r4": [
+    {
+      "sha256": "7f5f14a320a01e052bc96d42175f09dd6c673bf521b4e26783286525300016ac",
+      "kind": "part",
+      "revision": "H2D2-FLIP-R4"
+    }
+  ],
+  "custom-motor-m2s-a-r2": [
+    {
+      "sha256": "7c6d9bf7b31a16f17d50b0f0b08f5384b61db3b9a23190af6982cd9ede5d07b1",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-m2s-h-r2": [
+    {
+      "sha256": "83c2c7ed36487ce2edc510c6976e03160011fbc651d76c2e68092948f7e69746",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-m2s-l-r2": [
+    {
+      "sha256": "7d936536b4f695acdca467fdd7a654a7e4088aa968be258ca8aa6311b4ce5124",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-m2s-s-r2": [
+    {
+      "sha256": "2b06edd90fa4fb583a828b0dac793a558c2b2d38ec3b88ad814cfc18a8b0a4d0",
+      "kind": "part",
+      "revision": "M2S-r2"
+    }
+  ],
+  "custom-motor-ms2-a-r3-thru": [
+    {
+      "sha256": "571c26418670aa06c18188dc534bfd6e97304a7d4a9cb30354d59d7ad0081436",
+      "kind": "part",
+      "revision": "R3-THRU"
+    }
+  ],
+  "custom-motor-ms2-h-r2": [
+    {
+      "sha256": "bec729ed2d7db30110abe64ea156ad8b7663faa42638d46a8c2ae01432fabe1d",
+      "kind": "part",
+      "revision": "MS2-r2"
+    }
+  ],
+  "custom-motor-ms2-l-r2": [
+    {
+      "sha256": "6805e8a6f5f5bfc882ed015270356e80cf482b5f63f7d042621834c0541f39aa",
+      "kind": "part",
+      "revision": "MS2-r2"
+    }
+  ],
+  "custom-motor-ms2-s-r2": [
+    {
+      "sha256": "00a2dce01dfbf52492be01c4f7b6deebfdca6692ae9232903898aeda85af624c",
+      "kind": "part",
+      "revision": "MS2-r2"
+    }
+  ],
+  "custom-mt-am1-dual-m4-c4": [
+    {
+      "sha256": "41d4fc7d2422ecb2264b1fd2ba2d16f7b34dbfc08cc78ac364da5140660be718",
+      "kind": "part",
+      "revision": "DUAL-M4-R4"
+    }
+  ],
+  "custom-mt-am1t-dual-m4-c4": [
+    {
+      "sha256": "cb6fc6a294ba64216e1f5e143a7e67425bd02da1ef970d1077c61c4b6536a4c4",
+      "kind": "part",
+      "revision": "DUAL-M4-R4"
+    }
+  ],
+  "custom-mt-cube-adapter-0p5inch-m1-r2": [
+    {
+      "sha256": "179b34753972266b5b80022224223df63a09b3d1df4bcb8f5bad9e0a03e036f1",
+      "kind": "part",
+      "revision": "M1-R2"
+    }
+  ],
+  "custom-mt-cube-adapter-1inch-m1-r2": [
+    {
+      "sha256": "3c6e03ac664646e14b688bdb2efda5dad312e2321e793641c08037d81f5327ed",
+      "kind": "part",
+      "revision": "M1-R2"
+    }
+  ],
+  "custom-mt-cube-adapter-2inch-m1-r2": [
+    {
+      "sha256": "25ace3712449ba5e9e1fd6d6a2a780ed6c3978bd5fb09d6f1299af1acc87e83c",
+      "kind": "part",
+      "revision": "M1-R2"
+    }
+  ],
+  "custom-mt-cube-adapter-m1-r1": [
+    {
+      "sha256": "c689d2bb11fb451dbb4e5506b214e6f9b8a5c09cef5867f28503e93dfc96dc29",
+      "kind": "part",
+      "revision": "M1-R1"
+    }
+  ],
+  "custom-mv05-dh-r1": [
+    {
+      "sha256": "2e70a694f91c78c11a8368e2ee2f3694a396e9bd4702694858479b1fc5497004",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mv05-dl-r1": [
+    {
+      "sha256": "7e6f165071cd0a576e43c88d6a32caf70038adbabe01bb72865950449d255144",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-mv05-s1-r1": [
+    {
+      "sha256": "c1c185d62a9b212da324568d378d8ce907202a5075fada1c844f183ad1cb50ca",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-obj-mt1m-ac-r3": [
+    {
+      "sha256": "e61bc338d66b819967100795dc22e38492c83e65cc30b158ef4bb9bfdaeb447c",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-obj-pt1m-ac-r3": [
+    {
+      "sha256": "9b97aae51bf2fbd9e03974b6f87dabe042216deb69cb63977c918dd3b3015c51",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-obj-v7-side-r1": [
+    {
+      "sha256": "ba79ef50cb49c60deec50a0c86a341a5b5e5de4b851d72fbc7c0b4d92765efb4",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-p08-mt-am1-post-r11": [
+    {
+      "sha256": "5e3428f6706a327f49266e69d6d5bfd0f847f053c99e395bff5cb0c1a9f08264",
+      "kind": "part",
+      "revision": "R11-REVIEW"
+    }
+  ],
+  "custom-p20-l-r1": [
+    {
+      "sha256": "20181beae6bbd8d4579abd49c0fe3096439f87cfd27ba1f6aeabaa613bb79d2d",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-p20-u-r1": [
+    {
+      "sha256": "a242931405f48a18fed647957866576db20aee129cad4d64b73db3c534a3cc35",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-pcf-b01-r1": [
+    {
+      "sha256": "99efa7b65a84c72a976e732d7f4ef60bc999bcc70af2fb13a110453917c6b0f8",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-periscope-25s4-r1": [
+    {
+      "sha256": "2025f97569d355739a6e30b2be2f52480fe529b06b7afc90a2030507c18d5818",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-periscope-mirror-adapter10c-r3": [
+    {
+      "sha256": "43dd9408332c8017c962d40677cbbac0589fb97f4c20c7da3678ebd38a21bc96",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-periscope-s45-r1": [
+    {
+      "sha256": "6c43fd8b388b7e1fa6d1083ae42c2b259f34f5c97115ba8af700dd902c8a522d",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-periscope-straight-25s3-r3": [
+    {
+      "sha256": "6efaee3d4b687653629eb10f50d07ddefe0910eba3e5e382418097a6d9a902d0",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-periscope-turn90-25tl-r3": [
+    {
+      "sha256": "d5367b5f0a13e1ddb66f6afdd2cc8a35d71d4562a7c1355d28507c00556d015e",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-periscope-turn90-25tm-r3": [
+    {
+      "sha256": "e9518541d26c1f5a05bac105a1f176fdfdb1be98d968b9fec2379d8112d8a59b",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "custom-post-metric-12p5mm-m1": [
+    {
+      "sha256": "563d4e32316feb5cdafeccc8c12b44b3612d77bce651fdff382421cc93daff01",
+      "kind": "part",
+      "revision": "B4-R3-C03"
+    },
+    {
+      "sha256": "f8cc6a4451f8fa882365df56e03011e65c3cfc5c17658500756fed69cea412dd",
+      "kind": "revision",
+      "revision": "B4-R2"
+    }
+  ],
+  "custom-post-metric-12p5mm-m1--history-cbeb6d994f46": [
+    {
+      "sha256": "f8cc6a4451f8fa882365df56e03011e65c3cfc5c17658500756fed69cea412dd",
+      "kind": "revision",
+      "revision": "B4-R2"
+    }
+  ],
+  "custom-post-metric-25mm-m1": [
+    {
+      "sha256": "00a48e49560838f810f325e560688f62f8f3a3fe3acc098f7d4122cad9538ba8",
+      "kind": "part",
+      "revision": "B6-R2-C03"
+    },
+    {
+      "sha256": "b6729cdb0b48cf2269883aa92d1d10b6489f250f6f4796ae54313e948b1e6778",
+      "kind": "revision",
+      "revision": "B6-R1"
+    }
+  ],
+  "custom-post-metric-37p5mm-m1": [
+    {
+      "sha256": "31359f961d3a5e6e1b0690b5233c2a3d7c5778cde03a59b78da5f8171e843083",
+      "kind": "part",
+      "revision": "B6-R3-C03"
+    },
+    {
+      "sha256": "dcb53f0f7d544122335d9a3d2c6de0e6a1505954f8176603158dd31a973da151",
+      "kind": "revision",
+      "revision": "B6-R1"
+    }
+  ],
+  "custom-ps25-s6-r1": [
+    {
+      "sha256": "ca5f9f1a2ccf6e3855f967032a2745547f5c576378ddbd84a583d315a54036c7",
+      "kind": "part",
+      "revision": "PS25-S6-R1"
+    }
+  ],
+  "custom-q1fb-r1": [
+    {
+      "sha256": "cbb84cea4558f49d5d8be209cad66b5d52f74d15132a3bf8cdf342e7a4410a36",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-q1ft-r1": [
+    {
+      "sha256": "55f9ac97b2999fcafa185dbf574578f451ace12d408347e1c8ef902e07f988d5",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-qp1b-r1": [
+    {
+      "sha256": "4f44a7658f3213ba1d2789941fa5c7751b5c27b7796a243cfff8a3168de1ece0",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-qp1t-r1": [
+    {
+      "sha256": "1298c123811e7f8b2f9fb2f62631bc5e3a9471eaf6896b0d05681006c1729bb1",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-rotpost-08b83c3853": [
+    {
+      "sha256": "5b2ee39834959d1159ccf153e2b0e3610f5c2b993e1803280e65d5963cd71758",
+      "kind": "part",
+      "revision": "B6-R1-ROT1"
+    }
+  ],
+  "custom-rotpost-2034055730": [
+    {
+      "sha256": "4b2249ce0ea5bca4594a7c2d79e1d4a66886a093eac9e3c13afd07ce109a0344",
+      "kind": "part",
+      "revision": "B6-R1-ROT1"
+    }
+  ],
+  "custom-small-post-50mm-r1": [
+    {
+      "sha256": "105981641a8127fdefb60d7cb7d91a498f0a3080a0a8ff9fad650d46a38521b6",
+      "kind": "revision",
+      "revision": "B4-R2"
+    }
+  ],
+  "custom-small-post-62p5mm-r1": [
+    {
+      "sha256": "ecb49b05e049ef34f0c9acd3c5982f5775fac92b43a85d0754446ab9c150c2eb",
+      "kind": "revision",
+      "revision": "B4-R2"
+    }
+  ],
+  "custom-suruga-xyz-base-r1": [
+    {
+      "sha256": "8aaa2ec0e2a620992263843594455b57b5222e6714d3c0af154faf5825bfcde0",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-suruga-xyz-zpanel-r1": [
+    {
+      "sha256": "fc1a4bc9c75782c74a9ca4a62975f8c659e5c5864e601366b6ac397267239737",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "custom-txf-r9-short-front": [
+    {
+      "sha256": "66d1ec2474f53e6bffc8bbafa355f09369c8de309acc214ef106331654da7ab6",
+      "kind": "part",
+      "revision": "R9"
+    }
+  ],
+  "custom-txp75-r5": [
+    {
+      "sha256": "8cbf559496f436889ca9a328b56c79f54c1e72b58e9a861e4fce95b066ca144a",
+      "kind": "part",
+      "revision": "R5"
+    }
+  ],
+  "custom-txy2-a1-r1": [
+    {
+      "sha256": "acabbae867f091cfc0af6ff1423d5afb43ed3c133e8b8afa370b44bf98e19e28",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-uma1-r10": [
+    {
+      "sha256": "56de6a760e2ee14b7910a979cdae52324f5f8952816b54845d26ecf893880923",
+      "kind": "part",
+      "revision": "UMA1-R10"
+    }
+  ],
+  "custom-uma1-r8": [
+    {
+      "sha256": "3caa98a536fbca87ea0c782b3bc4da36473459918573a4e1679bb05ace206b8b",
+      "kind": "part",
+      "revision": "UMA1-R8"
+    }
+  ],
+  "custom-uma2-r3": [
+    {
+      "sha256": "b4298083a9bf57db89f98990224e40d46dbda3d947338165c46266f2b025bc55",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "custom-v7-1a": [
+    {
+      "sha256": "ac51ac13853e5c925e5c41d80796d16e382c7f9665282b2af25b33e2fa9085f8",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-1in-main": [
+    {
+      "sha256": "4f582b3ee5f562a937fa97bc94c7973a920974a76b5dd03e2e9746960043cf24",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-1in-side": [
+    {
+      "sha256": "0788ec71c84fbee2b4ce8eb389c6e2d568e9167666b5d9fe41c9cddf80261847",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-2a": [
+    {
+      "sha256": "8c74532a340de1eb48d93fda5c091d1f8feedc9eaa7b686f94b217d1b1f30552",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-2in-main": [
+    {
+      "sha256": "1f6fb3a3ddd2dc6eb0dba8e2d9000a1dac5766b36b1ab84f5f80819fe670d3bd",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-2in-side": [
+    {
+      "sha256": "51596210b4a51415c0e2403bf8b1670e59b4a85d0f24aa336bcafdab18be68fb",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-v7-m3-h2": [
+    {
+      "sha256": "828184fc68861ef465b501cbc09f57075279e86be4d3ab6ac34c1e18fac019dc",
+      "kind": "part",
+      "revision": "V7-R1"
+    }
+  ],
+  "custom-waveplate-double-05-m1": [
+    {
+      "sha256": "3451108510c088c0ae988dcacb02334de9cc78620046e87de9f4f827e9025627",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-waveplate-single-05-m1": [
+    {
+      "sha256": "625f1d4e5d3c2bdb0676130979e5f3b9955fb76f19301da4ecbdc88f503d0b2a",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "custom-wp051-d-r1": [
+    {
+      "sha256": "2bd2f61399f4af4a18f85e41a4104491297821aad3a648b1fbe431f36c2d49a4",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-wpc2-r1": [
+    {
+      "sha256": "33deadfbe401c2581f4606e8e070a4e2d51bcb3eac3542741b68f61297d31629",
+      "kind": "part",
+      "revision": "WPC2-R2-C03"
+    }
+  ],
+  "custom-xbk-b01-frontgrid-r3": [
+    {
+      "sha256": "901ad04016b647c00c91f1e13c561b2703a57b3f33d77282c3d1f850e765cee3",
+      "kind": "part",
+      "revision": "R3-FRONT-GRID"
+    }
+  ],
+  "custom-xbk-b01-h62p5-r1": [
+    {
+      "sha256": "c2946f10693695285aa13302d4c453b39968edd0aa0e32c54e0ec9a42da93f7b",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-xbk-t01-frontgrid-r3": [
+    {
+      "sha256": "535c07c79638ffaa5f11d59944fba6042d9710f1444e865b2987d94d60bbc200",
+      "kind": "part",
+      "revision": "R3-FRONT-GRID"
+    }
+  ],
+  "custom-xbk-t01-h62p5-r1": [
+    {
+      "sha256": "8bb7ccfb819ff72f39a66a48603380b586cea2fbc89bedbc2b8534e5189f2f9a",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "custom-xbk-t01-lateral-r4": [
+    {
+      "sha256": "63e0d617f61850eb946f3f43caaf895699a05fe34e9bff0118756ebb2b60ff35",
+      "kind": "part",
+      "revision": "R4-X3-FRONT2"
+    }
+  ],
+  "custom-yxra40-a1-r1": [
+    {
+      "sha256": "50ca41a9c6a003fcd67de73fba78b357f938d901d7e2fcbc7a7cb2c8ca26dccc",
+      "kind": "part",
+      "revision": "YXRA40-A1-R1"
+    }
+  ],
+  "ganter-gn9135-m3-3-ku": [
+    {
+      "sha256": "93ba03e17155c8b434feab8c50333260e30c42a868cd0bc32d8914d4d03eab59",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "GN913p5-M3x3-KU-body"
+    },
+    {
+      "sha256": "d5f83973d63cbcdb9dea34782180213c96188cc07bb13bebaa69e611e7f8efd6",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "GN913p5-M3x3-KU-body-T0p9"
+    }
+  ],
+  "hardware-h2-r3-m2x10": [
+    {
+      "sha256": "6e84b0606ca3f891d1e8728cebfbaf5f358492f298dbcca1b60cf8a9e89fd121",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "Historical simplified hardware only. Do not machine to these dimensions."
+    }
+  ],
+  "hardware-iso4762-m3x10": [
+    {
+      "sha256": "1d39ca8e1b4b8a398d0f54b532fb3b062a5c6010e8d370c8d5207a0846df25c2",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "Historical simplified hardware only. Do not machine to these dimensions."
+    }
+  ],
+  "hardware-iso4762-m3x8": [
+    {
+      "sha256": "c1d6cfb24b8fec28d92fb961871454c164f16fb108ceef72b5d33c173f4accce",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "Historical simplified hardware only. Do not machine to these dimensions."
+    }
+  ],
+  "hiwonder-hx-30hm": [
+    {
+      "sha256": "64c17dbf7908d6c366313953af0a575f27ebea98ee428cfb2405415b63ca2547",
+      "kind": "vendor",
+      "model": "HX-30HM",
+      "url": "https://drive.usercontent.google.com/download?id=1LS3cizvNKFOIIMLmUDeMT0-VcW8TMGUd&export=download",
+      "product": "https://www.hiwonder.com/products/hx-30hm"
+    }
+  ],
+  "hx-30hm-10hm-servo": [
+    {
+      "sha256": "64c17dbf7908d6c366313953af0a575f27ebea98ee428cfb2405415b63ca2547",
+      "kind": "vendor",
+      "model": "HX-30HM",
+      "url": "https://drive.usercontent.google.com/download?id=1LS3cizvNKFOIIMLmUDeMT0-VcW8TMGUd&export=download",
+      "product": "https://www.hiwonder.com/products/hx-30hm"
+    }
+  ],
+  "it399-motor2-post-r1": [
+    {
+      "sha256": "2796648dd52954600a0a36d1d01333e968f3a2f614200bc1350295f9e385ad9d",
+      "kind": "part",
+      "revision": "IT75-M2-P_R1"
+    }
+  ],
+  "it399-motor2-post-r1-h75-r4": [
+    {
+      "sha256": "0fcece69360556de755c648ac488244e05f42ed6a73858b94b27b9407a2cdd4c",
+      "kind": "part",
+      "revision": "H75-R4"
+    }
+  ],
+  "ks1-m01-h2d1-r1": [
+    {
+      "sha256": "3e7b396a0e5d33c72530a5aba1cb9f1a40ebd9b657ecdaa543ec63704dd20632",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "ks1-m02-uma1-r1": [
+    {
+      "sha256": "ed4f5ad593a9e408bb93aacc9b417839291b6c40f8cae7e1822629d14f1ffd57",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "lbtek-adfca-46-apc": [
+    {
+      "sha256": "ed98269de3b49f124c62f6792c50c7272cc4b4a3ae6505ea3d08d1e0ce081d98",
+      "kind": "vendor",
+      "model": "ADFCA-4.6-APC",
+      "url": "https://images.lbtek.com/FpLdYSI-3gTQF0ib7F7sEsrscRXZ",
+      "product": "https://en.lbtek.com/product/986#ADFCA-4.6-APC"
+    }
+  ],
+  "lbtek-amm-1b-purchased": [
+    {
+      "sha256": "706a4b998ea311077fe1b2af2bc46cf2f421e243f090d251c8aa905ebf0bdeef",
+      "kind": "vendor",
+      "model": "AMM-1B",
+      "url": "https://images.lbtek.com/FpAvw0b5ERS0kW07x0FOFdfjsorh",
+      "product": "https://en.lbtek.com/product/144#AMM-1B"
+    }
+  ],
+  "lbtek-amm3-1dr": [
+    {
+      "sha256": "b86dcd9dcc632931f2aa892de1b07cd8cf87659d39f29f8aaec4f1a9c16f2972",
+      "kind": "vendor",
+      "model": "AMM3-1DR",
+      "url": "https://images.lbtek.com/ll-Vxk3H2Yd_zYxgyhrIGaAmIqfV",
+      "product": "https://en.lbtek.com/product/266#AMM3-1DR"
+    }
+  ],
+  "lbtek-amp-2r": [
+    {
+      "sha256": "65c8dd6a28bc6832db874d5972aeebb14b611157e30bc862f6a0d7cf69e1175b",
+      "kind": "vendor",
+      "model": "AMP-2R",
+      "url": "https://images.lbtek.com/ltrG0ziJndyueKdGKmynunNtLgbO",
+      "product": "https://en.lbtek.com/product/154#AMP-2R"
+    }
+  ],
+  "lbtek-bs1455-a-purchased": [
+    {
+      "sha256": "6f4d5c6b6387d9a639d1a3ff4512d56dd099faeecd9b427a8cb3b1f4a0d8643e",
+      "kind": "vendor",
+      "model": "BS1455-A",
+      "url": "https://images.lbtek.com/mall/product/BS1455-A-FjMPBpUx5j9u5X5m5oixIJHWf9Lw.STEP",
+      "product": "https://en.lbtek.com/product/432#BS1455-A"
+    }
+  ],
+  "lbtek-csb2-purchased": [
+    {
+      "sha256": "b569878e4b0f08bec41be81e205296ef50b027a51c2646ec74cfcac5426786bc",
+      "kind": "vendor",
+      "model": "CSB2",
+      "url": "https://images.lbtek.com/Fls_vzvF_WFkm7PjOm6njum2ncT7",
+      "product": "https://en.lbtek.com/product/531#CSB2"
+    }
+  ],
+  "lbtek-dfm1": [
+    {
+      "sha256": "51b3d0eba16d0d73944f79030f9d092d11d8726277518e385c9b553bfdf135e6",
+      "kind": "vendor",
+      "model": "DFM1",
+      "url": "https://images.lbtek.com/FjH5gK0m6He04qi8G_AQ9zKgFQQ_",
+      "product": "https://en.lbtek.com/product/266#DFM1"
+    }
+  ],
+  "lbtek-lbc1": [
+    {
+      "sha256": "fe3767cb1b04688f9d381e7856532df293af8cc93e6312ecc40170fc30c99b83",
+      "kind": "vendor",
+      "model": "LBC1",
+      "url": "https://images.lbtek.com/mall/product/LBC1-FrUXbaKucuOrI4bgMEPyExD9_Azj.STEP",
+      "product": "https://en.lbtek.com/product/578#LBC1"
+    }
+  ],
+  "lbtek-ls30-6l1-purchased-stage": [
+    {
+      "sha256": "b50c1b6e982ca22d8f86ba2fa67aeb490d93f2e880e39448a9ada0ac549dcc88",
+      "kind": "vendor",
+      "model": "LS30-6L1",
+      "url": "https://images.lbtek.com/mall/product/LS30-6L1-FoiiQ-cH0b961vb1E4E4WHDNdttr.STEP",
+      "product": "https://en.lbtek.com/product/1164#LS30-6L1"
+    }
+  ],
+  "lbtek-ls30-6r1-purchased-stage": [
+    {
+      "sha256": "4b1075a0ec2840509a85c7a42633c996cf52c275d81d5fc32932660821a258d0",
+      "kind": "vendor",
+      "model": "LS30-6R1",
+      "url": "https://images.lbtek.com/mall/product/LS30-6R1-Fr473_7Xi6o0choJ45kqWfuo-OQ9.STEP",
+      "product": "https://en.lbtek.com/product/1164#LS30-6R1"
+    }
+  ],
+  "lbtek-ls75-50c": [
+    {
+      "sha256": "22a140fab39f1bb8d6f2efc103c201adc77239d7c93bfd968b9884349b82eee8",
+      "kind": "vendor",
+      "model": "LS75-50C",
+      "url": "https://images.lbtek.com/mall/product/LS75-50C-liYe7QYeIVWCDFSk5f5trwNC-0pV.STEP",
+      "product": "https://en.lbtek.com/product/1075#LS75-50C"
+    }
+  ],
+  "lbtek-mop-12p5": [
+    {
+      "sha256": "05c7f018c17f9e84fa50eeb3d02247156880cd6c07503f42de04b515d7657e04",
+      "kind": "vendor",
+      "model": "MOP-12.5",
+      "url": "https://images.lbtek.com/mall/product/MOP-12.5-FqVE1ZyUSxTdUYM3TpE8t2H0Hb8H.STEP",
+      "product": "https://en.lbtek.com/product/118#MOP-12.5"
+    }
+  ],
+  "lbtek-mopc-5p6-p4": [
+    {
+      "sha256": "d401f8ac61077aa93848f675f7dd57b82cac030f06a9fd99b980f6fccb1ef653",
+      "kind": "vendor",
+      "model": "MOPC-5.6-P4",
+      "url": "https://images.lbtek.com/mall/product/MOPC-5.6-P4-FirfFrGVk1IUejfbPG7zjNH_kTxo.STEP",
+      "product": "https://en.lbtek.com/product/118#MOPC-5.6-P4"
+    }
+  ],
+  "lbtek-mt-am05-purchased": [
+    {
+      "sha256": "5bf586696fe5afa1315c619650cc7da3a6994a25889e27833f66779871aa456b",
+      "kind": "vendor",
+      "model": "MT-AM05",
+      "url": "https://images.lbtek.com/mall/product/MT-AM05-lo39XiT_tp12O4dcuyDlbkpXyU0t.STEP",
+      "product": "https://en.lbtek.com/product/1257#MT-AM05"
+    }
+  ],
+  "lbtek-mt-am1-purchased": [
+    {
+      "sha256": "e153e583a86c2539335b44aaf453f9ee7f1e90066426ab2de85d665c42dd829a",
+      "kind": "vendor",
+      "model": "MT-AM1",
+      "url": "https://images.lbtek.com/mall/product/MT-AM1-loEs4RsPsJbcg_bDBJifbMNBcanL.STEP",
+      "product": "https://en.lbtek.com/product/1258#MT-AM1"
+    }
+  ],
+  "lbtek-mt-am1t-purchased": [
+    {
+      "sha256": "fc2a11794cfa03e78b5918a180d8bbc87757cab7c5ea68b84fe96a77d3a9d759",
+      "kind": "vendor",
+      "model": "MT-AM1T",
+      "url": "https://images.lbtek.com/mall/product/MT-AM1T-FtQUIRvrIrEHUAR0MyzED-uYgT7o.STEP",
+      "product": "https://en.lbtek.com/product/1262#MT-AM1T"
+    }
+  ],
+  "lbtek-mt-am2-purchased": [
+    {
+      "sha256": "0d8fdf11b2b2113d097b215a31466af45a965b1487a31c90ab1cd3e0c2fc80a9",
+      "kind": "vendor",
+      "model": "MT-AM2",
+      "url": "https://images.lbtek.com/mall/product/MT-AM2-lnQatM5KCiQsRlmKX0kFLlh9_3Ml.STEP",
+      "product": "https://en.lbtek.com/product/1259#MT-AM2"
+    }
+  ],
+  "lbtek-mt-csb05-purchased": [
+    {
+      "sha256": "2f447466b0678f4bac74621d66ca970e8eee1cc7b2a459103d19ba7519ef310d",
+      "kind": "vendor",
+      "model": "MT-CSB05",
+      "url": "https://images.lbtek.com/mall/product/MT-CSB05-Fjlvg_m_YLIHdkYfOMpUkHeQIxYw.STEP",
+      "product": "https://en.lbtek.com/product/744#MT-CSB05"
+    }
+  ],
+  "lbtek-mt-csb1-purchased": [
+    {
+      "sha256": "97ee64d778e59f96407c771041e26ec059cb999a29e94cee46d7fdaebc9d6aca",
+      "kind": "vendor",
+      "model": "MT-CSB1",
+      "url": "https://images.lbtek.com/mall/product/MT-CSB1-Fnzonk45ZdYzoge86aHieRkkSOFw.STEP",
+      "product": "https://en.lbtek.com/product/744#MT-CSB1"
+    }
+  ],
+  "lbtek-op1b-40b4": [
+    {
+      "sha256": "7bb3e5e099d90b4b6a3811e0e7c316e603cca1ab7be70712b57d9e0c95259bcb",
+      "kind": "vendor",
+      "model": "OP1B-40B4",
+      "url": "https://images.lbtek.com/mall/product/OP1B-40B4-FpEmPFU7f_jxbSUywV3K3OAPt8Q_.STEP",
+      "product": "https://en.lbtek.com/product/236#OP1B-40B4"
+    }
+  ],
+  "lbtek-pbs621-purchased": [
+    {
+      "sha256": "8ea7acf535fad0334e6d673897d872ec0755f8133f23b3ffa756bcf048566c12",
+      "kind": "vendor",
+      "model": "PBS621",
+      "url": "https://images.lbtek.com/mall/product/PBS621-FuRCoD9jvqvBcV5j3jSj1nMWVGiy.STEP",
+      "product": "https://en.lbtek.com/product/88#PBS621"
+    }
+  ],
+  "lbtek-pbs641-purchased": [
+    {
+      "sha256": "e0c1e8e823f5965f1a67ee3de70b7ddde71a1206fcba01809ecd9b133485e171",
+      "kind": "vendor",
+      "model": "PBS641",
+      "url": "https://images.lbtek.com/mall/product/PBS641-FlpVsbBXV03ojAoVCaci_pO9hoDi.STEP",
+      "product": "https://en.lbtek.com/product/88#PBS641"
+    }
+  ],
+  "lbtek-pbs651-purchased": [
+    {
+      "sha256": "1976555bdc5a244808151c1a9d80da2494068f8ac43add605fb6a0ff3fbe7a87",
+      "kind": "vendor",
+      "model": "PBS651",
+      "url": "https://images.lbtek.com/mall/product/PBS651-Fo6LyGkrsBpLIYCKdOBCQM0xZ4Ff.STEP",
+      "product": "https://en.lbtek.com/product/88#PBS651"
+    }
+  ],
+  "lbtek-phc-32s": [
+    {
+      "sha256": "00e22244c471adf4debf6d0214fea12e215a7428742d86f2bc80c15fce8fe6cf",
+      "kind": "vendor",
+      "model": "PHC-32S",
+      "url": "https://images.lbtek.com/mall/product/PHC-32S-FuyhnlMbTjMvn9wWECYeQpCyXNSz.STEP",
+      "product": "https://en.lbtek.com/product/236#PHC-32S"
+    }
+  ],
+  "lbtek-ramc-1bl": [
+    {
+      "sha256": "79aa4efaf5a504bec05ef94fb236167a7b424caf6c575d8b11f1dc5f30ea9445",
+      "kind": "vendor",
+      "model": "RAMC-1BL",
+      "url": "https://images.lbtek.com/mall/product/RAMC-1BL-FhXfPWvjWtM4HSE9ej3yKV8wGFBE.STEP",
+      "product": "https://en.lbtek.com/product/175#RAMC-1BL"
+    }
+  ],
+  "lbtek-sm1-12p5a": [
+    {
+      "sha256": "3b3c4135857262e1a4c03da0bf6607f758c168b2ddcd9c1bb49910a9fd3da9e5",
+      "kind": "vendor",
+      "model": "SM1-12.5A",
+      "url": "https://images.lbtek.com/mall/product/SM1-12.5A-FgZrJHzuJgkCOnk7L3pSNGFusjS4.STEP",
+      "product": "https://en.lbtek.com/product/221#SM1-12.5A"
+    }
+  ],
+  "lbtek-sm1-50a": [
+    {
+      "sha256": "3758e9a9e65f2eb15fc2f9b0ee4c52add57107e06a2f8f30d9a45d2814387faa",
+      "kind": "vendor",
+      "model": "SM1-50A",
+      "url": "https://images.lbtek.com/mall/product/SM1-50A-Fk5e0I694rr8fYnnJ7oMxADXc_7M.STEP",
+      "product": "https://en.lbtek.com/product/221#SM1-50A"
+    }
+  ],
+  "lbtek-sm1-8a": [
+    {
+      "sha256": "9bea69316bc73972d221cd46cdbe04139dea7078c54a245f932cbed936bbf803",
+      "kind": "vendor",
+      "model": "SM1-8A",
+      "url": "https://images.lbtek.com/mall/product/SM1-8A-Fmed_7_sYYignf03avdMom6_O32Y.STEP",
+      "product": "https://en.lbtek.com/product/221#SM1-8A"
+    }
+  ],
+  "lbtek-txy1s": [
+    {
+      "sha256": "142cac65dd0c2b5434aa82e619aefa7e7708aeae6c9e5ccc27080a95e161af00",
+      "kind": "vendor",
+      "model": "TXY1S",
+      "url": "https://images.lbtek.com/mall/product/TXY1S-FsltmQTXSz9Y59QUXRTETMHolGnD.STEP",
+      "product": "https://en.lbtek.com/product/218#TXY1S"
+    }
+  ],
+  "lbtek-utad-12": [
+    {
+      "sha256": "53e7202ee029bedc12d86ea2fffe7830aa5b04e4c452b354e6829f2d4d884b1f",
+      "kind": "vendor",
+      "model": "UTAD-12",
+      "url": "https://images.lbtek.com/mall/product/UTAD-12-Fttbh3Dv7mKKOe0ouHcOiq87bMdy.STEP",
+      "product": "https://en.lbtek.com/product/405#UTAD-12"
+    }
+  ],
+  "llf1-uma1-r1": [
+    {
+      "sha256": "a045a8ef8b6228176dcf95f368a60ec7be2413977bc73ba14f5745c4fa1ecf3e",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "lubang-hcls60-13r1": [
+    {
+      "sha256": "5a8e642c3ce63b77e32cf69a93b8dfca1ecd2ff60fef5d0dd057d0ed1fa1721b",
+      "kind": "vendor",
+      "model": "HCLS60-13R1",
+      "url": "https://images.lbtek.com/mall/product/60%E6%89%8B%E5%8A%A8%E4%BD%8D%E7%A7%BB%E5%8F%B0%E5%8F%B3%E9%A9%B1%E5%8A%A8-lu4stjLRg3uSIzMjlkcPukLgbeDX.STEP",
+      "product": "https://en.lbtek.com/product/1282#HCLS60-13R1"
+    }
+  ],
+  "metric-m1-post-pin-d2x8": [
+    {
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d",
+      "kind": "hardware",
+      "revision": "Dowel-D2x8"
+    }
+  ],
+  "mft": [
+    {
+      "sha256": "5811d644e872f28b576bb76d54d8ea0066d1632a993f17c7dbf0e2af2356c1f7",
+      "kind": "vendor",
+      "model": "MFT",
+      "url": "https://images.lbtek.com/mall/product/MFT-lpYtjEjhhMRx6a1eND5E25cguijB.STEP",
+      "product": "https://en.lbtek.com/product/338#MFT"
+    }
+  ],
+  "mop-40": [
+    {
+      "sha256": "2c2b97c3e8c44e0d341be188f86b39f88b879003bae57fce62929d6b5868149b",
+      "kind": "vendor",
+      "model": "MOP-40",
+      "url": "https://images.lbtek.com/mall/product/MOP-40-Fi_pdLLD4yhMTmFpGtjEFfEXEsGz.STEP",
+      "product": "https://en.lbtek.com/product/118#MOP-40"
+    }
+  ],
+  "mop-50": [
+    {
+      "sha256": "79e934d275de2e7dbf155257a827db7b4a15621cabb1ff9635b7376d3170e234",
+      "kind": "vendor",
+      "model": "MOP-50",
+      "url": "https://images.lbtek.com/mall/product/MOP-50-FiNFxrv5ekTz_bItuo1ovp418owW.STEP",
+      "product": "https://en.lbtek.com/product/118#MOP-50"
+    }
+  ],
+  "mop-75": [
+    {
+      "sha256": "629630fe50b6d05fb7d0f7d37ced119f67669723d4864c2e2abdf760e874ca58",
+      "kind": "vendor",
+      "model": "MOP-75",
+      "url": "https://images.lbtek.com/mall/product/MOP-75-FpzBGlAtKUss_jMTrPyzExCSy9ET.STEP",
+      "product": "https://en.lbtek.com/product/118#MOP-75"
+    }
+  ],
+  "motor-adapter-28": [
+    {
+      "sha256": "e8e37a26fd5774b7260cf47db5de0e54bcd889e99de3cbc7bb700065557951e0",
+      "kind": "part",
+      "revision": "REV B 2026-09-24"
+    }
+  ],
+  "motor-adapter-9": [
+    {
+      "sha256": "6c42ae7b9c3e431b7b0f52439e8cdcb35581cdd4639026528cf3021989d7bdbc",
+      "kind": "part",
+      "revision": "REV B 2026-09-24"
+    }
+  ],
+  "motor-adapter-m3": [
+    {
+      "sha256": "87960d0af1526a2b8210c56b2f5d030200d03dd233a805bce82bcf2fc0bbaf64",
+      "kind": "part",
+      "revision": "hksop-20261216T023630Z-5a95c95c"
+    }
+  ],
+  "motor-adapter-m3--history-d4191b3691c5": [
+    {
+      "sha256": "87960d0af1526a2b8210c56b2f5d030200d03dd233a805bce82bcf2fc0bbaf64",
+      "kind": "part",
+      "revision": "REV B 2026-09-24"
+    }
+  ],
+  "motor-bracket-21": [
+    {
+      "sha256": "81b6471bd37b4fbc9fe519a20b2142c7e22a3c0f131c3f241844c9e344284d66",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "motor-bracket-22": [
+    {
+      "sha256": "78a7448998625e8016147bb4f1c02cf177ec86e6ca98648ebd0f22f1fc6304a1",
+      "kind": "part",
+      "revision": "unversioned"
+    }
+  ],
+  "mpbs24-532": [
+    {
+      "sha256": "f50d7d1a530746a55654d215c5f01a1a299958d5ab072997c375fbe50fe09533",
+      "kind": "vendor",
+      "model": "MPBS24-532",
+      "url": "https://images.lbtek.com/mall/product/MPBS24-532-FlJQ6mPWdPbYYdQPq4yIuno2Acxq.STEP",
+      "product": "https://en.lbtek.com/product/179#MPBS24-532"
+    }
+  ],
+  "mt-am05s5": [
+    {
+      "sha256": "a85e66a10f515f305393900589d502486dd5385726a49dbf3fdaf200e83d7fd1",
+      "kind": "vendor",
+      "model": "MT-AM05S5",
+      "url": "https://images.lbtek.com/mall/product/MT-AM05S5-FkoqZiRgMIKuL2UVAPHY-qokv0ab.STEP",
+      "product": "https://en.lbtek.com/product/1265#MT-AM05S5"
+    }
+  ],
+  "mt-am1s5": [
+    {
+      "sha256": "e27988a7159fe96109d802d0d4f5fdf73ac761229171b19e363144db8402a1b5",
+      "kind": "vendor",
+      "model": "MT-AM1S5",
+      "url": "https://images.lbtek.com/mall/product/MT-AM1S5-FhKRRiCjB00Gm_onAHYq3e8iB8ms.STEP",
+      "product": "https://en.lbtek.com/product/1258#MT-AM1S5"
+    }
+  ],
+  "mt-flf05s": [
+    {
+      "sha256": "c64c1814e97916e2bd26deb9a5378a54d7b6f698c7ea72a1be03d788521cba43",
+      "kind": "vendor",
+      "model": "MT-FLF05S",
+      "url": "https://images.lbtek.com/mall/product/MT-FLF05S-FhGhMihGVYtbK63QRdCEcpoOiRBR.STEP",
+      "product": "https://en.lbtek.com/product/577#MT-FLF05S"
+    }
+  ],
+  "mt-flf1s": [
+    {
+      "sha256": "b0073aa344740c251826b6783392d648ea1f40bbfec153346d1b866fca3bb59b",
+      "kind": "vendor",
+      "model": "MT-FLF1S",
+      "url": "https://images.lbtek.com/mall/product/MT-FLF1S-Fn1XODMNPsj3HPLZIxumBHNyWZt-.STEP",
+      "product": "https://en.lbtek.com/product/577#MT-FLF1S"
+    }
+  ],
+  "new-aom-adapter-1": [
+    {
+      "sha256": "724b16df042c5174282972d24cc76565caf1d12fc37d46428e243dc86cb7ab21",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-aom-adapter-3": [
+    {
+      "sha256": "6f9ff23879804f69347695894767269fd4fea84d574e98cf8b56379702b63b1d",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-beam-dump-adapter-1": [
+    {
+      "sha256": "54e2be3b84e7923ddefe54f7af159c7925e62b9fbda9c4cb3e86a01c6282b35c",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-beam-dump-vendor-1": [
+    {
+      "sha256": "a519d4fa5b4122e81bfa6048094e9b0ad05f1b35c6f165e31dc19ac78aa31793",
+      "kind": "vendor",
+      "model": "LBT1",
+      "url": "https://images.lbtek.com/mall/product/LBT1-FrV6raizcPYOBRGdBarjM9VsKBre.STEP",
+      "product": "https://en.lbtek.com/product/286#LBT1"
+    }
+  ],
+  "new-hardware-d56c7b8035c3": [
+    {
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a",
+      "kind": "hardware",
+      "revision": "Dowel-D2x6"
+    }
+  ],
+  "new-iris-adapter-1": [
+    {
+      "sha256": "8f779ab4f84e314298f56b253567486733fb5aa032bf7a6e75d20d69c07f873b",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-iris-adapter-2": [
+    {
+      "sha256": "803520c4de587e5abb1e0a819dc4c27ef049db3e6be982f8ccf99b376d03a5d6",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-iris-vendor-1": [
+    {
+      "sha256": "4b73d0d0078d9f0e31b6663563a9ee67b876f0f57adf097be3d3846deff6642f",
+      "kind": "vendor",
+      "model": "CSD20",
+      "url": "https://images.lbtek.com/Fp3WOoxAz3dgEGTL1-iOwpku3CJ2",
+      "product": "https://en.lbtek.com/product/1204#CSD20"
+    }
+  ],
+  "new-lens-filter-adapter-1": [
+    {
+      "sha256": "20269646456e7b655f99108b61d988d55067ec70455889f9f8b450b642930083",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-lens-filter-adapter-2": [
+    {
+      "sha256": "0e41c6f4b16b4043e32837769dc292bb014bf3fc7a8b543e75c0e4c7528b15cf",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-lens-filter-vendor-1": [
+    {
+      "sha256": "0765cdc5d150a6cff26e09305a91b46ac2d0f754f993e308093bb9467b9c8517",
+      "kind": "vendor",
+      "model": "FLFT1A",
+      "url": "https://images.lbtek.com/FnI28grhBzIV1tV5aycCRBh0fUJO",
+      "product": "https://en.lbtek.com/product/237#FLFT1A"
+    }
+  ],
+  "new-lens-filter-vendor-2": [
+    {
+      "sha256": "9c11b7d4eafd2c18c58573b79d1cd61966ab85572e13334100d58899f89dc8ae",
+      "kind": "vendor",
+      "model": "BCX10613-A",
+      "url": "https://images.lbtek.com/uploads/files/data_file/BCX10613-A/BCX10613-A.STP",
+      "product": "https://en.lbtek.com/product/17#BCX10613-A"
+    }
+  ],
+  "new-pbs-05-adapter-1": [
+    {
+      "sha256": "1f4972e5cf6b663a33563a3ff0215c4a3a9ac19587b1d4836b9d9f33e4216ab9",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-pbs-05-adapter-2": [
+    {
+      "sha256": "6a13e4bcf3fc92a7e3d0f9f6346f017966a31af678a33b1b463db1785162e3b3",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-pbs-05-vendor-2": [
+    {
+      "sha256": "415c0ab86a0f56a44edd9b7ca5a41f2260e574043adaf4a4df3570852674a17d",
+      "kind": "vendor",
+      "model": "PBS22-532",
+      "url": "https://images.lbtek.com/mall/product/PBS22-532-FgKlG_-mpHJtTfEUACcrNHpMSsd-.STEP",
+      "product": "https://en.lbtek.com/product/179#PBS22-532"
+    }
+  ],
+  "new-pd-adapter-1": [
+    {
+      "sha256": "e81155ef71b495079c515b5d04cb150b86b388e615f7b8cf285220e1331f9381",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-pd-vendor-1": [
+    {
+      "sha256": "1bf9952eb733d9c9cede6dce70f6ac0b46c5bd21cc3efcaf159d1cde77967d0f",
+      "kind": "vendor",
+      "model": "DETS36-25M",
+      "url": "https://images.lbtek.com/mall/product/DETS36-25M-lgQM0_FRGtXos5RZAunr1_ug4CeF.STEP",
+      "product": "https://en.lbtek.com/product/1065#DETS36-25M"
+    }
+  ],
+  "new-r3-11-pbs-lower": [
+    {
+      "sha256": "6d217a1383c14e07df137bcb8da6c07dfab497f5d4d38d55ae6325dbd4ad4fb3",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-11-pbs-upper": [
+    {
+      "sha256": "3ea268ecddf705c9c7dbf0ec469e58b12da45a129b26a0e351f09558bbba0b6f",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-16-r3-adapter": [
+    {
+      "sha256": "89760767862143fc164f8650b5154f6825774897f0174738ebf4a1946bd8ed41",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-17-r3-adapter": [
+    {
+      "sha256": "8f3314b2c4fa9e21269044022f1968502117e2a718d41030aab45f94d5f5158c",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-18-r3-adapter": [
+    {
+      "sha256": "a2068ee356bb1496c28eb70e9811c9fbd03383023e7e220f49d152f0448bfcfb",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-19-r3-adapter": [
+    {
+      "sha256": "84805167026a228aed7253c54e0b7f65b9f90aa7c88fe98f0c7e43cefd52ac4f",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r3-vendor-bcx10819-a": [
+    {
+      "sha256": "67491bb040ed63475581c314b98e0645aff00100df3ddd475d905a6b535d1291",
+      "kind": "vendor",
+      "model": "BCX10819-A",
+      "url": "https://images.lbtek.com/uploads/files/data_file/BCX10819-A/BCX10819-A.STP",
+      "product": "https://en.lbtek.com/product/17#BCX10819-A"
+    }
+  ],
+  "new-r3-vendor-crm-2a": [
+    {
+      "sha256": "274be2d9d87abbe8edc2590a0ede64befeedd622dfaaa4180ee4fd16ec568be2",
+      "kind": "vendor",
+      "model": "CRM-2A",
+      "url": "https://images.lbtek.com/loAF2cTGG--J8FALhDfOrl-CgET6",
+      "product": "https://en.lbtek.com/product/200#CRM-2A"
+    }
+  ],
+  "new-r3-vendor-flft2a": [
+    {
+      "sha256": "db4e25cc259edd194eafa192f9792ce081930c78da98b501c83d13e359a4bca7",
+      "kind": "vendor",
+      "model": "FLFT2A",
+      "url": "https://images.lbtek.com/Ft-rBc0s0kC48py-MWqCIdp6cNgE",
+      "product": "https://en.lbtek.com/product/237#FLFT2A"
+    }
+  ],
+  "new-r3-vendor-hwp51-532a": [
+    {
+      "sha256": "2aecd01aa95eb4c220053558e094da31fa7c1e3576a2ce3d462480a5530e3ee8",
+      "kind": "vendor",
+      "model": "HWP51-532A",
+      "url": "https://images.lbtek.com/mall/product/WP51-FjiQ-Hm4RDAUbb1jegcUBA5g9Pli.STEP",
+      "product": "https://en.lbtek.com/product/659#HWP51-532A"
+    }
+  ],
+  "new-r3-vendor-lpm20-532-hp": [
+    {
+      "sha256": "7de8ef05820a01c7a2b29f6fe88d759710bd2edeb9d78b79983c288f31c2134d",
+      "kind": "vendor",
+      "model": "LPM20-532-HP",
+      "url": "https://images.lbtek.com/Foolp9SmtNTulK6tCBW9gdQCtq8l",
+      "product": "https://en.lbtek.com/product/528#LPM20-532-HP",
+      "note": "Nominal geometry only. Coating and purchased optical SKU must be checked separately."
+    }
+  ],
+  "new-r3-vendor-mt-am2s5": [
+    {
+      "sha256": "8bc9c0acc50e9e9b3e508507d52605c63d68930813dd2461132bb1fa93fab4df",
+      "kind": "vendor",
+      "model": "MT-AM2S5",
+      "url": "https://images.lbtek.com/mall/product/MT-AM2S5-FlISbKEZrtyhQNeF_VfkXW7mn69_.STEP",
+      "product": "https://en.lbtek.com/product/1267#MT-AM2S5"
+    }
+  ],
+  "new-r3-vendor-mt-am2s5--history-80822311eda5": [
+    {
+      "sha256": "8bc9c0acc50e9e9b3e508507d52605c63d68930813dd2461132bb1fa93fab4df",
+      "kind": "vendor",
+      "model": "MT-AM2S5",
+      "url": "https://images.lbtek.com/mall/product/MT-AM2S5-FlISbKEZrtyhQNeF_VfkXW7mn69_.STEP",
+      "product": "https://en.lbtek.com/product/1267#MT-AM2S5"
+    }
+  ],
+  "new-r3-vendor-mt-flf2s": [
+    {
+      "sha256": "20dd100a79bf3d592dfde98d8ea5daeafc77afbebc299fb8b65729c6ed1c7437",
+      "kind": "vendor",
+      "model": "MT-FLF2S",
+      "url": "https://images.lbtek.com/mall/product/MT-FLF2S-FvaJXY2kIKpsAzAshd_Oif2CZRjk.STEP",
+      "product": "https://en.lbtek.com/product/577#MT-FLF2S"
+    }
+  ],
+  "new-r6-09-isoc1-adapter": [
+    {
+      "sha256": "79dbacf41a7d7db905cc520f65f067d0e8e1c6e931094e11ed1a80fa9fe68603",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r6-20-camera-cs-adapter": [
+    {
+      "sha256": "cb6e3e7ce6f7bf9e68e91f56b8a5985a55cb6bfc80f8bfa33e7828e6c37c37e0",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-r6-vendor-iso780-3-1p5w": [
+    {
+      "sha256": "f301768722102e7f26513d5d1502426157e06bf5ab091410ead1089ac6779ade",
+      "kind": "vendor",
+      "model": "ISO780-3-1.5W",
+      "url": "https://images.lbtek.com/uploads/files/data_file/ISO780-3-1.5W/ISO780-3-1.5W.STP",
+      "product": "https://en.lbtek.com/product/244#ISO780-3-1.5W"
+    }
+  ],
+  "new-r6-vendor-isoc1": [
+    {
+      "sha256": "8cb4aa9b27f05622ca949b01e29840c7fa55b38e279b49ce2f60853ce71a65cb",
+      "kind": "vendor",
+      "model": "ISOC1",
+      "url": "https://images.lbtek.com/mall/product/ISOC1-FpS-QWqplEk_0vSInHehv26FZIee.STEP",
+      "product": "https://en.lbtek.com/product/324#ISOC1"
+    }
+  ],
+  "new-slm-21-adapter": [
+    {
+      "sha256": "f663bd480a1fbe079d5b0087dbeba69e022b48bd70f828e7428ecc0fd169004b",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-waveplate-single-adapter-1": [
+    {
+      "sha256": "8ac485d9fd76ad601f39063d9ea098acfc6eb574a47d14dab045b6c387179087",
+      "kind": "part",
+      "revision": "M1"
+    }
+  ],
+  "new-waveplate-single-vendor-2": [
+    {
+      "sha256": "84dd303943243e005086727394bd7b0f1e29c6f0bdb876067dcfac155874a583",
+      "kind": "vendor",
+      "model": "HWP25-532A",
+      "url": "https://images.lbtek.com/Fr5-KaE2WJlr29sSTCDp5RJ-iPoK",
+      "product": "https://en.lbtek.com/product/659#HWP25-532A"
+    }
+  ],
+  "opm-12.5bs": [
+    {
+      "sha256": "77d9ec2a6181c2d0990401ffa142803805ef84e89c9acd397d1e5e740acde992",
+      "kind": "vendor",
+      "model": "OPM-12.5BS",
+      "url": "https://images.lbtek.com/mall/product/OPM-12.5BS-FgDZmLTVQagUb-kTKnvpXb-Qse7e.STEP",
+      "product": "https://en.lbtek.com/product/109#OPM-12.5BS"
+    }
+  ],
+  "pcms1": [
+    {
+      "sha256": "343c8075f016371496bdbae23833349b29a83c7aac542737c73ccb24d5c99122",
+      "kind": "vendor",
+      "model": "PCMS1",
+      "url": "https://images.lbtek.com/mall/product/PCMS1-Fpq2EyEijxHHzetKCEmpfAae0hH0.STEP",
+      "product": "https://en.lbtek.com/product/678#PCMS1"
+    }
+  ],
+  "pcms20": [
+    {
+      "sha256": "dc7c787bde46de986cf5bfe3ea612b297a72799d5a6561f24e9455601174531e",
+      "kind": "vendor",
+      "model": "PCMS20",
+      "url": "https://images.lbtek.com/mall/product/PCMS20-Fsv7HjNep-zTy8KLrtbYlW_jCPBL.STEP",
+      "product": "https://en.lbtek.com/product/678#PCMS20"
+    }
+  ],
+  "ps25-s04-uma1-r1": [
+    {
+      "sha256": "a660b3ae6100359583215bb9758bcd15229ce13559fbfc744e3c8e6651fb2b4c",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "reuse-flir-20-cam-cs-m1-r10": [
+    {
+      "sha256": "cb6e3e7ce6f7bf9e68e91f56b8a5985a55cb6bfc80f8bfa33e7828e6c37c37e0",
+      "kind": "part",
+      "revision": "20-CAM-CS-M1"
+    }
+  ],
+  "right532-pcaod-r1-1": [
+    {
+      "sha256": "dab416c93aaccdcc42be99311241d003d6657dc07b95951b8e9ca87afe9ae083",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "right532-pcaod-r1-2": [
+    {
+      "sha256": "577d86dcc4111335b1b041b2ee98c72468512386e3f90acddd7fdc044a12c9f3",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "right532-pcaod-r1-3": [
+    {
+      "sha256": "7a39750e38ba40f2228cb5fa5479b06956cce7ae9428a0fe50d35c6a7702686d",
+      "kind": "vendor",
+      "model": "AMP-1R",
+      "url": "https://images.lbtek.com/lsPwi2w-5njOWapzOzOgrCpNXti0",
+      "product": "https://en.lbtek.com/product/154#AMP-1R"
+    }
+  ],
+  "servo-detector-sg01-r1": [
+    {
+      "sha256": "cc360de571cf5fc2d1e8bdd2e8b0d7d89397a76c57af9ec22c322e8bca4c77b4",
+      "kind": "part",
+      "revision": "R1"
+    }
+  ],
+  "servo-detector-sg02-r2": [
+    {
+      "sha256": "68598f3abd7608ed1f0dda68b612248ddc478a76a707d8d3faaa9514d61af82f",
+      "kind": "part",
+      "revision": "R2"
+    }
+  ],
+  "servo-pd-ug01-r3": [
+    {
+      "sha256": "a9472f05db71349b8fc268b0afe01b7a63f2fd82f83a4df5064ac1406d1df70f",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "servo-pd-ug02-25-r3": [
+    {
+      "sha256": "50692df06ca713e14b29bca8d90b66534b71700c3049f1a1d52191fc5726fc4e",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "servo-pd-ug02-37p5-r3": [
+    {
+      "sha256": "04d00e44c7abe81cf2ca1d782d89e04d31b0e994197698c7041d94ac60c2e787",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "servo-pd-ug02-50-r3": [
+    {
+      "sha256": "c80f22509358a13ea8b721557a92bb472c3ef13f84e37af6597c48c78d1890f6",
+      "kind": "part",
+      "revision": "R3"
+    }
+  ],
+  "thorlabs-mt1m-purchased-stage": [
+    {
+      "sha256": "690a9eb58c178339ee4f6c5d242d8b15be47d8b6b180498e76ba79184d66b8a6",
+      "kind": "vendor",
+      "model": "MT1/M",
+      "url": "https://media.thorlabs.com/globalassets/items/m/mt/mt1/mt1_m/2381-e0w.step?v=0116012829",
+      "product": "https://www.thorlabs.com/item/mt1_m"
+    }
+  ],
+  "thorlabs-pt1m-purchased-stage": [
+    {
+      "sha256": "a79d2e37803e5f287a693332e9dca5f5fd824560a2fed65273705b75c69e2338",
+      "kind": "vendor",
+      "model": "PT1/M",
+      "url": "https://media.thorlabs.com/globalassets/items/p/pt/pt1/pt1_m/2864-e0w.step?v=0116022501",
+      "product": "https://www.thorlabs.com/item/pt1_m"
+    }
+  ],
+  "thorlabs-sm1rc-m": [
+    {
+      "sha256": "450e910c727a8757c8d028ad94a89a6a8f97b0b05044c01d3304e92db5046244",
+      "kind": "vendor",
+      "model": "SM1RC/M",
+      "url": "https://media.thorlabs.com/globalassets/items/s/sm/sm1/sm1rc_m/13349-e0w.step?v=0116025753",
+      "product": "https://www.thorlabs.com/item/sm1rc_m"
+    }
+  ],
+  "v7-din7991-m3x10": [
+    {
+      "sha256": "e30963e8f291f1dff0a6142abbf158ca2fe1eaca8259fe65e88e7b026b76a480",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "DIN7991-M3x10-AF2"
+    }
+  ],
+  "v7-pin-d2x6": [
+    {
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a",
+      "kind": "hardware",
+      "revision": "Dowel-D2x6"
+    }
+  ],
+  "v7-source-m4-nut": [
+    {
+      "sha256": "d92ce60ab2de60a9394d2a8d52db906486e82e6991e19796290877c634b68982",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "Nut-M4-AF7-H3p2-D3p3"
+    }
+  ],
+  "v7-source-mt-am1": [
+    {
+      "sha256": "e153e583a86c2539335b44aaf453f9ee7f1e90066426ab2de85d665c42dd829a",
+      "kind": "vendor",
+      "model": "MT-AM1",
+      "url": "https://images.lbtek.com/mall/product/MT-AM1-loEs4RsPsJbcg_bDBJifbMNBcanL.STEP",
+      "product": "https://en.lbtek.com/product/1258#MT-AM1"
+    }
+  ],
+  "v7-source-mt-am2": [
+    {
+      "sha256": "0d8fdf11b2b2113d097b215a31466af45a965b1487a31c90ab1cd3e0c2fc80a9",
+      "kind": "vendor",
+      "model": "MT-AM2",
+      "url": "https://images.lbtek.com/mall/product/MT-AM2-lnQatM5KCiQsRlmKX0kFLlh9_3Ml.STEP",
+      "product": "https://en.lbtek.com/product/1259#MT-AM2"
+    }
+  ],
+  "v7-source-retaining-washer": [
+    {
+      "sha256": "3b7d5892255cc04c780ac8065f40b45a4ebf63f4b87955a420e791790d373930",
+      "kind": "hardware",
+      "revision": "Washer-4p4x14x1p2"
+    }
+  ],
+  "xbk-existing-standard-post-12p5-b6-r1": [
+    {
+      "sha256": "ad2b34dd403f8f14cab972424705aeaa09b75ccc471075c24a5bddaf8c3cbed8",
+      "kind": "part",
+      "revision": "B6-R1"
+    }
+  ],
+  "TL_MY20X_824": [
+    {
+      "sha256": "1cb4d1ee48491f7970764cdf3f95d6f4e1f6c736eec71642459e7b98d8327d31",
+      "kind": "vendor",
+      "model": "MY20X-824",
+      "url": "https://media.thorlabs.com/globalassets/items/m/my/my2/my20x-824/ttn189223-e0w.step?v=0116013314",
+      "product": "https://www.thorlabs.com/item/my20x-824"
+    }
+  ],
+  "pbs24-532-alias": [
+    {
+      "sha256": "24d01a809f6c69c26e6b55b810958931fb0d74572d35a170307ff217676bf3b5",
+      "kind": "vendor",
+      "model": "PBS24-532",
+      "url": "https://images.lbtek.com/mall/product/PBS24-532-FiiFmCZPOMvWsNu8CoTGLqe4kPte.STEP",
+      "product": "https://en.lbtek.com/product/179#PBS24-532",
+      "caveat": "Geometry candidate only. Confirm PBS24-532-1 suffix."
+    }
+  ],
+  "HWP13-532A": [
+    {
+      "sha256": "f48ba3b62ff8b1448268c4ccaff1c5ec279a8c368564f8c241d8cf67e0e26491",
+      "kind": "vendor",
+      "model": "HWP13-532A",
+      "url": "https://images.lbtek.com/mall/product/WP13-Fm5DNUDWmJzXej1aHo8dEqk0QoUM.STEP",
+      "product": "https://en.lbtek.com/product/659#HWP13-532A"
+    }
+  ],
+  "QWP13-532A": [
+    {
+      "sha256": "f48ba3b62ff8b1448268c4ccaff1c5ec279a8c368564f8c241d8cf67e0e26491",
+      "kind": "vendor",
+      "model": "QWP13-532A",
+      "url": "https://images.lbtek.com/mall/product/WP13-Fm5DNUDWmJzXej1aHo8dEqk0QoUM.STEP",
+      "product": "https://en.lbtek.com/product/660#QWP13-532A"
+    }
+  ],
+  "zolix-ls35x-lab-e-purchased-stage": [
+    {
+      "sha256": "937fc7353cb051fdc482a7a2851fcdd66e9f52727f3493f45df221832613131f",
+      "kind": "vendor",
+      "model": "LS35x.Lab.E",
+      "url": "https://files.multifields.com/design/motion/LS35x.Lab%20WebUser.STEP",
+      "product": "https://www.multifields.com/motion/lab/lsx/"
+    }
+  ],
+  "new-r6-camera-flir-bfs-u3-16s2-cs": [
+    {
+      "sha256": "aaeb9b513e4d3cb721b3ac83f1941597fd0a0f26c4bad95dfbcd14da480ec7be",
+      "kind": "vendor",
+      "model": "BFS-U3-16S2-CS",
+      "url": "https://flir.netx.net/file/asset/60962/original/attachment",
+      "product": "https://softwareservices.flir.com/BFS-U3-16S2/latest/40-Installation/Dimensions.htm"
+    }
+  ],
+  "BDM1D-A": [
+    {
+      "sha256": "8b493bf552a75f77237f7640834b87d2e9948513c34d705a388e3da3ade22494",
+      "kind": "vendor",
+      "model": "BDM1D-A",
+      "url": "https://images.lbtek.com/uploads/files/data_file/BDM1D-A/BDM1D-A.STEP",
+      "product": "https://en.lbtek.com/product/77#BDM1D-A",
+      "note": "Nominal geometry only. Coating and purchased optical SKU must be checked separately."
+    }
+  ],
+  "CX10813": [
+    {
+      "sha256": "b6e988a472ff8ebd492dd9b49ceb054ab0c0c971cacd69a097999eed42450fbd",
+      "kind": "vendor",
+      "model": "CX10813",
+      "url": "https://images.lbtek.com/uploads/files/data_file/CX10813/CX10813.STP",
+      "product": "https://en.lbtek.com/product/18#CX10813",
+      "note": "Nominal geometry only. Coating and purchased optical SKU must be checked separately."
+    }
+  ],
+  "CX20612-UV": [
+    {
+      "sha256": "823b54b949029c4a3cb0042422dbc181f3fcf8a13bfd57e6884ed7d083fd8432",
+      "kind": "vendor",
+      "model": "CX20612-UV",
+      "url": "https://images.lbtek.com/uploads/files/data_file/CX20612-UV/CX20612-UV.STP",
+      "product": "https://en.lbtek.com/product/28#CX20612-UV",
+      "note": "Nominal geometry only. Coating and purchased optical SKU must be checked separately."
+    }
+  ],
+  "QWP25-780A": [
+    {
+      "sha256": "84dd303943243e005086727394bd7b0f1e29c6f0bdb876067dcfac155874a583",
+      "kind": "vendor",
+      "model": "QWP25-780A",
+      "url": "https://images.lbtek.com/Fr5-KaE2WJlr29sSTCDp5RJ-iPoK",
+      "product": "https://en.lbtek.com/product/660#QWP25-780A",
+      "note": "Nominal geometry only. Coating and purchased optical SKU must be checked separately."
+    }
+  ],
+  "WP25-reference": [
+    {
+      "sha256": "84dd303943243e005086727394bd7b0f1e29c6f0bdb876067dcfac155874a583",
+      "kind": "vendor",
+      "model": "HWP25-532A",
+      "url": "https://images.lbtek.com/Fr5-KaE2WJlr29sSTCDp5RJ-iPoK",
+      "product": "https://en.lbtek.com/product/659#HWP25-532A",
+      "caveat": "Shape only. Optical coating unconfirmed."
+    }
+  ],
+  "pd-module-37p3-r1": [
+    {
+      "sha256": "61b68240e9b9223e633f0be739b736ffe8d41aa3e54fb1938e9cf027a8451bef",
+      "kind": "design",
+      "basis": "image_reference",
+      "scope": "根据用户尺寸图搭建的 37.3 mm 探测器参考外形。四个 Ø3.6 孔，孔距 30 mm，部分尺寸估算。型号、敏感面及电学特性未知。"
+    }
+  ],
+  "custom-txb-r6-offset2": [
+    {
+      "sha256": "7eca992b1c194068b954ee0662acde40558f7643f13dd9b0ec192b9849a85306",
+      "kind": "design",
+      "basis": "reused_custom",
+      "scope": "TXB-R6 专用 65 × 65 × 12.5 mm 底座，四个固定通孔及其沉孔相对台沿局部 X 负向偏移 2 mm。原设计指定 4 颗 M6×16。单独核对有效牙深与沉孔承压，原底座图纸不适用。"
+    }
+  ],
+  "it75-reused-mtl1-b-r1": [
+    {
+      "sha256": "531459bdf181f6a2b0a080c34b0a2860ce6fafb6099d5be1b1481f6ccaed2e99",
+      "kind": "design",
+      "basis": "reused_custom",
+      "scope": "已登记的自制底座复用件，孔型以当前原件为准。与 MTL1-B-R1 复用记录的 STEP 字节一致。"
+    }
+  ],
+  "new-slm-hamamatsu-head": [
+    {
+      "sha256": "b67ddfd908fddacba39eaae882e6b30536c1da3ff01662390951eb5ecad5b56a",
+      "kind": "design",
+      "basis": "drawing_reconstruction",
+      "scope": "按 X15213 系列 LEJ-F10013 图纸搭建的名义光头。简化机身、可见玻璃、零厚度反射参考面，采购子型号未核。"
+    }
+  ],
+  "flir-focus-single-axis-stage-reference": [
+    {
+      "sha256": "24b1d59223d31b8c1a937e4ba081eae86489174bcca521a247a9e745b8747902",
+      "kind": "design",
+      "basis": "interface_reference",
+      "scope": "单轴台设计接口与名义行程参考，固定和运动两体，外形 40 × 40 × 16 mm。旋钮细节、真实型号和承载未知。"
+    }
+  ],
+  "reuse-suruga-bss16-40c-r2": [
+    {
+      "sha256": "24b1d59223d31b8c1a937e4ba081eae86489174bcca521a247a9e745b8747902",
+      "kind": "design",
+      "basis": "interface_reference",
+      "scope": "单轴台设计接口与名义行程参考，固定和运动两体，外形 40 × 40 × 16 mm。旋钮细节、真实型号和承载未知。"
+    }
+  ],
+  "suruga-xyz-grid-reference-r1": [
+    {
+      "sha256": "628f2b643df768f1b03b2b5c031676bc67ce8e0d98bf5c66d59700c3dc517de3",
+      "kind": "design",
+      "basis": "interface_reference",
+      "scope": "XYZ 三轴台 R1 的四个接口参考体，保留装配坐标。实际型号、旋钮、行程与承载须复核。"
+    }
+  ],
+  "xbk-xyz-b10-zlow7-h62p5-review": [
+    {
+      "sha256": "26eaa112562f8c2edfcdb360ca49ec6b0e5ab77fd69a58737aaca432afbbd36a",
+      "kind": "design",
+      "basis": "interface_reference",
+      "scope": "XBK R10 所用的低位 XYZ 参考体，保留低位底板装配坐标。实际型号、旋钮、行程与承载须复核。"
+    }
+  ],
+  "purchased-camera-c15550-23up": [
+    {
+      "sha256": "afbd9ea9e0135799cfddd4de3386f2589910055afe016f531aaedd14d49fa75d",
+      "kind": "supplied",
+      "model": "C15550-23UP"
+    }
+  ],
+  "purchased-camera-a6504-pro": [
+    {
+      "sha256": "3962ef32a674ba69f119daf253b9f495c21b300d4d6572d99e0e1bcc48bdb6cc",
+      "kind": "supplied",
+      "model": "A6504-Pro"
+    }
+  ],
+  "lbtek-txy2-single-m6": [
+    {
+      "sha256": "5b11a6d3c222cec28b79fd377d3209dc542670862345d36f59b639f54dc6f822",
+      "kind": "vendor",
+      "model": "TXY2",
+      "product": "https://en.lbtek.com/product/287#TXY2",
+      "url": "https://images.lbtek.com/mall/product/TXY2-FlcmMwQqDcvUUpKhlVb9QUSMEImM.STEP",
+      "caveat": "Family reference. Confirm installed variant and mounting holes."
+    }
+  ],
+  "servo-horn-a-d19": [
+    {
+      "sha256": "83f75f953cb96854110a04cbabbe7f5cea0d7ea6f3f0e66402598e1df8882d75",
+      "kind": "vendor",
+      "model": "Servo Braket + Servo Horn",
+      "product": "https://www.hiwonder.com/products/hx-30hm",
+      "url": "https://drive.usercontent.google.com/download?id=1_G9rTeujNCA0BhDlBWFsojOa9U4fKScV&export=download",
+      "caveat": "Family reference. Confirm installed variant and mounting holes."
+    }
+  ],
+  "CX10613-B": [
+    {
+      "sha256": "2494649b624b2663bef6029ee5512f15a59011c0364b876cc16f1db4ad6c3dbc",
+      "kind": "vendor",
+      "model": "CX10613-B",
+      "url": "https://images.lbtek.com/uploads/files/data_file/CX10613-B/CX10613-B.STP",
+      "product": "https://en.lbtek.com/product/15#CX10613-B"
+    }
+  ],
+  "cavity-D12p7-R20": [
+    {
+      "sha256": "32451cc53bbf6e8d6e281378ba540848865492f05d62871eb6fd43fb3ad836fc",
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "Cavity-D12p7-R20-ET4-Land0p5"
+    }
+  ],
+  "f1xs-reuse-xbk-single-stage-interface-r1": [
+    {
+      "sha256": "72bb97d435e0b61722f4600f349164f33ca2f77daf429a0b937142d46a7b79d9",
+      "kind": "design",
+      "basis": "envelope_only",
+      "scope": "40 × 40 × 16 单轴台矩形占位体。底面中心为原点，无孔、无旋钮、无行程结构。不可用于采购、配合或加工。"
+    }
+  ],
+  "aa-mt80-b30a1-ir": [
+    {
+      "sha256": "96eb8991702f6bdd3fd3f410bec7fb0e440d833fd53768fb5f1e5277975c3958",
+      "kind": "design",
+      "basis": "drawing_reconstruction",
+      "scope": "基于 AA IN PRO 004 二维接口尺寸绘制的共用外形，仅供装配。外部射频接头由装配另列，实际声光作用区、散热与射频参数未核。"
+    }
+  ],
+  "aa-mt110-b50a1-ir": [
+    {
+      "sha256": "96eb8991702f6bdd3fd3f410bec7fb0e440d833fd53768fb5f1e5277975c3958",
+      "kind": "design",
+      "basis": "drawing_reconstruction",
+      "scope": "基于 AA IN PRO 004 二维接口尺寸绘制的共用外形，仅供装配。外部射频接头由装配另列，实际声光作用区、散热与射频参数未核。"
+    }
+  ],
+  "aa-inpro004-tim-unselected": [
+    {
+      "sha256": "5aa6574a676f3cf1f5acc6419ca8f415260af4ab4ed104f96a5400dc9cf139fd",
+      "kind": "design",
+      "basis": "nominal_interface",
+      "scope": "本组设计的导热垫避孔形状，按名义压缩厚度 0.05 mm 表示。材料、实际压缩厚度及热性能待定。"
+    }
+  ],
+  "pcf-collimator-r1-envelope": [
+    {
+      "sha256": "e7db9f81a9600223dd9a677b4ce0da4d815acf05ca76802976faad05fec18b67",
+      "kind": "design",
+      "basis": "envelope_only",
+      "scope": "PCF 准直器占位，Ø14 mm，尾锥长 25 mm 为设计假设。光缆另计，不能据此确定真实夹持区、光学同轴度、生产或采购。"
+    }
+  ],
+  "PCF-OEM_base": [
+    {
+      "sha256": "468173bf7cd678c3de157996fb211b413bedf7ea05de38bd335a0331b3d70f18",
+      "kind": "supplied",
+      "model": "OEM_base"
+    }
+  ],
+  "PCF-OEM_clamp": [
+    {
+      "sha256": "4bd4a17af92a45810bfa53bc7ba114633a855818ff2d2aa36eb3c96ab0041e1a",
+      "kind": "supplied",
+      "model": "OEM_clamp"
+    }
+  ]
+}

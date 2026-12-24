@@ -1,0 +1,2121 @@
+{
+ "format": "HKSOP-AssemblyIndex/1",
+ "sources_sha256": "c99d14c7fc7d2c9a490bf345d1b18628fe65402e1fa12bdb4029f36f2bef6cab",
+ "kits": {
+  "LL-UMA1-LP": {
+   "sha256": "12e369e2de739041f07f0b46159a8f32d33c9c15448a28b2031cabf598f65dd2",
+   "solids": 16,
+   "missing": 9,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "LL-UMA1-N13": {
+   "sha256": "945dc257a1dc4d2f31c6616edf00bff052c3e1f7ed361171b0fa1f015ed9bbd6",
+   "solids": 16,
+   "missing": 9,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "LL-UMA1-N2": {
+   "sha256": "980c115fab5f700ad108512a7fbb6b791bf101b4c2a20fc70595ec31cf3eb7d3",
+   "solids": 16,
+   "missing": 9,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "aa-mt110-amp1r-r1": {
+   "sha256": "11c3262d3cd08d2cdaa3099a24678d2db1352844768af722b1e9469d6bad12ec",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "aa-mt80-amp1r-r1": {
+   "sha256": "b685f98b6224f5c854303bdb4e943b3ce90d023a79ec538624f7cc2ad2020686",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "adjustable-05-45": {
+   "sha256": "408904996726fc57d1b9101d4c8bf94914b4adea41055c0e46a0c0f1aca73c86",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "adjustable-05-90": {
+   "sha256": "2095682883a001e58677fbc12da80ab4a2b11c2d1e2509c5ba46d993742ecd2e",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "adjustable-1-45": {
+   "sha256": "cbbd329c56eb0b69bfa8b57fb8868b55e80466f903bb7484764e074357bb0da5",
+   "solids": 30,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "adjustable-1-90": {
+   "sha256": "96988ce12439dbb308dd360dba578bb644d9950d00e3c4c41fe7d4bf2556bc8a",
+   "solids": 30,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "amm-1b-0-r3": {
+   "sha256": "17c17d83eb77471effefe264407ba63f01403aec6a7f1edd78ebd3119ccc6811",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "amm-1b-45-r3": {
+   "sha256": "e385e2d0ee154f0292a23c2481ea71f794535e8c966f41997a81de87251a6782",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "aom-k4-amp1r-h62p5-r1": {
+   "sha256": "552c687c319fe22825d5252bd488bf923265fe6438cf0ce9f12886f3dbd17dc7",
+   "solids": 42,
+   "missing": 11,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "cage-45": {
+   "sha256": "97685fdc2f8632514a0ed49a4386ed178fef268a513e0e51ec80f821692dc595",
+   "solids": 13,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "cage-90": {
+   "sha256": "5d152757d953b33ec8839b46ae93f0a689a5bed5feb1d2ef6cd20a973406a9c9",
+   "solids": 13,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "cage-f100-qwp780-r1": {
+   "sha256": "32af5009b5ab5c4cd13343cbb0c36884865b4046de67cb1b916c9f36d675b2c9",
+   "solids": 29,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "camera-a6504-adapter-r2": {
+   "sha256": "3c08722522b2acbc0a17258d9e54cc9249be2156decdb4d5d793ad6d9c03fc73",
+   "solids": 128,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "camera-a6504-ls75-h75-r1": {
+   "sha256": "2c7742113e96b037433576a6bd1185b15760f616c70db9b67ba69d20ec292d3b",
+   "solids": 181,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "camera-c15550-adapter-r2": {
+   "sha256": "edee25a6f00bbc35166352d19ee962eb3b6fdc1f8a23630ecb490e5bfa589987",
+   "solids": 402,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "camera-c15550-ls75-h75-r2": {
+   "sha256": "e6408dc600b2d040a200c416179db2841a9df464b4511dcdd92f7a18a272c84d",
+   "solids": 455,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "cavity-mirror-127-r3": {
+   "sha256": "a1620f7bda80bf6cee7b587145bed27d18b33997290b6c06b79452419a3bc287",
+   "solids": 25,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "compact-bd1-pd-free-d25-plan-r1-left": {
+   "sha256": "1369d74efc95b5dbc5e0642833f5f8b87f135bd3f6a359e06abe0263cba33f7b",
+   "solids": 133,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "compact-beam-dump-bd1-r2": {
+   "sha256": "ccbcf4c9f064d92c17e887fa27a09f8bf113a3e7d6bb449980f3946cc48a3903",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "compact-beam-dump-pd-bd1-r4": {
+   "sha256": "532db03e9de1084f4be69261e1326664422248d44c391bb399312e8decb42693",
+   "solids": 131,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "d-mirror-dm1f-0-r1": {
+   "sha256": "a8e1dfc40ced03d34bf5373bf1a9e3cbfed0404affd6e27556a8a0c3474efa56",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "d-mirror-dm1f-45-r1": {
+   "sha256": "faeea23e3cb92462f5b2adcf5f1e0eef4b146f799035db0f5fa2b45e4801ae6a",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "d-mirror-dm1v-0-r1": {
+   "sha256": "1cf6b3df291bf78a16fda34e710db8dfd580fd6f1d8dcb854bb21016a33b5c61",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "d-mirror-dm1v-45-r1": {
+   "sha256": "c72c290281fa62843b051bac7561ed5900b8426896041907ba140770baf879bb",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "dp-module": {
+   "sha256": "fc0a5e1b58044a61525a0b24a4f3301a401afdce8de0dc551004c129293b2a6b",
+   "solids": 258,
+   "missing": 0,
+   "substitutions": 4,
+   "free_faces": 298
+  },
+  "fiber-coupling": {
+   "sha256": "68ed4a769954882da2b391b0154f5159017273c532b7e80dfad9dbc87c6268fe",
+   "solids": 50,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 298
+  },
+  "fiber-coupling-cs30kz-xy-r1": {
+   "sha256": "61964e5a6e21e895ab2c09aa396a3f08998c94b2a44dc928783097c68fc586db",
+   "solids": 14,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 2583
+  },
+  "fiber-coupling-double-waveplate-m1": {
+   "sha256": "ba755a1294e17c7a9fd4feebf7df0bb25846ce1d6f4ed633563ac71f68790078",
+   "solids": 70,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 298
+  },
+  "fiber-coupling-kz-motor-z-r1": {
+   "sha256": "361e8dba37de406ecd8fbe614c87df870fc9358abcfb949ba0019d3cb4082311",
+   "solids": 18,
+   "missing": 0,
+   "substitutions": 1,
+   "free_faces": 2583
+  },
+  "fiber-coupling-mft-motor-z-r1": {
+   "sha256": "2eb3530b579d4405b6390f07e32459c45522d30a8d2fa5d144bfea42d5688cd3",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 1,
+   "free_faces": 298
+  },
+  "fiber-coupling-mft-rear-r3": {
+   "sha256": "c2951b2f0415ee923b1d0715ba1addef38cd734af51ebd08a8a4f0adbded4242",
+   "solids": 50,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 298
+  },
+  "fixed-05-45": {
+   "sha256": "a82cbb85cb66443e5aa634035519f4abbec52f3f906a47f5e6eb647e1ca0ccd3",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-05-90": {
+   "sha256": "a7d7acde93965a928ab48d5d9ac7c4c7a6933d57f533d2b7aad9f20b62c96f28",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-1-45": {
+   "sha256": "1daf2093854d13ec9a0fd4fd0ce833f62973702094422a85154e6c9b6e081942",
+   "solids": 7,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-1-90": {
+   "sha256": "13c8ba26fa95f034db8d5b7c614f6ad304af85fa0c27ae6f111af9e6101515b7",
+   "solids": 7,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-dichroic-1inch-0-r1": {
+   "sha256": "ac59a52391040cb26d71726cc28666c1a4090ea556eb8417d1a8f1da125a1c0c",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-dichroic-1inch-45-r1": {
+   "sha256": "cd65f91609468fcf1c5ac44f1b82849b0ca51741ffc3d3bb0acd25dc68036430",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-dichroic-2inch-0-r1": {
+   "sha256": "9c383d0b9c7ea82a1b1e6c2fce444ec0d01c269b603053d3b19f3da8f37ef685",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-dichroic-2inch-45-r1": {
+   "sha256": "1342c557c7a75327cedbad125a6949852db38ab313344396e48327965f8eaa92",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "fixed-flft2a-xbk-single-axial-h75-r1": {
+   "sha256": "d9f50385642e7ed548fdf997d31be9936eac7a9ef407abb5e53c8bbe56fc6515",
+   "solids": 7,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "flir-focus-h75-r2": {
+   "sha256": "0deee2cd2d752c610f9e8ae2e0c1b2e50ca0f2d1e4f5b477d51ab0d8339f0ebe",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "for1-l1-motor-xbk-axial-h75-r2": {
+   "sha256": "5d2e0e3868399a06baf19d5fe5f47de1ac7c233e0d29759c625d4c13aa17ebbf",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "isolator-i532v3-enclosure-r3": {
+   "sha256": "779fea5106bea9dee9a3e4a6a2ac9cc4ec62b383f57d2529d3585e5a00f9f0b7",
+   "solids": 11,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 189
+  },
+  "it399-motor2-fold-r1": {
+   "sha256": "6a6603126d3f1731efb117088d65c9903327732fab8b58c13c0f720680ccf987",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "kungshu-louc1-dr-manual-0-r1": {
+   "sha256": "5e6460675bae8b0f9902a3eb60fc26e70c922aac7034323c68ae8b76917cf329",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 633
+  },
+  "kungshu-louc1-dr-manual-45-r1": {
+   "sha256": "4bb0a1d30f12885ac3a6d12a7dc5a965184a72528578574917d03f503243bed6",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 633
+  },
+  "kungshu-louc1-dr-motorized-0-r1": {
+   "sha256": "8d94a5a72d35c7075a64aff7235983d7169ff7738431f13beafd8fe359422237",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 633
+  },
+  "kungshu-louc1-dr-motorized-45-r1": {
+   "sha256": "1b15d30917b3150f0f5fbcd68290fd65d9ab0cc68bfaa1ec7e4cb4fa143a32a5",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 633
+  },
+  "kungshu-louc1-ll-manual-0-r1": {
+   "sha256": "e3c87e8e39dc14c1e8454b824ae6139f6ec10e05f3b61397867daf42e3bbc94a",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "kungshu-louc1-ll-manual-45-r1": {
+   "sha256": "02151e723b2a1ddde492d42148fdfb9fb45663c57c267cf452baf7ca7f9822c6",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "kungshu-louc1-ll-motorized-0-r1": {
+   "sha256": "92b7cb433b445c7ff62f2012abb735dbfa40e32350418f547be49d577916de0a",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "kungshu-louc1-ll-motorized-45-r1": {
+   "sha256": "b3347fd2095bc7ce56a95dbe1249c90d765b40033bf202c76e10ca33e8363395",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "l2-c-centered-h75-r5": {
+   "sha256": "2468564454504dfefb5cb1253c1664d8620032d81e318ac72501bb36a4db300c",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "l2-special-b-h25-r1-h75-r4": {
+   "sha256": "2c74e9f103ee2ea0b4fe208b93921fb5b826edf0a9397adec7cdae63e318544a",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "l532-mt-am1s5-45-h2-uma1-r10": {
+   "sha256": "0a70fc033f02ea38cf26b3c71e3a91c6b7b6dabbace57610fd6878f718d870bb",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "laser-616-side-periscope-m1-r1": {
+   "sha256": "f89fc1eb7b8b9d2aec19908be2a92e96b83577de5afd076d7bdb6efec09d5739",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "laser308-offset-turn90-135-to50": {
+   "sha256": "223717a1d4254f1948c42437209a5ffc6f01500ac579c25ad1dd51f0dbcf6a78",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "laser308-offset-turn90-135-to62p5": {
+   "sha256": "0abe7959121438e0dbc0f4e7cebbb5b5b41a26ff410641782763194a8f9977b6",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "laser308-offset-turn90-135-to75": {
+   "sha256": "8c5e86d628b8e5c0b524eac60930b26b90b552c95ab8672f40061ed817c0bc4b",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "laser308-offset-turn90-135-to87p5": {
+   "sha256": "58fbb7a03259201510b3547bba41d602ab0255c0156404605da99018cf3f9607",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "lbtek-lbc1-h62p5-smallpost50-r1": {
+   "sha256": "5eba35682559411ea201fe059dace6128b1f387a899f825d67858ae6b9de8383",
+   "solids": 186,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "lbtek-lbc1-h62p5-smallpost50-r1-h75-r4": {
+   "sha256": "ddd964955a0432b9377b5599091bf5a1861da275b59b8274ba5fb832bbe7f53e",
+   "solids": 186,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "lens-stage-cx10813-hcls60-h75-r1": {
+   "sha256": "65b8dc85a32e05dfc3ba3f3f3a32d9809458610daf2bc1b60f90b93288fbf084",
+   "solids": 73,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "louc2-dl-lc2a-h62p5-0-r1": {
+   "sha256": "87250ecc876f227596d25854d0a6cfa135c141b4744f417460f8614a2ae3f1f7",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 556
+  },
+  "louc2-dl-lc2a-h62p5-45-r1": {
+   "sha256": "d4c9ecc41b135206b67bcf18097dddf5ec002decf4e881c4499cc06ae539f832",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 556
+  },
+  "mirror-hpb1-0deg": {
+   "sha256": "b5321cb19dead8f038288e0597b11ffa8e2b771923aa8d3a0c5d77f16bc4ce9c",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 799
+  },
+  "mirror-hpb1-45deg": {
+   "sha256": "9e72d39e4661f3ccf525f27a9c32f29f3a7866f3046f98ba575fad5ebb8365ac",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 799
+  },
+  "mot-qwp-retro-m2-r2-0deg": {
+   "sha256": "f896e8917f386298eb1d40a32e0102cdeb13f6fead3d6cdd85feda745ef054b4",
+   "solids": 51,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mot-qwp-retro-m2-r2-45deg": {
+   "sha256": "62c86a26ef2af0fcb07a041612fe5ed4e9d49ec68a385d997e8d324b1f80d1af",
+   "solids": 51,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "motor-05-45": {
+   "sha256": "c56c6264f77f390322311523292e45d12a7797b3ab90f02068e1fe786ef57f1a",
+   "solids": 34,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-1-45": {
+   "sha256": "b1357b10711795c360805acea1d2d14e95fcd26913bde284e379e2af31fa1b11",
+   "solids": 38,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-1-45-flip-3dp-r1": {
+   "sha256": "9d77b266314c1b2c5b8d38be36b7d07baede001f55f1ff3085989417a5a8caee",
+   "solids": 35,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-1-90": {
+   "sha256": "2029d2867c66eaaa3a710bc62debf53057876db3cb6aea94ed21eff60f256d31",
+   "solids": 38,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-1-90-flip-3dp-r1": {
+   "sha256": "9ba4cdd8421545f9f75bb9e785bb7329cd0310c3bcca97d228d6c96d10ad4cd4",
+   "solids": 35,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-1-90-h2-coplanar-r1": {
+   "sha256": "2f7fe6e93e6fa7492b08bb45e4723d99f6a246bc8156c5608e4bf31d1fa92434",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-2-45-slot-split-r2": {
+   "sha256": "b5f38dfff10a037aa50b988b9b09afe17044419e94e94334e970f2da58f37df1",
+   "solids": 29,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-2-90-h2-coplanar-r1": {
+   "sha256": "cdb52d02d6b2f0402be572f0c973dd8062dfd54d78714c363e851d31ed124980",
+   "solids": 27,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-2-90-h2-coplanar-r1--history-d00861ff901a": {
+   "sha256": "3870b4819b40d7d6aa99384cf7df6d90d0df9f8f433d1c28cc7767b381495c59",
+   "solids": 27,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-2-90-slot-split-r2": {
+   "sha256": "0dd0503a12a40a3f9c42e9ab11b50d458dd23a206e91a227a13bc270f94c1ec1",
+   "solids": 29,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-v7-1in-0": {
+   "sha256": "86ed82062f628323f9a3eac7046b5a3ce4c73e6abd0b2231abd091571ef90845",
+   "solids": 59,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-v7-1in-45": {
+   "sha256": "74b4642a9187e340cac06dfd8407c8a568fe1f8544006ddbb320a5ef59af27ef",
+   "solids": 59,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-v7-2in-0": {
+   "sha256": "27c9beb6e261be5380315f571173114923db2da7be7c2876048a18d58562d5dd",
+   "solids": 41,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "motor-v7-2in-45": {
+   "sha256": "9d60235d9ef586972b1a17cbbdfd67240e7dd86dc21101e743776d680189f52e",
+   "solids": 41,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "mt-am1-0-compact-r11": {
+   "sha256": "b453b4de6e0794565712457d0a056db1a6905572081d04db21ffb1e238643d6e",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am1-45-compact-r11": {
+   "sha256": "05cfec69fc114b76d9bea0ca63334d6948077cb95927d62a10a41863136e2d18",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am1-h25-dual-m4-45-r4": {
+   "sha256": "535d0a25b363241388327e412bf9953cdd96ed049a07f9475fbab480bd182b0a",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am1-h25-v7-1a-standard-r2": {
+   "sha256": "ce9838e51b74e16705b31559f01e16291c47927ff3282d6f5eb666f743b95dfd",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am1t-h25-32t1-standard-r2": {
+   "sha256": "834dd6059405aac05163ba1f2689653e078747cb82ffd58999a72b22e8c93c88",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am1t-h25-dual-m4-45-r4": {
+   "sha256": "d6cd5269aa80c51733452b136a9b2c3174a16807df7f9166300e82609e6a44b9",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am2-h62p5-0-r1": {
+   "sha256": "abfd275fb422ca8b2870e5a1a4b480ff208e51201a47d242ac6be84b866eff5e",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-am2-h62p5-45-r1": {
+   "sha256": "1fa4aa93be62e49b3b339163a2d9807b2cbaa5fb266ed2e3c22ba4b4f7ab6cc9",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-bs-1inch-m1-r1": {
+   "sha256": "0ae3d56e7e76519c6fa3760c3470c6edfdb91b0f108178905d2b65cc102f3f18",
+   "solids": 44,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-0p5inch-m1-r2": {
+   "sha256": "17f9fac06d9543491c9d762cf7a5d75ce329233b5074e4c877ff4b19308dfda1",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-0p5inch-m1-r2-45": {
+   "sha256": "0ff8930f47b88b04237ddafdb22ce36ef7332e1571f6dc2d98839199b73192e4",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-0p5inch-motorized-r1": {
+   "sha256": "a1bf1ad423700cf7b7fac0cc73968868ce05b01f3aacb713de3f7ea22d576ea8",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-0p5inch-vertical-r1": {
+   "sha256": "62d263de26e0641368aca4445f7ae750ef0247b224f603ce13cd689b0ecd91f8",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-1inch-m1-r1": {
+   "sha256": "e1143e2cfffb4f528e62a57959b6771eca07b22fbf82481ef999fb1477efedbd",
+   "solids": 44,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-1inch-motorized-r1": {
+   "sha256": "2ef20eedbb1a803715b7c8d4090918ff8bc801ced14ae64de1da933aa3a42730",
+   "solids": 39,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-1inch-vertical-r1": {
+   "sha256": "7c3011d733ebdc70a5335d92af15aaf9d2d07182235f77b55d7b9d7b577118c7",
+   "solids": 33,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-2inch-m1-r2": {
+   "sha256": "8962c46fe1ac50725d8ec0c46ebc1348b0c545c370e3e512d09f3e0a76673699",
+   "solids": 26,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-2inch-motorized-r1": {
+   "sha256": "62c9bd406c447b3d96b7bf5bc630aadcd86c93d4b4110ad971030b5d23166fc2",
+   "solids": 30,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "mt-cube-pbs-2inch-vertical-r1": {
+   "sha256": "01fe4fc45bd9c733c56c490404b68463aea4934d5ffb3fdeb989d6bfbd60bb6f",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-aom": {
+   "sha256": "cc303bc94385022abd0c73025c50be979c0d569f7ab653c57996404f2b3a9584",
+   "solids": 37,
+   "missing": 3,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-beam-dump": {
+   "sha256": "83a46c2051036a2b05bea2b5be0d96e2cf1fb52945e8ea6005cd1384a5157e87",
+   "solids": 15,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-camera-flir": {
+   "sha256": "970204baba90c0f6cf271cb76da006f7d386fd1a7d2d583a0b210d0a60ffb9e2",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-camera-flir-45": {
+   "sha256": "20d396e3f139ca1670a3ceacae7cf777da8668f3a0bad93bf735767ec8c8e23c",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-iris": {
+   "sha256": "6db4cd7903056c916397dd7df0983682ab04a1f0c1dbf5d55672ffc3f764dc50",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-isolator": {
+   "sha256": "d9785bf8292192cbca5c8acf0fe9451d359dbfdc680b5c79ffd418d6dd2b7445",
+   "solids": 48,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-lens-filter": {
+   "sha256": "465014f37524afc2add3e98e4b995f3f517c75a7e2eadb6711ad65c74959b3a6",
+   "solids": 7,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-lens-filter-2inch": {
+   "sha256": "b4f25c1d002b67858dbc298f231bb9560d50fe159ebb2ee46b545578440e6bb2",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-lens-filter-2inch-45": {
+   "sha256": "1cc8a8d10b4bfa8897016c29ba4b0d2a17fa3826c7a1a27e60f97941ca19211e",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-mirror-adjustable-2inch": {
+   "sha256": "3169b890d3796f07da99c3a1163030a2063d2f46c4dcf062143c3cbdb14f1dcd",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-mirror-adjustable-2inch-45": {
+   "sha256": "0be0b94f7aceed6ba52e4a75e4abda8c95e292e8f6cc467a83cc9ea3f83a20db",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-mirror-fixed-2inch": {
+   "sha256": "e1531f9f587f0df9b66bad4ee44247f26452adc2af6467daba9ee2623dcac265",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-mirror-fixed-2inch-45": {
+   "sha256": "d83ad0979bfb88bfdfb0aa349d604649cc5a56775b157b9185636b2da27eae1a",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-pbs-05": {
+   "sha256": "0e9f75d43d2e085f5633a38ea19189da0b0378d7992e0d8fca385c1bbaf731a4",
+   "solids": 7,
+   "missing": 2,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-pbs-adjustable-05": {
+   "sha256": "d5d23e149442dd26aab5b3b4d222d997f49472b17ab488e6380a34aa4da60bf0",
+   "solids": 36,
+   "missing": 2,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-pd": {
+   "sha256": "e6718e7d0892169b319ee118c684775cd0617d74f45aaeec49a32a65dc5283ac",
+   "solids": 11,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-slm-hamamatsu": {
+   "sha256": "6b8ca35cfb5d873da2ec1f5fd30e3e93069db488b13cd81cca4f78228884b3fe",
+   "solids": 4,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 1
+  },
+  "new-slm-hamamatsu-45": {
+   "sha256": "f8831102f480a4719f3db02bf41388a654a9e8cb19e1e99c14406825a802fd04",
+   "solids": 4,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 1
+  },
+  "new-waveplate-single": {
+   "sha256": "5ebc49e4ca271c554abbb27fcba89e3f94af8b3644b07f6d2cdc14d3931de22b",
+   "solids": 13,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-waveplate-single-2inch": {
+   "sha256": "782fa5f8ab7145fc295f7c7e02f17637f8820714cb9e36a8ffb83181fb83ede9",
+   "solids": 17,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "new-waveplate-single-2inch-45": {
+   "sha256": "a2ce92cf259e841527c2289096d201edd5064d54034bad1b0e09161d605609ff",
+   "solids": 17,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-motorized-backmount-ac-r1": {
+   "sha256": "bdd7658a4765c5f5f8ed52305a8aa1731e8625b0edbeb1f6c78457605b5b3b32",
+   "solids": 47,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "objective-post-ls30-6l1-r2": {
+   "sha256": "c037cf022d6e49a95eb5ed63c60396f71ce25a8b81fa17fc2181836972110082",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-post-ls30-6l1-r3": {
+   "sha256": "999177af144654a7fc51a5dc64366ae1a9789ed2ee8fe8ec47aebccc761eadea",
+   "solids": 59,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-post-ls30-6r1-r2": {
+   "sha256": "2dd6c4ec842b3631adec138afa824aab84cb57116cee33aec6b3043711262546",
+   "solids": 59,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-post-ls30-6r1-r3": {
+   "sha256": "d97acd76111ec4da740cb74b83b971ff0bf0f91137c1bb82eae6a2e4937ed16b",
+   "solids": 59,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-post-mt1m-r2": {
+   "sha256": "369041233714972a2bfb1e59e51c3f3947d50d5f8a0cf439e909650a5363b6e2",
+   "solids": 96,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "objective-post-pt1m-r2": {
+   "sha256": "f43aadef01878465618f6f83884060f22c657d183a575d1237c98de0668535e9",
+   "solids": 97,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "one-to-three": {
+   "sha256": "1529f5b14bf4d7284d2cdf5ff780e9ca3a55607abac5e085d76f4d2199ce7865",
+   "solids": 546,
+   "missing": 0,
+   "substitutions": 12,
+   "free_faces": 894
+  },
+  "p08-mt-am1-h75-r11": {
+   "sha256": "13c80bbd4502e2c61d6666fe79bd4a73f0deabab3fdbb3d0249c46dfa2d21a60",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "pbs-adjustable": {
+   "sha256": "92b9b2ca757b23f37eb11a884977964d74011466bbee8289be6d966739a7cd9f",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "pbs-fixed": {
+   "sha256": "1ce870a7fb4a2c39a9cb25c0235c53dd6e7eaf6d0801569b4b2b87ea0b4efbb1",
+   "solids": 13,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "pbs20-amp1r-h62p5-r1": {
+   "sha256": "588aa33541b9fde7c995578caecf63364a6c5013eabd97d0afe8705b7e7c7236",
+   "solids": 43,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "pc-aod-2d-amp1r-r1": {
+   "sha256": "bcb517996c93c3738469474e5e5335760e1b3cf768686a7369806d667037e2d5",
+   "solids": 25,
+   "missing": 2,
+   "substitutions": 0,
+   "free_faces": 50
+  },
+  "pcf-fixed-base-h62p5-r1": {
+   "sha256": "18104dd2f591a00794607978290cfad3c15d3c0d29b89ce8ac78d9bb0076bfab",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-fixed-25s4-h62p5-to312p5-r1": {
+   "sha256": "13514fdc80227c6d07d9334886b29cd9f34884b3fe7d5229a3faaa7a5e821127",
+   "solids": 17,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h100-to50-r3": {
+   "sha256": "3d549bd112459314811b6535be354d00e414090441c4331ed2b2a87cbf2cf404",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h100-to62p5-r3": {
+   "sha256": "2a70ca94990aa90b90389778ca526f71a42a590eafb54e9c6df310dce1e65e3d",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h112p5-to50-r3": {
+   "sha256": "b9fd165c47326d4e3c05da29ec384c814c32fb464130308a94e1e4db2bfce279",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h112p5-to62p5-r3": {
+   "sha256": "dc09fb31b96d8329445d987eb73ccab4222096f4e16b266d567284fc07635cad",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h112p5-to75-r3": {
+   "sha256": "84ef04a7bd5d07a25dbbd7efd9c7da99165e84ede91c535a4f3beb41992cc2ef",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h125-to50-r3": {
+   "sha256": "c8937c00d58c17bda226d818fefa7bd8727eb646bd21e90c017c210dc31c9532",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h125-to62p5-r3": {
+   "sha256": "53ed30d4ea3abfe656b1f113a1a057a38d271099bf6af2558c5f782286ab5c14",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h125-to75-r3": {
+   "sha256": "f98eafc2743549dd1526533035ac38913732115ce22658eeddd01cbaf1c4eae0",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h125-to87p5-r3": {
+   "sha256": "fa68c3ee715292553ea7e363e12cb728af54f433b8b2e3e3a588211924e553f2",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h137p5-to50-r3": {
+   "sha256": "504ded1eafe561f62fcf90ceebb909359cf6bf5938dc9b4517791250a3c50fe7",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h137p5-to62p5-r3": {
+   "sha256": "acdccde8b59f489e2660c8feb1b03669fa9a30d223cd94e50d3097fe61b12520",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h137p5-to75-r3": {
+   "sha256": "0c322fb38646c0b9c6d6762bbacc6937d4816af319ebee937e964e19a98f206a",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h137p5-to87p5-r3": {
+   "sha256": "bc107976d3ec3150e4fc4207d98a59a448d6396f65332751d472f3718cae8ec4",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h150-to50-r3": {
+   "sha256": "ff48e681ea13897893d84636ac231bfe0fe606bc03ec141acf3064d6c96dd06d",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h150-to62p5-r3": {
+   "sha256": "98db9a88a0bb13e96d02047c6a0686888795a2700a18de1684ceb41e0a3cbb0f",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h150-to75-r3": {
+   "sha256": "bdc1f0e2a05cb2d499ee62d80d73c3a5d11ebcf3403986e2293315cacd4ff23a",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h150-to87p5-r3": {
+   "sha256": "607ac1741a982bd19a566a4c77f00aa96a34ab8ff4599062a2561ae0b22e5e42",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h162p5-to50-r3": {
+   "sha256": "c6bfff5897d5f5f92eaa6c43e971ab745100fb0e9657e16875940aa3ea10c51b",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h162p5-to62p5-r3": {
+   "sha256": "14f71d43a109ddd46927b1d4ded1ff4275334ec09818b851240f3d21bd951e2c",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h162p5-to75-r3": {
+   "sha256": "5f0527de19143c76d7d65c942dc79dfa8cb7da41ac1413aaab582ccfac871d1c",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h162p5-to87p5-r3": {
+   "sha256": "d32042d02e80b4ff1dbb561120443cce8bbd752f2bfae8a41784dcbe75131661",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h175-to50-r3": {
+   "sha256": "5c16dbdf511f8fc0d27594064a987390a3063731dd2b09fbe29b3f142d46a4e0",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h175-to62p5-r3": {
+   "sha256": "9e17b6a01c102b3f060f891ca55f1e175780eda60f4c493a7b90cbf657637707",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h175-to75-r3": {
+   "sha256": "696787c12114207c9d11d9e435dc1fb71feb395a14ad3a36fbae0086982df039",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h175-to87p5-r3": {
+   "sha256": "5040056f79a48543e389f76cc0fbffe203449dcaa5d4f0c6ac1df73cb8305f58",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h187p5-to50-r3": {
+   "sha256": "e47433179151c2bc6c2a3b1dcd8912466fbb99d333aa5066911f51bf931e5164",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h187p5-to62p5-r3": {
+   "sha256": "c25053a081fbf2d1394dd4618beec9c7d3bb85464305e07fac7275434a400bd3",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h187p5-to75-r3": {
+   "sha256": "ec754cb573e397d2754006a123fe7d13a9efb552d95f2571a6d2fa28f5486724",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h187p5-to87p5-r3": {
+   "sha256": "8e76eb35156e175f960b5ffc7e51ef1b02aaacc8dfb81fe20a33fc925b06b6f9",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h200-to50-r3": {
+   "sha256": "09b461378fb3f6a3de6592535e72031a30e22e685c8b9fffdc093c8cbe1eb2a2",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h200-to62p5-r3": {
+   "sha256": "1a73b53e826c0fc2037274ea4033deb2d26e13aa1a39e28170094fb1a1c7f249",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h200-to75-r3": {
+   "sha256": "d64172538f41b07e6bf94122f35e780f63814ba007c6513697d72066841524d2",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-straight-h200-to87p5-r3": {
+   "sha256": "72e8046a4679c7bb0f23e87afa3967572b706a9dbf3a550998e4af2e73c5c8c3",
+   "solids": 63,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h100-to50-r3": {
+   "sha256": "6b8be923b2223ada8758b0cc24b79a4abba4daf31b5491ea0bed1abadecf4c29",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h100-to62p5-r3": {
+   "sha256": "40bd86d6183e980ab29eff9fd3c950665f162f18c24b532d740f1099bf40adde",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h112p5-to50-r3": {
+   "sha256": "ec20182c064f0a2c36691b33502a23f9a8c771d446744c04ff960c5e882c84eb",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h112p5-to62p5-r3": {
+   "sha256": "a48a1d45e9af9f0c524f5475a550582057e5a4c1cef02ccb93de565215159ca6",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h125-to50-r3": {
+   "sha256": "c1acfa23ef25dcfeb22512ee6950b2445891d93a9f4d48acfd1d9a6a80c44622",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h125-to62p5-r3": {
+   "sha256": "1cc54fba48afa5b5ce7bd9e03ea1cc77b733cd932292a45d3591560977d5ae56",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h125-to75-r3": {
+   "sha256": "ef6f4545fc2c4b9074a198b42578383507c8b7755584fc4a586a6e05e7611cd6",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h125-to87p5-r3": {
+   "sha256": "c1769e06b4c7e22477573ae14a26c7c6c800ab964d2b1e04f90e0d65ec91897c",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h137p5-to50-r3": {
+   "sha256": "6e7e8cdbbaf7cf17d776b6b33e4c4b807ac83df458e553f7dc17ad084a515fe7",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h137p5-to62p5-r3": {
+   "sha256": "e4310d0969b8e1aff9b6dcc09e39837fff658e610f99bc7bbca6e9977de4e29f",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h137p5-to75-r3": {
+   "sha256": "645016b8b9098b583ceae3de71b19acc86e2e3a10a63d79249b10cadc2054480",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h137p5-to87p5-r3": {
+   "sha256": "e6f60ebb5eeb63e8ebd09571ae3a32db2af80e61d35e7539fda888ec251b0bdc",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h150-to50-r3": {
+   "sha256": "2858fdd8f6fe80582d6ef7550d5a16676b6b6cb58aebc227cd08ec7132bd8bff",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h150-to62p5-r3": {
+   "sha256": "f0f5807cb5f20e9ebbe256827d62ca3ffb59c18cdc5784f348c9bd925606eef6",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h150-to75-r3": {
+   "sha256": "69cd585baf8add90c97a55ac1607c3518522773e64ae41e8d14366fd5e357a69",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h150-to87p5-r3": {
+   "sha256": "c0e2c002d9c84e63c688cc5455a616a23dd426e75069a9b3e6d1ba3354437c2a",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h162p5-to50-r3": {
+   "sha256": "1adc4a7191cbe370273ed364cb0fa601cbfcaa1edbb2cb06ad9bd7553fa85de0",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h162p5-to62p5-r3": {
+   "sha256": "caa912721268595bf8438e91304640d28a695f07b378ba126184627a5c5cf51e",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h162p5-to75-r3": {
+   "sha256": "c9634c9bb55d8181b7897bbe0d214437b40e19a1c59d94c759da51a46343a006",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h162p5-to87p5-r3": {
+   "sha256": "ef5afc314c24fdd55a85081f9c943e42f7ec1c2c0d30e9ecc3cd62a056df6520",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h175-to50-r3": {
+   "sha256": "82af56cc1f278c0719db0c98e89c7224785ef1873c0a6c356153b01c6ad40803",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h175-to62p5-r3": {
+   "sha256": "ce096b8b09bf76b763064bff07b49f0a5a49777a04072a19319898ea675402b2",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h175-to75-r3": {
+   "sha256": "a133fdeeedb1fa3e44e478cc77b9a3af6106f55cca5b8eaa77e20253474df79c",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h175-to87p5-r3": {
+   "sha256": "9a320903cde7860201ec8a6a30fe528de0a49c3f5dd3f2b7f33ec0101e035af5",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h187p5-to50-r3": {
+   "sha256": "f9c48b137171277a202515512ce6bc34a02c02a914b6d67e2b3c8402c663ea27",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h187p5-to62p5-r3": {
+   "sha256": "031b626ba318c7b7c34b4ffb363cb847066a7822bb9ae432c703f9b42b56b172",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h187p5-to75-r3": {
+   "sha256": "8bbea871bd178d7b558ebea7bd529f22e031fc650922e569b45211bce47b4697",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h187p5-to87p5-r3": {
+   "sha256": "a03a9e58076e42b742ef0adb68f97dab3820aafd8a731b2eae32216f8c796b74",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h200-to50-r3": {
+   "sha256": "fbe78059be8fd19324dc26db87fc6d0b490093a977fc0ee80577c316f00e61f1",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h200-to62p5-r3": {
+   "sha256": "ff8273ad00a9a5b22bd231432c6d8616504e4ff3adcfb8052a28724b0a7671f2",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h200-to75-r3": {
+   "sha256": "3359a496577e7a867f2f97c87f9119027a83370f7415ce4526e33209e0af571b",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "periscope-turn90-h200-to87p5-r3": {
+   "sha256": "2cb0d7959269b63e55968411e8970c2a177541650b3a7b41f338102c103eda81",
+   "solids": 62,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "precool-bd1-pd-terminal-r3": {
+   "sha256": "34ccc031a7730bf5fa76e30af7042b4941805de337ed246319f0a868e505862b",
+   "solids": 131,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "precool-flir-focus-h75-r2": {
+   "sha256": "f7c6bf6fd59f58858b8a5d1deaf4754ea7e999bb4b659ebc5a5c9ef06ca7c276",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "precool-manual-imaging-fold-h75-r10": {
+   "sha256": "15b51ff7dd91aeef9617bbd4bfd1fb09f6150b7f5dab2fb53337e9136b0d1ffd",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "precool-manual-l2-a-h75-r10": {
+   "sha256": "1329af7723f37e67cd07076006a7122b6a03685cf77a9d9a671c5574e197543a",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "precool-txy-cx20612uv-short-front-r9": {
+   "sha256": "c11ba5e023b30f098edfba79ac470dd8d2495e2e4b52adc4d0093d1962efeb5e",
+   "solids": 117,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "qp1-aom-amp1r-forward-r1": {
+   "sha256": "67103d45c8f2f4a73794b5dc30a3f2609032f3ad8491c5a26145a2b83aacc10a",
+   "solids": 34,
+   "missing": 2,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "qp1-aom-amp2r-r1": {
+   "sha256": "2ceed10c308f3b5ad5a8e5c1dfadc583e56d6389b67b97bfe7882eee2a219980",
+   "solids": 29,
+   "missing": 2,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "rotated-motor-1-90-h2-coplanar-r1-2034055730": {
+   "sha256": "ca91bf4d62b8e7ebf9ae59b7bb99b8c134078834108f0849ad915a77dcbc7775",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "rotated-motor-2-90-h2-coplanar-r1-08b83c3853": {
+   "sha256": "7d65e1e6cc00bdd73a5b43940ef64f04d0aae41582e111ce4dde68fcfad45c11",
+   "solids": 27,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "servo-detector-gate-r2": {
+   "sha256": "00694d5f78fbe451a81d604bd5cc43cc80a468b2424e88c1a2a804d40ef05107",
+   "solids": 40,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "servo-pd-bilateral-25-r3": {
+   "sha256": "584879158a15570df2a28abe3a2f78a5d596c481b442a1f4e7c1c7147951dac3",
+   "solids": 40,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "servo-pd-bilateral-37p5-r3": {
+   "sha256": "4fcfb3cfe32b4dc819573ae2c9a738546a0d7f0b4e24ebab93dbd6360712e4d5",
+   "solids": 40,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "servo-pd-bilateral-50-r3": {
+   "sha256": "fa2d7b3d49ba4bdb6e34738d0fdffb5e7879248e11180bba4f94c2cf78e4d334",
+   "solids": 40,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-lbtek-ls30-6l1": {
+   "sha256": "a534fd624f17cf38706b362bb645b3d1ac62c18ab798923af9cd0bb3b3406ec0",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-lbtek-ls30-6l1-r3": {
+   "sha256": "e8236cd549c672d29e236889f0c6a30b0dbe4d39a54ef06c1f624ac1476a04e6",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-lbtek-ls30-6r1": {
+   "sha256": "1008b2bddc38140a5c2f2a3ff4f7e8803f1d53f0966645e57b933480679d84c3",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-lbtek-ls30-6r1-r3": {
+   "sha256": "240f336a2a21e867eee0dbd4bf0e43d9a3aea074fc4500b528a027aa526f006c",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-thorlabs-mt1m": {
+   "sha256": "8becf9dd1594d4d5c6e773b38841b3b80cdcf92fcf9a00216b339b8ff2b0e5fb",
+   "solids": 65,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-thorlabs-pt1m": {
+   "sha256": "e840be5330b6d77517ff65516bf924e433470247c4f01571a020ad198907833b",
+   "solids": 65,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "stage-board-zolix-ls35x-lab-e": {
+   "sha256": "4402ae28eec15f1f20d4c0f92a09411cac1ccc7364b71531e0adc5775326f53a",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "suruga-xyz-grid-reference-r1": {
+   "sha256": "5d9400cd86c3d8bf70e877f3b82c799b867303d6fdb680852292e73925359b3a",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "suruga-xyz-motor-2in-left-r2": {
+   "sha256": "836d82bdf18b886494ce310e2837cdbf78eaae2bcf36532c1df5808702b9fa43",
+   "solids": 47,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "suruga-xyz-post25-left-r2": {
+   "sha256": "1880ddef30c42908baa25d0a1d2f6b0e9bac74a0da22940161b2027403c62689",
+   "solids": 7,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "thin-mirror-05-r3": {
+   "sha256": "33550efaa0e66e0d298aad85aeb4b1c20bceb923ac2f2455a58cbae250eb53aa",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "txy1s-fixed-sm1-h75-r5": {
+   "sha256": "8eb21e7fd096d76a1d6a86230929e017bb44581c6e762be82d03e17804ba7943",
+   "solids": 114,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 1
+  },
+  "txy2-single-m6-h62p5-r1": {
+   "sha256": "3d9c0bc77256d4acd0cf8608a98653730d0a41909cada3101cd4bfb17492113e",
+   "solids": 48,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r10-louc1-dr-manual-0": {
+   "sha256": "aefe55eb86ccf4ef807c862a6d75f8f8ab41445c8dcc866afe2872fcde05e189",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 633
+  },
+  "uma1-r10-louc1-dr-manual-45": {
+   "sha256": "6a5ba0187cd5dabbc729137c88276d56bcdac94352ed0f7468aab8b485003d5e",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 633
+  },
+  "uma1-r10-louc1-dr-motor-0": {
+   "sha256": "6e782f90090bb4841d74338036847155e1f1e9db7d8233a8fba981243412b892",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 633
+  },
+  "uma1-r10-louc1-dr-motor-45": {
+   "sha256": "1934f5d5b0457448b2680e25cefd882e9eaf6f360e5450bfbbca39ed6fe58de2",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 633
+  },
+  "uma1-r10-louc1-ll-manual-0": {
+   "sha256": "6adaf125f76fcadc2f5f7587ef2daac3d34ea6c79df83f54fe3608bbae353dd2",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "uma1-r10-louc1-ll-manual-45": {
+   "sha256": "c997bf752cc1a562bf476e6e5022bc6fb97b138b085da34f7631536bf8b98ee4",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 553
+  },
+  "uma1-r10-louc1-ll-motor-0": {
+   "sha256": "4aba883aba3b02a933b1860ec5116bd6cfdc6948599c6c69df7c5ab9c2c6cbe8",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "uma1-r10-louc1-ll-motor-45": {
+   "sha256": "e86ae48c938cdb99d1df2007c10ab0bc82121e0c5aad8ad5935d78b97fc073d0",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "uma1-r10-louc1-ll-motor-front-0": {
+   "sha256": "0a05a9f5202cc8a59c98a14129cbd29679be26073c167e618ec835f083e9dc40",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "uma1-r10-louc1-ll-motor-front-45": {
+   "sha256": "19770129e7870ffed99dba4aa8b35b2b352628b7c81eb1d0695e2e592f7192f3",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 553
+  },
+  "uma1-r10-mt-am1s5-0": {
+   "sha256": "e2f5a00ff37475a63515041eb90ddfa84df80cb5586c265af69e73d599502662",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r10-mt-am1s5-45": {
+   "sha256": "86766d0a6647d23e7550b2c2a1174a6bf5017ef15f1768f665c758d9862e31d1",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r10-mt-am1s5-h2-0": {
+   "sha256": "6a27204cdd473d81024b0169043e9d2e23acc9377c7cd9b53c63f0d125128439",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma1-r10-mt-am1s5-h2-45": {
+   "sha256": "48832b87a4fb6b74c3491f7a75f522004902cacbd9bdb1d3264cafa8f212682c",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma1-r10-mt-am1s5-h2-flip-0": {
+   "sha256": "0ef5199cf742d639169906a90fe07be9d9497ce0467af4992635645d5c167af8",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma1-r10-mt-am1s5-h2-flip-45": {
+   "sha256": "3450f4195b9a27617932ef82e392df5b4c2bc6735e2e90b2163c5adaea04371a",
+   "solids": 36,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-am1-0": {
+   "sha256": "7e75ec39dba12f6bbbc24a5fd0eea975189ea3368f7819303d2f5ebf4c80e352",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-am1-45": {
+   "sha256": "7a651a95da636b968cb335cd369fe2a876a6fd9eeb6f410503e851c6d32a1b56",
+   "solids": 42,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-am1s5-0": {
+   "sha256": "6de6cdab1cdadfb49e28daa4ca4ed4425e2791f4859ca7ea36a6c7c197e1729a",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-am1s5-45": {
+   "sha256": "30edbc27b39b09f723e7119f557aaa2c5a39789f0d212da66a46c818f9fd87d9",
+   "solids": 31,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-0": {
+   "sha256": "f2aec53c2fd64d0518e85c7280ec8bb89f3c1e07b58149b019b5aef82a050f7e",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-45": {
+   "sha256": "90722cb647f0c0fd008c850510001f84c604eab330932f0b57359ac49d4e1dcb",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-dm10-h625-0": {
+   "sha256": "90fab69ebb8ac1c68026f69440db62ad8c19581e9a4cc63852ada481df5f8a9c",
+   "solids": 10,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-dm10-h625-45": {
+   "sha256": "6c4bc64e299a613881a4d23a2ca2b4bb1b08c665fae1b32984b5eddf3af7e33b",
+   "solids": 10,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-h625-0": {
+   "sha256": "734031e3b6bc8eb37b161dd297d3be832f7db4d7f98f132d18a4673f2dd35a32",
+   "solids": 10,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-mt-flf1s-h625-45": {
+   "sha256": "bdbe9af6fd2a15ea391191241ca7741241b56fe0dc925916cd266592474e51e9",
+   "solids": 10,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma1-r8-pbs05-0": {
+   "sha256": "701fc1747550fa5b3d576f0247b4d04f1f20edf9b9a8214931cc986a4fe6f9c7",
+   "solids": 37,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-lc2m-0": {
+   "sha256": "8cdbaaa1d92e35d7f0056900dcef85571685bfd66b45a895c622ff1d9b8a04c0",
+   "solids": 21,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 556
+  },
+  "uma2-r3-lc2m-45": {
+   "sha256": "2dc9eb242c4eec36cb055d1f5afc327aa8fe63bd7516c5873743f89576387266",
+   "solids": 21,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 556
+  },
+  "uma2-r3-lc2m-90": {
+   "sha256": "8d37349050befc947e611616be659a0e12430cf570348fab50fba291b397faac",
+   "solids": 21,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 556
+  },
+  "uma2-r3-louc2-dl-0": {
+   "sha256": "8348ff5403683ea5d6e3d9c3bcc42a6747b11890c79614f80bef6b2dd6e0d95a",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 556
+  },
+  "uma2-r3-louc2-dl-45": {
+   "sha256": "d16bdf6d2ffb646de3fd3117ce3822b3466cb3ca217d380f7b0a2d572fa4761c",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 556
+  },
+  "uma2-r3-louc2-dl-90": {
+   "sha256": "653d1941e82fcda0dba48a2e1c3e8fc0234cb498dc23a591ad813c695716173b",
+   "solids": 3,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 556
+  },
+  "uma2-r3-mt-am2-0": {
+   "sha256": "7c1f2cadac1660bd27f4327a3c20cb777274ce2096c3b831fd0ae414f1019c5b",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2-45": {
+   "sha256": "3036dc8322f79603a6dfb33bbec0161b8db15cd1d748c5f832939fdb3417b187",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2-90": {
+   "sha256": "3fb5de6c028564ae3221c07aedbe5403cc8fbdcaf0f18ed8fef801ea7db77d9d",
+   "solids": 24,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-0": {
+   "sha256": "54305849f9ff5f170966e9a13b38040a5d1b03febfca60ec2404a57c74af152c",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-45": {
+   "sha256": "95f4ce56142fc8cbb2bd05bfa7b749e44f864cc1b6fd858459a30dc5091469a4",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-90": {
+   "sha256": "6e8e3a35aba9e0ef703f9fb658919363794cdc4de5b3773724ea844f5cc57d89",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-h2-0": {
+   "sha256": "f03649434aa256d327f5e4bf96889ef26bb35caaee6be6dc7fb93266e8d09cff",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-h2-45": {
+   "sha256": "653a704a9ac37577e364e86b342d5db6c8d26c99495cd5567fd4dd642739d991",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-am2s5-h2-90": {
+   "sha256": "4952510f27b32c9c01e4c51497cccf308a60fea2e9cdde61b61220f233f0f767",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-0": {
+   "sha256": "57dd0f472d67d4ec27634d5e631cba9a7cf5266720b46c22e70e37bd5a236ecd",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-45": {
+   "sha256": "89ff8b508514ff5465d3e8b4bb01e971c40dc4c3f275f1145ddf819dd566a13c",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-90": {
+   "sha256": "1abfcf21e108374fb1995ea706756bbb39b4e5a56764e1029e21651162065539",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-dm20-0": {
+   "sha256": "895985cfe76ebdaac1ebe667815789751f7388e85ff90e30c4737bd57680d2ab",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-dm20-45": {
+   "sha256": "db94069a8538938e1ae1917de37a67547e1b66bba434a979113119e4beb5a00b",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uma2-r3-mt-flf2s-dm20-90": {
+   "sha256": "ff92f9d45fb974ac26e22927099f2470cd5674174ea5202f49a3b23b09645dc3",
+   "solids": 8,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "uvfc46-uma1-r1": {
+   "sha256": "63012102ec247e9267c6b8217349580977e31ecee3742b2d5738773c33a91fe1",
+   "solids": 38,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "waveplate": {
+   "sha256": "2155c59cfc52d022bc68fb60d8c98368bf0fea3b013900e58040f102dff8d181",
+   "solids": 20,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "waveplate-centered-dual-1-wpc2-r1": {
+   "sha256": "e433fa482c5d22609881048304805287fd20784c4a961c54cc5676c5f4b04d08",
+   "solids": 22,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "waveplate-double-05-m1": {
+   "sha256": "923097028bd15fcdcb4dae7ffa35e02d578fa0772c3c54a3378fa6bf5d0d476b",
+   "solids": 16,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "waveplate-mixed-051-r1": {
+   "sha256": "897d0922df57a8f8e299c63f0870ab191f7b60fead88ba820f534aa156e27bc5",
+   "solids": 20,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "waveplate-motorized-yxra40-r1": {
+   "sha256": "aee2303eb18466a431f1d7a1c7c7bafb739e45c2b3a61269ed9b90b1d13a507e",
+   "solids": 2,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 451
+  },
+  "waveplate-single-05-m1": {
+   "sha256": "d125f13aae5d0bcdef45947966598d7d6c63abf7e1bbab1bfaf389e8b9ae4897",
+   "solids": 9,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  },
+  "xbk-cavity-front25-c0-h62p5-r4": {
+   "sha256": "527a0f2d86512419574e757e960416968f2553525619c1299f5cfead64125fe2",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front25-h62p5-r3": {
+   "sha256": "1bfdc94acefff329dd8a030c80f41cb8ae3ba736b8b53a41a83339855dde9cc6",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front25-l12p5-h62p5-r4": {
+   "sha256": "d26fa1870827e0c3064635264a43fa548829c974a9e03e22f29a23484c5ca259",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front25-r12p5-h62p5-r4": {
+   "sha256": "c58806273d36df07e6ad28e59670ef0f0c94e618958949a8a06b9cfd6432fcb4",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front37p5-c0-h62p5-r4": {
+   "sha256": "cabdbc32417bd171ee962d2ace0ccc0fe25185128f18ed3d02aeb39f2014f5a7",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front37p5-h62p5-r3": {
+   "sha256": "692c7ff5547164d8512f3d2835d01a7fc1ee10a83140e03cbda747359e7df60b",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front37p5-l12p5-h62p5-r4": {
+   "sha256": "aea2ffad443e24d7d6af9c857fa9890e9fd416643ff6ab43aea69848155f708c",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-front37p5-r12p5-h62p5-r4": {
+   "sha256": "b6c23a1b4968c2a45af61ff0c29dc07a5e45c3e71195aa1b5cd7609c561864bb",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-cavity-piezo-h62p5-r1": {
+   "sha256": "dbdbcbc5db0e4e4633525249dab3566caaa4892e6123fd1e4036dbbeb12b23b3",
+   "solids": 53,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-objective-mt1m-ac-r3": {
+   "sha256": "833696e08be774ee8dac56eb8ca812f90e09847be16bb209c98f34591938729a",
+   "solids": 110,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-objective-mt1m-ac-right12p5-h62p5-r3": {
+   "sha256": "16b03d0e6ca50287a02d936aba61c0ccb5951e39fa02abe70d049b55aa57082c",
+   "solids": 110,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-objective-pt1m-ac-r3": {
+   "sha256": "4f290234b2be941263a93bd4f96e3b75a63df5b2ed427541560cd6b891d1e85c",
+   "solids": 110,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-objective-pt1m-ac-right12p5-h62p5-r3": {
+   "sha256": "cde4f038868c4c6dc089a1fd047db8b416caf89c2963a67f09939e7dfd574128",
+   "solids": 110,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-r6-h2-vertical-45-standard12p5": {
+   "sha256": "78d77f1fab78bc66671ce8bbf67e22c9ef9c5c994d3ae259f79697cead2accb7",
+   "solids": 28,
+   "missing": 0,
+   "substitutions": 2,
+   "free_faces": 0
+  },
+  "xbk-xyz-b10-zlow7-h62p5-review": {
+   "sha256": "4b003343458db98979294391f5de61e788a1bf5f2ba57fdbf4261bcfcdf67b5b",
+   "solids": 6,
+   "missing": 0,
+   "substitutions": 0,
+   "free_faces": 0
+  }
+ },
+ "manufacturing_released": false
+}

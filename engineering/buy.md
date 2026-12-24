@@ -26,7 +26,7 @@
 | crm-1as | 一英寸波片旋转架 | CRM-1AS | [详情](https://en.lbtek.com/product/116#CRM-1AS) [厂家 STEP](https://images.lbtek.com/lmlnQ9BApvZCYS7T-JPR1oXq8yjg) [厂家图](https://images.lbtek.com/FmX1bPMfypjFmIK8q3QoE3J2SBV2) | [占位](assets/d09dea6643ceaf9f9ec2e6adbf51b879b0fe4b422d67c448667eae23b8ab3042.step) | LBTEK 选型表与型号页的货号一致。STEP 和 PDF 为官网当前版本，另核装配所需修订。 |
 | cs30-kz | 30 mm笼式Z调整架 | CS30-KZ | [详情](https://www.sr-lab.cn/Optics/info.aspx?lcid=1286) | [占位](assets/611794b992c8fd28f4cc0e36254cf71d9e264cfa87e79ce873ba37c30db05646.step) | 销售平台列有 CS30-KZ。核对供应商、版本和笼式安装接口。 |
 | cs30-xy1d | 30 mm 笼式 XY 调整架 | CS30-XY1D | [系列或候选](https://kkpy.de/product/cs30-xy-series-30-mm-cage-precision-alignment-mount-xy-xyr-xyz/) | 缺模型 | 同名型号参考。目录标 ±1 mm，原需求为 ±1.5 mm，未确认供应商和可替换性。 |
-| custom-txb-r6-offset2 | TXB-R6 · H12.5 · 固定孔偏置−2 mm | TXB-R6 | — | [占位](assets/4b3a36cef52fe820d5c465c4764a20e10e2f9e299b4981ae4511760e3ed6eaf1.step) | 未确认合适链接 |
+| custom-txb-r6-offset2 | 复用 TXB-R6 偏孔板 | TXB-R6 | [自制原件](assets/7eca992b1c194068b954ee0662acde40558f7643f13dd9b0ec192b9849a85306.step) | [第一角法审阅图](assets/34e08e547628cb0f384aaf2456d75f174626413aef64e0a55a6b9014364595b7.pdf) | 沉孔和固定通孔偏移 −2 mm，勿沿用旧图 |
 | dpt3-lens-1in-f200-unselected | 1 inch 透镜 · 目标f200 · 型号待选 | Ø25.4 / f200目标，未定型 | [系列或候选](https://en.lbtek.com/product/17#BCX10617-A) | 缺模型 | Ø25.4 mm、名义焦距 200 mm 的候选镜片。532 nm 工作点、镀膜、厚度和主面未核，禁止沿用 100 mm 参考片下单。 |
 | dpt3-pin-d2x5 | 圆柱定位销 Ø2×5 | Ø2×5 | [系列或候选](https://www.bossard.com/global-en/eshop/dowel-pins/parallel-pins-unhardened/p/1208/) | [占位](assets/d11a0f1fd5c0826ede3777da9260f63f48808e95c09c5d70b1d655dae7bfc6f5.step) | 圆柱销候选系列 ISO 2338。核对公差带、直径长度组合、硬度及材料后再订货。 |
 | encoder-servo | 编码器舵机 | encoder-servo | — | 缺模型 | 未确认合适链接 |

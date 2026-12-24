@@ -1,5 +1,7 @@
 # 套件与配套物料
 
+本页原有占位图仍供预览。需要重新装配的 STEP 时请使用[实模重建命令](assemblies/README.md)。
+
 用 hksop-library engineering 按 ID 导出下级物料。占位 STEP 只描述名义占地，基于各实体外接盒或整体外接盒。镜片选装项和按总线配置的控制板另核。[零件图](parts.md) · [采购](buy.md) · [限制](gaps.md)
 
 | ID | 套件 | 三维文件 | 物料及数量 | 状态 |

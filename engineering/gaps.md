@@ -99,7 +99,7 @@
 | custom-ps25-s6-r1 | 柱顶圆垫片 Ø25.4×6 PS25-S6-R1 | 历史第三角图 |
 | custom-rotpost-08b83c3853 | 特制万能柱 H12.5 / ROT +45.000° | 投影法待核 |
 | custom-rotpost-2034055730 | 特制万能柱 H25 / ROT +45.000° | 投影法待核 |
-| custom-txb-r6-offset2 | TXB-R6 · H12.5 · 固定孔偏置−2 mm | 缺型号链接、缺官方 CAD 直链 |
+| custom-txb-r6-offset2 | TXB-R6 专用偏孔底座 | 已恢复 R6 偏孔原件，材料、表面和螺纹待核 |
 | custom-txp75-r5 | TXP75-R5 · TXY1S固定套筒定制板 | 历史第三角图 |
 | custom-uma1-r10 | 多功能转接板 UMA1-R10 | 历史第三角图 |
 | custom-uma1-r8 | 四接口闭口通用转接板 UMA1-R8 | 历史第三角图 |
