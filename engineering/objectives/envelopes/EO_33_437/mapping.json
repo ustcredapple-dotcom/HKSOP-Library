@@ -1,0 +1,202 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_33_437",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 16
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "33-437",
+        "name": "10X DIN Achromatic Finite Intl Standard Objective",
+        "family": "International Standard Microscope Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.com.au/p/10x-din-achromactic-finite-intl-standard-objective/3134/",
+        "spec_url": "https://www.edmundoptics.com.au/catalog/partnumber/_GridDetails/?partNumberID=3134&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/international-standard-microscope-objectives/11958/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 10,
+        "na": {
+          "$q": [
+            1,
+            4
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            22,
+            5
+          ]
+        },
+        "efl_mm": 16,
+        "thread": "RMS / 20.32mm x 36 TPI",
+        "parfocal_mm": {
+          "$q": [
+            431,
+            10
+          ]
+        },
+        "diameter_mm": 25,
+        "length_mm": {
+          "$q": [
+            387,
+            10
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 160mm",
+          "Type": "Achromatic",
+          "Style": "Finite Conjugate",
+          "Note": "Designed to include a cover glass with 0.17mm in thickness",
+          "Field of View (mm)": "2",
+          "Length excluding Threads (mm)": "38.70",
+          "Maximum Diameter (mm)": "25",
+          "Weight (g)": "40.6",
+          "Design Wavelength DWL (nm)": "546",
+          "Focal Length FL (mm)": "16.00",
+          "Magnification": "10X",
+          "Numerical Aperture NA": "0.25",
+          "Depth of Field (μm)": "17.45",
+          "Field of View, 18 Diameter Field Eyepiece (mm)": "1.80",
+          "Working Distance (mm)": "4.4",
+          "Wavelength Range (nm)": "400 - 700",
+          "Field Number (mm)": "20",
+          "Parfocal Length (mm)": "43.1",
+          "Immersion Liquid": "N/A",
+          "Mounting Threads": "RMS / 20.32mm x 36 TPI",
+          "Operating Temperature (°C)": "+10 to +40",
+          "Operating Humidity": "Max 85% at 35°C with no condensation"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_33_437",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              38701,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              25001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            25,
+            2
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5658,
+        "sha256": "39e00ccf19185282cf7bd049c550b4d95c5e0a4822da6b25117c5955f0a16829"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

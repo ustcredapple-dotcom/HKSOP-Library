@@ -1,0 +1,222 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_15_941",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 24
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "15-941",
+        "name": "5X 120i Plan APO Infinity Corrected Objectives",
+        "family": "Edmund Optics® 120i Plan APO Infinity Corrected Objectives",
+        "manufacturer": "Edmund Optics®",
+        "url": "https://www.edmundoptics.in/p/5x-120i-plan-apo-infinity-corrected-objectives/51280/",
+        "spec_url": "https://www.edmundoptics.in/catalog/partnumber/_GridDetails/?partNumberID=51280&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.com.sg/f/120i-infinity-corrected-objectives/39926/",
+        "step_url": "https://www.edmundoptics.de/document/download/540950",
+        "drawing_url": "https://www.edmundoptics.in/document/download/540949",
+        "mag": 5,
+        "na": {
+          "$q": [
+            7,
+            50
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            27,
+            2
+          ]
+        },
+        "efl_mm": 24,
+        "thread": "1\" x 32 TPI",
+        "parfocal_mm": 35,
+        "diameter_mm": 35,
+        "length_mm": {
+          "$q": [
+            43,
+            2
+          ]
+        },
+        "immersion": null,
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 120mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Edmund Optics®",
+          "Length (mm)": "21.50",
+          "Length excluding Threads (mm)": "21.50",
+          "Maximum Diameter (mm)": "35",
+          "Weight (g)": "55",
+          "Horizontal Field of View, 1/2\" Sensor": "1.28mm",
+          "Horizontal Field of View, 2/3\" Sensor": "1.76mm",
+          "Horizontal Field of View, 1.1\" Sensor": "2.82mm",
+          "Focal Length FL (mm)": "24.00",
+          "Magnification": "5X",
+          "Numerical Aperture NA": "0.14",
+          "Resolving Power (μm)": "2",
+          "Depth of Field (μm)": "14.00",
+          "Working Distance (mm)": "13.5",
+          "Wavelength Range (nm)": "400 - 700",
+          "Field Number (mm)": "17.6",
+          "Parfocal Length (mm)": "35",
+          "Maximum Sensor Format": "1.1\"",
+          "Mounting Threads": "1\" x 32 TPI",
+          "Operating Temperature (°C)": "+10 to +40"
+        },
+        "efl_basis": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "2abc6ab91741c65ad058b2cd9b3f39d1d6397e62da8d6af6f269079b574177b7",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -63,
+                5
+              ]
+            },
+            {
+              "$q": [
+                -49,
+                4
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_15_941",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              26001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              35081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            877,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 121967,
+        "sha256": "ac6de81c81bdf06b6597c7fb8d794ad773202a35ee7063a0c807e9f9a2c746c2"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

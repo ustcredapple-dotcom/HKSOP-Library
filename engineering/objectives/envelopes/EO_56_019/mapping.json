@@ -1,0 +1,160 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_56_019",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.extent": [
+            "scale",
+            {
+              "$q": [
+                29,
+                10
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "56-019",
+        "name": "Objective MX-6",
+        "family": "KX InfiniMax™ Long Distance Microscope",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.ca/p/objective-mx-6/12848/",
+        "spec_url": "https://www.edmundoptics.ca/catalog/partnumber/_GridDetails/?partNumberID=12848&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.ca/f/kx-infinimaxtrade-long-distance-microscope/12637/",
+        "step_url": null,
+        "drawing_url": "https://infinity-usa.com/wp-content/uploads/InfiniMax-010622.pdf#page=5",
+        "mag": {
+          "$q": [
+            29,
+            10
+          ]
+        },
+        "na": null,
+        "wd_mm": 66,
+        "efl_mm": null,
+        "thread": null,
+        "parfocal_mm": null,
+        "diameter_mm": 52,
+        "length_mm": {
+          "$q": [
+            131,
+            5
+          ]
+        },
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Type": "Lens Accessory",
+          "Maximum Sensor Format": "2/3\"",
+          "Mount": "C-Mount"
+        },
+        "efl_basis": null,
+        "geometry_source": "https://infinity-usa.com/wp-content/uploads/InfiniMax-010622.pdf#page=5",
+        "cross_reference": "https://infinity-usa.com/wp-content/uploads/InfiniMax-010622.pdf#page=3",
+        "dimension_note": "采用 KX InfiniMax 原厂手册第 3 页配 MX-6 的 Mid 档系统倍率及工作距离。第 5 页本款标注最大径和肩至前端长度，排除螺纹。EO 列 C-Mount，原厂图仅把 C 接口标在相机端，物镜端标 M42 TYPICAL，螺距待核。",
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "采用 KX InfiniMax 原厂手册第 3 页配 MX-6 的 Mid 档系统倍率及工作距离。第 5 页本款标注最大径和肩至前端长度，排除螺纹。EO 列 C-Mount，原厂图仅把 C 接口标在相机端，物镜端标 M42 TYPICAL，螺距待核。",
+        "model": "magnification",
+        "usage": "标称倍率 · 配套成像系统的物像尺寸绝对值",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_56_019",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              26201,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              52001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 26,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5636,
+        "sha256": "411a6b56848a9ee16192dc00253eb474b26a413210f946df50836e11180e9ca9"
+      }
+    }
+  },
+  "models": []
+}

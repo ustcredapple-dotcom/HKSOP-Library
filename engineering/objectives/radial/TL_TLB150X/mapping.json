@@ -1,0 +1,179 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_TLB150X",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.extent": [
+            "scale",
+            {
+              "$q": [
+                3,
+                2
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "TLB150X",
+        "name": "1.5X Auxiliary Objective for STMK Series Stereo Microscopes, 56.3 mm WD",
+        "family": "Objectives for Stereo Microscopes",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/tlb150x",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/objectives-for-stereo-microscopes",
+        "step_url": "https://media.thorlabs.com/globalassets/items/t/tl/tlb/tlb150x/tlb150x-e0w.step?v=1208060357",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/t/tl/tlb/tlb150x/tlb150x-e0w.pdf?v=1208060356",
+        "mag": {
+          "$q": [
+            3,
+            2
+          ]
+        },
+        "na": null,
+        "wd_mm": {
+          "$q": [
+            563,
+            10
+          ]
+        },
+        "efl_mm": null,
+        "thread": "M52 x 1.0",
+        "parfocal_mm": null,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Magnification": "1.5X",
+          "Working Distance": "56.3 mm",
+          "Objective Threading": "M52 x 1.0"
+        },
+        "efl_basis": "unknown",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "c1a5ceb5bc93d3b324d924829f7a532fabd28e76d676a5edb09b30f183ec4a16",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": 26,
+          "matching_radius_mm": 26,
+          "sample_x_mm": [
+            {
+              "$q": [
+                -925001,
+                100000
+              ]
+            },
+            {
+              "$q": [
+                -29,
+                4
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "magnification",
+        "usage": "标称倍率 · 配套成像系统的物像尺寸绝对值",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_TLB150X",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              19501,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              58081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            726,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 236986,
+        "sha256": "ccbc88e58318352de23ce02bd5dc168212a1849475b1d36528b9f5fcb2834c34"
+      }
+    }
+  },
+  "models": []
+}

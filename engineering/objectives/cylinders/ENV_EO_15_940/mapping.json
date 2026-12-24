@@ -1,0 +1,183 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "ENV_EO_15_940",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 48
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "source_id": "EO_15_940",
+        "sku": "15-940",
+        "vendor": "Edmund Optics",
+        "url": "https://www.edmundoptics.ca/p/25x-120i-plan-apo-infinity-corrected-objectives/56129/",
+        "source_sha256": "95088c011910bd186b64bfe9f9090569fb0900b9b5dfce94ac2275b312c5ce06",
+        "geometry": "envelope",
+        "cad_method": "bounding_cylinder",
+        "geometry_scope": "光机布局预审的无孔占位实体。未还原装配肩位、螺纹、内部结构或通光面，不能用来确认装配、干涉、有效口径或生产。",
+        "axis_reference": "局部 X 为镜筒轴线，X=0 为轴向中点，Y=0、Z=半径为光轴，Z=0 为包络底切面。",
+        "placementAllowed": false,
+        "physical_front_back": "unknown",
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "r1_reference_height_mm": {
+          "$q": [
+            175000001,
+            10000000
+          ]
+        },
+        "r1_axial_span_mm": [
+          {
+            "$q": [
+              -79,
+              4
+            ]
+          },
+          {
+            "$q": [
+              79,
+              4
+            ]
+          }
+        ],
+        "r1_sampled_radius_mm": {
+          "$q": [
+            35,
+            2
+          ]
+        },
+        "radial_allowance_mm": {
+          "$q": [
+            3,
+            100
+          ]
+        },
+        "round_up_mm": {
+          "$q": [
+            1,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            1753,
+            50
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            79,
+            2
+          ]
+        },
+        "usage": "仅沿用原物镜的名义光学算例，圆柱仅供空间预留。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "ENV_EO_15_940",
+        "revision": "ENV-R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              79,
+              2
+            ]
+          },
+          {
+            "$q": [
+              1753,
+              50
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            1753,
+            100
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5719,
+        "sha256": "f9243748a9bf3c4163583b6c9e448357679a81dd31755281fa947e907f36e2c3"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

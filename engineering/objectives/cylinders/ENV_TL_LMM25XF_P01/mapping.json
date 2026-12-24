@@ -1,0 +1,173 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "ENV_TL_LMM25XF_P01",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 8
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "source_id": "TL_LMM25XF_P01",
+        "sku": "LMM25XF-P01",
+        "vendor": "Thorlabs",
+        "url": "https://www.thorlabs.com/item/lmm25xf-p01",
+        "source_sha256": "08514d5ed6ede8bd3abb84ae5c96477251bb1226c5c8ca6ef34c894aa5f445e5",
+        "geometry": "envelope",
+        "cad_method": "bounding_cylinder",
+        "geometry_scope": "光机布局预审的无孔占位实体。未还原装配肩位、螺纹、内部结构或通光面，不能用来确认装配、干涉、有效口径或生产。",
+        "axis_reference": "局部 X 为镜筒轴线，X=0 为轴向中点，Y=0、Z=半径为光轴，Z=0 为包络底切面。",
+        "placementAllowed": false,
+        "physical_front_back": "unknown",
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "r1_reference_height_mm": {
+          "$q": [
+            180000001,
+            10000000
+          ]
+        },
+        "r1_axial_span_mm": [
+          {
+            "$q": [
+              -37,
+              2
+            ]
+          },
+          {
+            "$q": [
+              37,
+              2
+            ]
+          }
+        ],
+        "r1_sampled_radius_mm": {
+          "$q": [
+            901,
+            50
+          ]
+        },
+        "radial_allowance_mm": {
+          "$q": [
+            3,
+            100
+          ]
+        },
+        "round_up_mm": {
+          "$q": [
+            1,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            361,
+            10
+          ]
+        },
+        "length_mm": 37,
+        "usage": "仅沿用原物镜的名义光学算例，圆柱仅供空间预留。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "ENV_TL_LMM25XF_P01",
+        "revision": "ENV-R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          37,
+          {
+            "$q": [
+              361,
+              10
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            361,
+            20
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5711,
+        "sha256": "e60d0b51a19616638422211810e25d5fa75f6c6de55f1b4ceb0764d25441a222"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

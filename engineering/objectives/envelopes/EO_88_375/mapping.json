@@ -1,0 +1,225 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_88_375",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 20
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "88-375",
+        "name": "10X Objective, Nikon CFI Super Fluor",
+        "family": "Nikon CFI Super Fluor Objectives",
+        "manufacturer": "Nikon",
+        "url": "https://www.edmundoptics.ca/p/10x-objective-nikon-cfi-super-fluor/30633/",
+        "spec_url": "https://www.edmundoptics.ca/catalog/partnumber/_GridDetails/?partNumberID=30633&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/nikon-cfi-super-fluor-objectives/14861/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 10,
+        "na": {
+          "$q": [
+            1,
+            2
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            6,
+            5
+          ]
+        },
+        "efl_mm": 20,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            3003,
+            50
+          ]
+        },
+        "diameter_mm": 32,
+        "length_mm": {
+          "$q": [
+            639,
+            10
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "MRF00101",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 200mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Nikon",
+          "Field of View (mm)": "2.20",
+          "Length (mm)": "63.90",
+          "Length excluding Threads (mm)": "58.90",
+          "Maximum Diameter (mm)": "32",
+          "Weight (g)": "168.00",
+          "Compatible Cover Glass Thickness (mm)": "0.17",
+          "Horizontal Field of View, 1/2\" Sensor": "0.64mm",
+          "Horizontal Field of View, 2/3\" Sensor": "0.88mm",
+          "Magnification": "10X",
+          "Numerical Aperture NA": "0.50",
+          "Working Distance (mm)": "1.2",
+          "Field Number (mm)": "22",
+          "Parfocal Length (mm)": "60.06",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M25 x 0.75"
+        },
+        "efl_basis": "derived",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                539,
+                20
+              ]
+            },
+            {
+              "$q": [
+                639,
+                20
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按总长与不含螺纹长度差生成名义螺纹段，未建牙型。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_88_375",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              63901,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              32001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 16,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 9492,
+        "sha256": "e1034a924d3d03fbdbd9cea96ce7179c4bd89f7ac71e42f9606295ea30d0a297"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

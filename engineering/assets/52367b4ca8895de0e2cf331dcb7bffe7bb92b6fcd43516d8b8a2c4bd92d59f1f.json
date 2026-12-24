@@ -1,0 +1,168 @@
+{
+  "id": "precool-mount-p06-r4",
+  "revision": "20261106-MOUNT-R4",
+  "units": "mm",
+  "holesMm": [
+    {
+      "id": "G00_00",
+      "xMm": 12.5,
+      "yMm": 12.5,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top",
+      "through": true
+    },
+    {
+      "id": "G01_00",
+      "xMm": 25.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_00",
+      "xMm": 37.5,
+      "yMm": 12.5,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top",
+      "through": true
+    },
+    {
+      "id": "G00_01",
+      "xMm": 12.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G01_01",
+      "xMm": 25.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_01",
+      "xMm": 37.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G00_02",
+      "xMm": 12.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G01_02",
+      "xMm": 25.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_02",
+      "xMm": 37.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G00_03",
+      "xMm": 12.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G01_03",
+      "xMm": 25.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_03",
+      "xMm": 37.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G00_04",
+      "xMm": 12.5,
+      "yMm": 62.5,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top",
+      "through": true
+    },
+    {
+      "id": "G01_04",
+      "xMm": 25.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_04",
+      "xMm": 37.5,
+      "yMm": 62.5,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top",
+      "through": true
+    },
+    {
+      "id": "G00_05",
+      "xMm": 12.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G01_05",
+      "xMm": 25.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    },
+    {
+      "id": "G02_05",
+      "xMm": 37.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 6
+    }
+  ],
+  "manufacturing_released": false
+}

@@ -1,0 +1,218 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_36_280",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 10
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "36-280",
+        "name": "2X, 0.13 NA, UCf Objective",
+        "family": "UCf Objectives",
+        "manufacturer": "Edmund Optics®",
+        "url": "https://www.edmundoptics.com.sg/p/2x-0-13na-ultra-compact-objective/38499/",
+        "spec_url": "https://www.edmundoptics.com.sg/catalog/partnumber/_GridDetails/?partNumberID=38499&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.ca/f/ucf-objective-series/37115/",
+        "step_url": "https://www.edmundoptics.fr/document/download/440689",
+        "drawing_url": "https://www.edmundoptics.com.sg/document/download/440453",
+        "mag": 2,
+        "na": {
+          "$q": [
+            13,
+            100
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            99,
+            10
+          ]
+        },
+        "efl_mm": 10,
+        "thread": "C-Mount",
+        "parfocal_mm": null,
+        "diameter_mm": 29,
+        "length_mm": {
+          "$q": [
+            106,
+            5
+          ]
+        },
+        "immersion": null,
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Type": "Fluorite",
+          "Style": "Finite Conjugate",
+          "Manufacturer": "Edmund Optics®",
+          "Length (mm)": "21.20",
+          "Maximum Diameter (mm)": "29.0",
+          "Weight (g)": "27",
+          "Horizontal Field of View, 1/2\" Sensor": "4.4",
+          "Horizontal Field of View, 1.1\" Sensor": "7.04",
+          "Focal Length FL (mm)": "10.00",
+          "Magnification": "2X",
+          "Numerical Aperture NA": "0.13",
+          "Resolving Power (μm)": "5.12",
+          "Depth of Field (μm)": "16.02",
+          "Working Distance (mm)": "9.9",
+          "Wavelength Range (nm)": "400 - 700",
+          "Field Number (mm)": "17.6",
+          "Maximum Sensor Format": "1.1\"",
+          "Mount": "C-Mount",
+          "Mounting Threads": "C-Mount"
+        },
+        "efl_basis": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "beb0fd853adaaef6770ad21e920bfb1ad3edd875e02f5345be86933396f3266f",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                19,
+                2
+              ]
+            },
+            {
+              "$q": [
+                121,
+                10
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_36_280",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              25201,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              29081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            727,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 199434,
+        "sha256": "229feb6eab91d035d5485e810e47bef11230f28ab4b086bb1889bc263cdc4af3"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

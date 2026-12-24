@@ -1,0 +1,200 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_19_492",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              25,
+              2
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "19-492",
+        "name": "800nm, 0.80 NA, aplanoXX Aplan Objective | aplanoXX NA0.8_20_800",
+        "family": "AdlOptica aplanoXX Aplan Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.com.sg/p/800nm-080-na-aplanoxx-aplan-objective-aplanoxx-na0820800/46378/",
+        "spec_url": "https://www.edmundoptics.com.sg/catalog/partnumber/_GridDetails/?partNumberID=46378&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/adloptica-aplanoxx-aplan-objectives/39807/",
+        "step_url": "https://www.edmundoptics.jp/document/download/518480",
+        "drawing_url": "https://www.edmundoptics.com.sg/document/download/518477",
+        "mag": null,
+        "na": {
+          "$q": [
+            4,
+            5
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            5,
+            2
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            25,
+            2
+          ]
+        },
+        "thread": "C-Mount",
+        "parfocal_mm": null,
+        "diameter_mm": 44,
+        "length_mm": {
+          "$q": [
+            541,
+            10
+          ]
+        },
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Model Number": "aplanoXX NA0.8_20_800",
+          "Type": "Objective",
+          "Field of View (°)": "±0.3",
+          "Note": "Includes aplanoXX objective, mounted protective window ( #19-496 ), and spanner wrench #19-497 )",
+          "Length (mm)": "54.10",
+          "Clear Aperture CA (mm)": "20",
+          "Diameter (mm)": "44.00",
+          "Focal Length FL (mm)": "12.50",
+          "Numerical Aperture NA": "0.80",
+          "Working Distance (mm)": "2.5 (1.6 with Protective Window)",
+          "Design Wavelength DWL (nm)": "800",
+          "Wavelength Range (nm)": "770 - 900",
+          "Focusing Depth (mm)": "0 - 4",
+          "Beam Diameter (mm)": "20 (maximum)",
+          "Mount": "C-Mount"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "111fff3429fb1ffcdb71853ec1df540a4b8b1772e87e0c3ec3995c7d29dc61d0",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "原厂实体规范化后重读未通过有效性校验，改为该件实测 CAD 轮廓回转占位。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_19_492",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              54101,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              44081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            551,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 220870,
+        "sha256": "72e9457f1965d416d5633efab84fd88bfe8455aea2a6d43c8f3b54bff14cb5fa"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

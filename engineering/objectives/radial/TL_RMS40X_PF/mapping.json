@@ -1,0 +1,232 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_RMS40X_PF",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              9,
+              2
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "RMS40X-PF",
+        "name": "40X Evident Plan Fluorite Objective, 0.75 NA, 0.51 mm WD",
+        "family": "Imaging Microscope Objectives, Air",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/rms40x-pf",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/imaging-microscope-objectives",
+        "step_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms40x-pf/rms40x-pf-e0w.step?v=0904060122",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms40x-pf/rms40x-pf-e0w.pdf?v=0904060121",
+        "mag": 40,
+        "na": {
+          "$q": [
+            3,
+            4
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            51,
+            100
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            9,
+            2
+          ]
+        },
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            2253,
+            50
+          ]
+        },
+        "diameter_mm": 26,
+        "length_mm": {
+          "$q": [
+            489,
+            10
+          ]
+        },
+        "immersion": "Air",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "40X",
+          "Numerical Aperture (NA)": "0.75",
+          "Working Distance": "0.51 mm",
+          "Parfocal Length": "45.06 mm",
+          "Design Tube Lens Focal Length": "180 mm",
+          "Threading": "RMS",
+          "Threading Depth": "4.5 mm",
+          "Entrance Pupil Diameter": "6.8 mm",
+          "Effective Focal Length (EFL)": "4.5 mm",
+          "Resolution": "0.4 μm",
+          "Cover Glass Thickness": "0.17 mm",
+          "Diameter": "26.0 mm",
+          "Length": "48.9 mm",
+          "Wavelength Range": "Visible to NIR",
+          "Antireflection Coating": "Not Available",
+          "Field of View": "Ø0.663 mm",
+          "Optical Field Number": "26.5",
+          "Coverslip Correction Collar": "No"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "466c6aebf5003d637bdbc2c64d77fe3133e6e889796c5681dfe309b2e9eb05ad",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              199517,
+              20000
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                205613,
+                10000
+              ]
+            },
+            {
+              "$q": [
+                48641,
+                2000
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_RMS40X_PF",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              983,
+              20
+            ]
+          },
+          {
+            "$q": [
+              25881,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            647,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 249807,
+        "sha256": "35bb0c1b9e8764b3086c1e61f7da740226e567ffa4b201db2b97bab3a4a1ec8c"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

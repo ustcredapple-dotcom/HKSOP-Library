@@ -1,0 +1,209 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_19_498",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "requiredNA": "1",
+      "marginNA": "1"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "requiredNA": {
+            "$q": [
+              1,
+              100
+            ]
+          }
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.marginNA": [
+            "+",
+            {
+              "$q": [
+                19,
+                50
+              ]
+            },
+            [
+              "scale",
+              -1,
+              "1",
+              "1",
+              "I.requiredNA"
+            ]
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "19-498",
+        "name": "515/1030nm, 0.38 NA, foXXus Multi-Focus Objective | foXXus_0.07_0.22_NA0.38_515/1030",
+        "family": "AdlOptica foXXus Multi-Focus Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.in/p/5151030nm-038-na-foxxus-multi-focus-objective-foxxus007022na0385151030/46384/",
+        "spec_url": "https://www.edmundoptics.in/catalog/partnumber/_GridDetails/?partNumberID=46384&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/adloptica-foxxus-multi-focus-objectives/39811/",
+        "step_url": "https://www.edmundoptics.fr/document/download/519585",
+        "drawing_url": "https://www.edmundoptics.in/document/download/519584",
+        "mag": null,
+        "na": {
+          "$q": [
+            19,
+            50
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            97,
+            10
+          ]
+        },
+        "efl_mm": 17,
+        "thread": "C-Mount",
+        "parfocal_mm": null,
+        "diameter_mm": 34,
+        "length_mm": 39,
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Model Number": "foXXus_0.07_0.22_NA0.38_515/1030",
+          "Type": "Objective",
+          "Field of View (°)": "±1",
+          "Note": "Includes foXXus objective, mounted protective window ( #19-501 ), and spanner wrench ( #19-503 )",
+          "Length (mm)": "39.00",
+          "Clear Aperture CA (mm)": "12.9",
+          "Diameter (mm)": "34.00",
+          "Focal Length FL (mm)": "17.00",
+          "Numerical Aperture NA": "0.38",
+          "Working Distance (mm)": "9.7 (8.7 with Protective Window)",
+          "Design Wavelength DWL (nm)": "515, 1030",
+          "Beam Diameter (mm)": "12.9 (maximum)",
+          "Mount": "C-Mount"
+        },
+        "efl_basis": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "778001a289723c182eabb88e1d519f54c05450b2599b13aa3948817804ec6935",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              127,
+              10
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                151,
+                10
+              ]
+            },
+            {
+              "$q": [
+                35,
+                2
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "na",
+        "usage": "仅计算样品侧标称 NA 余量",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_19_498",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              37001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              34161,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            427,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 245025,
+        "sha256": "952031a174b7b46c17831ab8891cfd09144df02cd6329c89388ae5081c92ecb8"
+      }
+    }
+  },
+  "models": []
+}

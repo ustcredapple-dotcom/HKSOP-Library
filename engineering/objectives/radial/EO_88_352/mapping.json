@@ -1,0 +1,201 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_88_352",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 35
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "88-352",
+        "name": "2X Cf Objective",
+        "family": "Cf Objectives",
+        "manufacturer": "Edmund Optics®",
+        "url": "https://www.edmundoptics.co.kr/p/2x-compact-adjustable-objective/30610/",
+        "spec_url": "https://www.edmundoptics.co.kr/catalog/partnumber/_GridDetails/?partNumberID=30610&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/cf-objectives/14856/",
+        "step_url": "https://www.edmundoptics.de/document/download/485632",
+        "drawing_url": "https://www.edmundoptics.co.kr/document/download/485611",
+        "mag": 2,
+        "na": {
+          "$q": [
+            3,
+            25
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            313,
+            10
+          ]
+        },
+        "efl_mm": 35,
+        "thread": "C-Mount",
+        "parfocal_mm": {
+          "$q": [
+            8321,
+            100
+          ]
+        },
+        "diameter_mm": 30,
+        "length_mm": {
+          "$q": [
+            10591,
+            100
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Type": "Fluorite",
+          "Style": "Finite Conjugate",
+          "Manufacturer": "Edmund Optics®",
+          "Note": "Magnification can be increased by adding tube length (see table)",
+          "Clear Aperture CA (mm)": "13.7",
+          "Length (mm)": "105.91",
+          "Maximum Diameter (mm)": "30",
+          "Aperture (mm)": "Front: 13.7",
+          "Weight (g)": "95",
+          "Tube Length (mm)": "50.0",
+          "Horizontal Field of View, 2/3\" Sensor": "4.40mm",
+          "Horizontal Field of View, 1.1\" Sensor": "7.04",
+          "Focal Length FL (mm)": "35.00",
+          "Coating": "425 - 675nm BBAR",
+          "Magnification": "2X",
+          "Numerical Aperture NA": "0.12",
+          "Resolving Power (μm)": "5.55",
+          "Depth of Field (μm)": "18.82",
+          "Working Distance (mm)": "31.3",
+          "Wavelength Range (nm)": "400 - 700",
+          "Field Number (mm)": "17.6",
+          "Parfocal Length (mm)": "83.21",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "1.1\"",
+          "Mount": "C-Mount",
+          "Operating Temperature (°C)": "+10 to +40"
+        },
+        "efl_basis": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "24fb1af5c3eb322d4f43722d7db34640150fe533d26f54f77af21c2a538bfa4a",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_88_352",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              107879,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              30081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            376,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 36947,
+        "sha256": "701b8b183f28f842a1a7d2502e3bb677a5eb5238702f35578a4a14477b95122f"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

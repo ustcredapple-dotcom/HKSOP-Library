@@ -1,0 +1,192 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMUL_50X_UVB",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 4
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMUL-50X-UVB",
+        "name": "Long Working Distance MicroSpot Focusing Objective, 50X, 240 - 360 nm, 0.42 NA",
+        "family": "High-Power MicroSpot® Focusing Objectives for UV Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmul-50x-uvb",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-uv-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmul-50x-uvb/stn051959-e0w.step?v=0116125316",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmul-50x-uvb/stn051959-e0w.pdf?v=0116125314",
+        "mag": 50,
+        "na": {
+          "$q": [
+            21,
+            50
+          ]
+        },
+        "wd_mm": 12,
+        "efl_mm": 4,
+        "thread": "W26 x 0.706",
+        "parfocal_mm": 95,
+        "diameter_mm": 34,
+        "length_mm": 88,
+        "immersion": "Air",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "50X",
+          "Numerical Aperture (NA)": "0.42",
+          "Working Distance": "12.0 mm",
+          "Parfocal Length": "95.0 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "W26 x 0.706",
+          "Threading Depth": "5 mm",
+          "Entrance Pupil Diameter": "3.4 mm",
+          "Effective Focal Length (EFL)": "4 mm",
+          "Resolution": "0.5 µm",
+          "Cover Glass Thickness": "0 mm",
+          "Diameter": "34.0 mm",
+          "Length": "88.0 mm",
+          "Wavelength Range": "240 - 360 nm",
+          "Antireflection Coating": "<1.5% per Surface (240 - 360 nm)",
+          "Field of View": "Ø0.48 mm",
+          "Optical Field Number": "24",
+          "Coverslip Correction Collar": "No",
+          "Objective Class": "Achromatic",
+          "AR Coating Wavelength Range": "240 - 360 nm",
+          "Antireflection Coating Reflectance": "< 1.5% per Surface (240 - 360 nm)",
+          "AR Coating Range": "240 - 360 nm",
+          "M": "50X",
+          "WD": "12.0 mm",
+          "EFL": "4 mm",
+          "PFL": "95.0 mm",
+          "NA": "0.42",
+          "EP": "3.4 mm",
+          "Spot Size": "0.8 µm",
+          "OFN": "24",
+          "Max Reflectance per Surface": "<1.5% (240 - 360 nm)",
+          "Thread Depth": "5 mm"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "6552a641e86ba4546428879525dcb9d0ff1cc6fdb33392a10ce01bfbc7081363",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMUL_50X_UVB",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              44001,
+              500
+            ]
+          },
+          {
+            "$q": [
+              34081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            426,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 180152,
+        "sha256": "5d206ac6874584f76a3412c07c1dcacb41275efd50ec27cfad7818ebf5c2fe5f"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

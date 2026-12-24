@@ -1,0 +1,154 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_88_935",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.extent": [
+            "scale",
+            {
+              "$q": [
+                5,
+                4
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "88-935",
+        "name": "1.25X Objective, 35mm WD",
+        "family": "InfiniTube™ FM Systems",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.es/p/125x-objective-35mm-wd/31416/",
+        "spec_url": "https://www.edmundoptics.es/catalog/partnumber/_GridDetails/?partNumberID=31416&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.es/f/infinitube-fm-systems/13093/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": {
+          "$q": [
+            5,
+            4
+          ]
+        },
+        "na": null,
+        "wd_mm": 35,
+        "efl_mm": null,
+        "thread": null,
+        "parfocal_mm": null,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Type": "Lens Accessory",
+          "Primary Magnification PMAG": "1.25X"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "仅按商品页外径及长度建立圆柱占位。未给螺纹伸出量及实际肩位。",
+        "model": "magnification",
+        "usage": "标称倍率 · 配套成像系统的物像尺寸绝对值",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_88_935",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              23501,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              16001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 8,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5628,
+        "sha256": "a9316ecaa87fe93b99d14bf76d9816cd0d09983676680439ce23170512df5a83"
+      }
+    }
+  },
+  "models": []
+}

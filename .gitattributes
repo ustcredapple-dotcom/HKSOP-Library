@@ -1,0 +1,5 @@
+# Engineering assets are addressed by the digest of their exact bytes.
+engineering/assets/* -text -diff
+engineering/**/*.step -text -diff
+engineering/**/*.json -text
+engineering/*.json -text

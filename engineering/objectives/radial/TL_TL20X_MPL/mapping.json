@@ -1,0 +1,216 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_TL20X_MPL",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 10
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "TL20X-MPL",
+        "name": "20X Thorlabs Water Dipping Excitation Objective, 0.60 NA, 5.5 mm WD",
+        "family": "Microscope Objectives, Water Dipping or Immersion",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/tl20x-mpl",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/microscope-objectives-water-dipping-or-immersion",
+        "step_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl2/tl20x-mpl/ttn188186-e0w.step?v=0501060154",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl2/tl20x-mpl/ttn188186-e0w.pdf?v=0501060153",
+        "mag": 20,
+        "na": {
+          "$q": [
+            3,
+            5
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            11,
+            2
+          ]
+        },
+        "efl_mm": 10,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            292,
+            5
+          ]
+        },
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": "Water Dipping",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "20X",
+          "Manufacturer": "Thorlabs",
+          "Manufacturer Part #": "TL20X-MPL",
+          "Objective Class": "Apochromat",
+          "Numerical Aperture (NA)": "0.60",
+          "Effective Focal Length (EFL)": "10.0 mm",
+          "Entrance Pupil": "Ø12 mm",
+          "Working Distance": "5.5 mm",
+          "Resolution": "0.6 µm",
+          "Parfocal Length": "58.4 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Coverslip Correction": "N/A",
+          "Immersion": "Water Dipping",
+          "Wavelength Range": "400 - 900 nm",
+          "Threading": "M25 x 0.75",
+          "Thread Depth": "3.6 mm",
+          "Temperature Range": "N/A"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "87823e05d20ece9ba0fe4985e9970b29d88fc7fa41ea185af4b3634ac036cbcd",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                617313,
+                25000
+              ]
+            },
+            {
+              "$q": [
+                706213,
+                25000
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_TL20X_MPL",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              28249,
+              500
+            ]
+          },
+          {
+            "$q": [
+              30561,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            382,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 376559,
+        "sha256": "4172cbe190fcdd02076b43c308664634637523463a8524ab437dfc5dbaae2ff2"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

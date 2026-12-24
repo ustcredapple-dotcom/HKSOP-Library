@@ -66,4 +66,4 @@ if items:
 
 `search` 默认隐藏已替换和带历史标识的版本。指定完整旧 ID、使用 `show` 或添加 `--include-legacy` 可追溯原记录。原算例继续可回放。换装时将 `supersededBy.yawCorrectionDeg` 加到旧机械角，按新光心和孔位重新验算。若 `holderChanged` 为真，还须复核镜架能力。旧杆件的 `requiresMatchedSupport` 指明需要匹配支架。
 
-新增一英寸电动反射镜时，引用表中的两个物料 ID，各一件。保留有向光面、板型、实际偏移、支架姿态和标定状态。变动后运行 `python -B -m unittest discover -s tests`。公开目录只分发接口和名义数据，实物库另外核对装配 STEP、杆件来源、紧固件和实测记录。
+新增一英寸电动反射镜时，引用表中的两个物料 ID，各一件。保留有向光面、板型、实际偏移、支架姿态和标定状态。变动后运行 `python -B -m unittest discover -s tests`。在[工程目录](../engineering/README.md)核对支架、驱动杆、图纸和物料。含厂商件的参考模型不能代替原始装配 STEP，另核紧固件和实测记录。

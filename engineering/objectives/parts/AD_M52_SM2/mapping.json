@@ -1,0 +1,293 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "AD_M52_SM2",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "diameter": "mm",
+      "margin": "mm"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "diameter": 2
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.margin": [
+            "+",
+            46,
+            [
+              "scale",
+              -1,
+              "mm",
+              "mm",
+              "I.diameter"
+            ]
+          ]
+        }
+      }
+    },
+    "meta": {
+      "hardware": {
+        "objective_side": "M52 × 1.0 内牙候选",
+        "frame_side": "SM2 (2.035″-40) 外牙候选",
+        "seat_to_frame_mm": 12,
+        "OD_mm": 60,
+        "external_stub_mm": 4,
+        "model_spigot_mm": {
+          "$q": [
+            205,
+            4
+          ]
+        },
+        "model_bore_mm": {
+          "$q": [
+            262,
+            5
+          ]
+        },
+        "model_throat_mm": 46,
+        "engagement_zone_mm": 9,
+        "profile_mm": [
+          [
+            -12,
+            {
+              "$q": [
+                147,
+                5
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                -57,
+                5
+              ]
+            },
+            30
+          ],
+          [
+            {
+              "$q": [
+                -1,
+                2
+              ]
+            },
+            30
+          ],
+          [
+            0,
+            {
+              "$q": [
+                59,
+                2
+              ]
+            }
+          ],
+          [
+            0,
+            {
+              "$q": [
+                1007,
+                40
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                13,
+                20
+              ]
+            },
+            {
+              "$q": [
+                1007,
+                40
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                13,
+                20
+              ]
+            },
+            {
+              "$q": [
+                205,
+                8
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                18,
+                5
+              ]
+            },
+            {
+              "$q": [
+                205,
+                8
+              ]
+            }
+          ],
+          [
+            4,
+            {
+              "$q": [
+                1009,
+                40
+              ]
+            }
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            -3,
+            23
+          ],
+          [
+            -3,
+            {
+              "$q": [
+                131,
+                5
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                -294,
+                25
+              ]
+            },
+            {
+              "$q": [
+                131,
+                5
+              ]
+            }
+          ],
+          [
+            -12,
+            {
+              "$q": [
+                13219999999999999,
+                500000000000000
+              ]
+            }
+          ]
+        ],
+        "clamp": false,
+        "fit": "unknown",
+        "tolerance": "unknown",
+        "notes": "仅名义避让，螺纹用无牙光滑圆柱表示，CAD 避让直径不可作为车牙尺寸。物镜端假设外牙，有效旋合长度、牙型、肩位、退刀槽、通光和公差待验。",
+        "frame": "MT-AM2T",
+        "check_frame_mm_mm3": [
+          0,
+          0,
+          "common"
+        ],
+        "placementAllowed": false,
+        "approval": "pending",
+        "installation": "unknown",
+        "module_to_mount": [
+          1,
+          0,
+          0,
+          -4,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -30,
+          0,
+          0,
+          0,
+          1
+        ],
+        "usage": "无牙简化模型最小内径减测试直径。不能用作真实通光验收。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "AD_M52_SM2",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              16001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              60001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 30,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 30486,
+        "sha256": "0b68407a21ee00d41c156b3215f17ff5e8325a24173d9b5f84abf273b10c433d"
+      }
+    }
+  },
+  "models": []
+}

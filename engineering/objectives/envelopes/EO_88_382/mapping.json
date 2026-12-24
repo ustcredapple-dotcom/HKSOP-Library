@@ -1,0 +1,215 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_88_382",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              333333333,
+              100000000
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "88-382",
+        "name": "60X Objective, Nikon CFI Plan Fluor",
+        "family": "Nikon CFI Plan Fluor Objectives",
+        "manufacturer": "Nikon",
+        "url": "https://www.edmundoptics.ca/p/60x-objective-nikon-cfi-plan-fluor/30640/",
+        "spec_url": "https://www.edmundoptics.ca/catalog/partnumber/_GridDetails/?partNumberID=30640&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.ca/f/nikon-cfi-plan-fluor-objectives/14859/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 60,
+        "na": {
+          "$q": [
+            17,
+            20
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            3,
+            10
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            333333333,
+            100000000
+          ]
+        },
+        "thread": "M25 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            119,
+            2
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            63,
+            2
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            119,
+            2
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "MRH00602",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 200mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Nikon",
+          "Field of View (mm)": "0.42",
+          "Length excluding Threads (mm)": "59.50",
+          "Maximum Diameter (mm)": "31.5",
+          "Weight (g)": "154.00",
+          "Compatible Cover Glass Thickness (mm)": "0.11 - 0.23",
+          "Horizontal Field of View, 1/2\" Sensor": "0.11mm",
+          "Horizontal Field of View, 2/3\" Sensor": "0.15mm",
+          "Magnification": "60X",
+          "Numerical Aperture NA": "0.85",
+          "Working Distance (mm)": "0.3",
+          "Field Number (mm)": "25.2",
+          "Parfocal Length (mm)": "59.5",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M25 x 0.75"
+        },
+        "efl_basis": "derived",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_88_382",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              59501,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              31501,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            63,
+            4
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5676,
+        "sha256": "f5589db5d86fecdb53e163ea30736bd95ba801dc8023370db8feb6d8d8fea1e0"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

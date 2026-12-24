@@ -1,0 +1,188 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMU_10X_UVB",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              41,
+              2
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMU-10X-UVB",
+        "name": "MicroSpot Focusing Objective, 10X, 240 - 360 nm, NA = 0.24",
+        "family": "High-Power MicroSpot® Focusing Objectives for UV Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmu-10x-uvb",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-uv-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-10x-uvb/stn004158-e0w.step?v=0116125307",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-10x-uvb/stn004158-e0w.pdf?v=0116125305",
+        "mag": 10,
+        "na": {
+          "$q": [
+            6,
+            25
+          ]
+        },
+        "wd_mm": 15,
+        "efl_mm": {
+          "$q": [
+            41,
+            2
+          ]
+        },
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            236,
+            5
+          ]
+        },
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity",
+        "specs": {
+          "AR Coating Range": "240 - 360 nm",
+          "M": "10X",
+          "WD": "15.0 mm",
+          "EFL": "20.5 mm",
+          "PFL": "47.2 mm",
+          "NA": "0.24",
+          "EP": "9.9 mm",
+          "Spot Size": "2 µm",
+          "OFN": "11",
+          "Max Reflectance per Surface": "<1.5% (240 - 360 nm)",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "RMS",
+          "Thread Depth": "3.8 mm"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "46e32ec2bd07e1032dadd5ba4f820947847d0aeb0e28710d470904b78760a1e1",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMU_10X_UVB",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              17971,
+              500
+            ]
+          },
+          {
+            "$q": [
+              23241,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            581,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 89840,
+        "sha256": "8fcd24f4e06f6e873d0b452333d8e2b220bc36a50464e40dad57203c9f52aed4"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

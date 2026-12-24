@@ -1,0 +1,39 @@
+# 板型与逐孔数据
+
+毫米。按板件修订核对坐标基准、外轮廓、沉孔入口和有效牙深。孔数含通孔与其他特征。导出独立资料包时，evidence 文件记录逐孔属性。
+
+| ID | 名称 | 三维 | 图纸 | 孔表 | 孔数 |
+|---|---|---|---|---|---|
+| optical-frame-down | 3D MOT 下层面包板 | [原件](assets/aba6217545bc767096605aa80e61673f48959adb2ffbaeea6866b2e095f05b62.step) | — | [JSON](assets/3f6b9c7a4a593a61e03727525f1dfccbc524cb11109e8ca412ff8e8a7d2b764a.json) | 481 |
+| optical-frame-for1 | Frame of reference 1 · Al7075 | [原件](assets/8fac5c8f18a1e8764e00ec2ad9460140b3c5f4a8b6bf197fc21dee6e20207005.step) | — | [JSON](assets/eaf5fc48765fac3b80b818b67c9f81d12edb394a086baca139f1cffa60848963.json) | 1662 |
+| optical-frame-for2 | FOR2 · 1500个M6已恢复 | 缺模型 | — | [JSON](assets/38004b752d41cbf5db44ae5750e410081e0ef893e482581178047b0aca7adf3d.json) | 1728 |
+| optical-frame-middle | 3D MOT 中层面包板 | [原件](assets/63c0c45936e6993025f6445e08f6451be3ff4d1a3989909aa4d96fa0052809d1.step) | — | [JSON](assets/978a36f22e33a977eda573a3fc9df88803dd102642c4bb11267057d68ddfe7aa.json) | 215 |
+| optical-frame-for3 | Frame of reference 3 · Al7075 | [原件](assets/6e97eaeafd918969c9ae08716050c655b7a481020e31cc88a650ecc133ea656e.step) | — | [JSON](assets/2fb099679fd120d532c6d2ac1f16af95ea2631064ce7c31b78deeb93ae7919f7.json) | 1732 |
+| stage-top-ls30-t | LS30 左/右型共用上面包板 · 位移模块专用 | [原件](assets/c2817caae94e20465a3d7a93fc8c5f3a738293abcd5689669a6f193bbc0e423a.step) | [审阅图](assets/c155e32a8fd5bf394a0fe0aa93955baa5a8f232cb6ee24dec76ed915fb86f54c.pdf) | [JSON](assets/054b48ba6378b2608f86a5613395d6473af587b2c110e95fe849571dffd6118c.json) | 8 |
+| stage-top-mt1-t | MT1/M 上面包板 · 位移模块专用 | [原件](assets/1ded0e995b029ce9a944584290d00eb8da3c8f90d1546f1fafbe4954ac667bd2.step) | [审阅图](assets/78aa1d5b38a6f0773facf214d2034c2abe422a987db9cb6bc2027edd00348120.pdf) | [JSON](assets/fa133b43c788866dcae54c79ffce30c73def2e39941357f4ba7a32a7435f92dc.json) | 25 |
+| stage-top-pt1-t | PT1/M 上面包板 · 位移模块专用 | [原件](assets/4b434550cb5b75128e29accea0864d90f7e65ad9aa87017f9bbeaa6b2af6ad12.step) | [审阅图](assets/bfc2cca4ead3c668df91d4175f5623cce7792e15b10df6926269d6a87786e7e0.pdf) | [JSON](assets/250bfb6adf08be5516f07c931c666eb50ed5d511914af28c1b7e701bef91938a.json) | 35 |
+| stage-top-ls35e-t | LS35x.Lab.E 上面包板 · 位移模块专用 | [原件](assets/874faaf374d1f5aafab61b3d72bc168a6a5a2da1add9da03acb66d723f105335.step) | [审阅图](assets/8d557b08f9ed3246df6a75730c3039b379559d18d2ec456e78a5c8e55642873f.pdf) | [JSON](assets/38ff0511c97ac84cc1b7acc87b579691c0100740a8158eb98c8ac61e8572d945.json) | 15 |
+| stage-top-ls30-t-r3-doc | LS30 左/右型共用上面包板 · 位移模块专用 | [原件](assets/c2817caae94e20465a3d7a93fc8c5f3a738293abcd5689669a6f193bbc0e423a.step) | [审阅图](assets/d361016ef8671fb01f517d28af03b0c18bc300f071204fb2741153e210c0ce5d.pdf) | [JSON](assets/6b16c7f83891d1463cda282e781282e3dbdf56078087011d9f5576a386c5a584.json) | 8 |
+| iontrap-it75-r3-board | 399 吸收成像 · 长窄面包板＋双电机折转镜 R6 | [原件](assets/f6538c23ae053da73a3faf0ce54f5cf21da7e2a24ce581a73dfec672f5dac0f8.step) | [审阅图](assets/e8504205de62f4e33fcb5ac371de363c1f23a48fd352f716e433f58aa09211bd.pdf) | [JSON](assets/4f5c4289e2a7ec719729496ab72ee7f1dacc6e467063a3d058511953f3a769b7.json) | 400 |
+| dpt3-board-r1 | Dipole Trap 3 · 完整光路模块 R2 | [原件](assets/ddececd43332dba88d9f5bbac5fa97a3143bc94ab5ab2dbe82b683a27ca2b46b.step) | [审阅图](assets/e2fdfbd35bd57607904b866cb419ca24d0b78602696110046e404c49b1b78267.pdf) | [JSON](assets/858f2862478c212c3593ada8fb598da5b30fe45f1e80822830d0640012bc7b13.json) | 428 |
+| it399-r6-threaded-board | 399 吸收成像 · 长窄双电机模块 R6 · 全螺纹孔 | [原件](assets/be4c0f4f0cf1c0cb9c645646712480fbb704a762a4ce51d0ef39f254b55af938.step) | [审阅图](assets/609e694806cc1df4b5bcbc6c96e490c856090bd3897d5a015587f51c3a2e39e4.pdf) | [JSON](assets/cd8db537439d3532a1b918b08df04aea3184bae6cf30bbfd7b7cc80207420b38.json) | 400 |
+| dpt3-short-threaded-board-r3 | Dipole Trap 3 · 短臂完整模块 R3 · 全螺纹孔 | [原件](assets/14efa8b4ce2de890a62e4c6cbd50e7cfa19a803141922146e56d51ec72c4f19b.step) | [审阅图](assets/10ffcc66083c086e7e1fbe70a2be261650719cc5a2372c59c14023f233d2ae81.pdf) | [JSON](assets/6fbb303641e1e0ef78840318b0b82bcce13f5b20a15a3a98972fc7c726fe0aa3.json) | 278 |
+| it399-r7-clearance-board | 399 吸收成像 · 250高双电机模块 R7 · 全螺纹孔 | [原件](assets/e01593101db10156f749dfab16fc754de2f839457ab8ff072678842e28a34906.step) | [审阅图](assets/83b4fba67671f03abd09b752e56040a6bee33aec63f72b7d09702176dcd22b06.pdf) | [JSON](assets/b77f9fecf5b3048e2d05d1aa137fe3fa9b8df33e202945abacf5d1d7b15ec81a.json) | 537 |
+| dpt3-short-threaded-board-h86-r4 | Dipole Trap 3 · 短臂板 T23.5 · 光高86 | [原件](assets/befba4debf46732b6ac3eb7811de2687a74d89d479f64590de8722205b31c8b5.step) | — | [JSON](assets/c563cb52f6c2e864e4a32c2eebf30a7637e031ff648f106c752fbbea14f5cfb4.json) | 278 |
+| vacuum-upper-breadboard-v2 | 真空上层面包板 V2 · Al7075 | [原件](assets/6042739d85c9ae47d71f06bdb4324e63c8fa533769574b624bdb956dd29c6db2.step) | [审阅图](assets/9c8f256d7b28e47aad0e780e37a011b0305ceaeb2e38eebfb1efd79bc38d8e98.pdf) | [JSON](assets/03dc331dce4f26df553029870320fb53967a8f2437543893e74398e377ef5c88.json) | 600 |
+| precool-mount-p01-r4 | P01 · 小面包板 1 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/d53eeea67ea313e971eaaa86d05eb0a477f8f66a08574a8bba535d5d91773ae1.json) | 114 |
+| precool-mount-p02-r4 | P02 · 小面包板 1 副本 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/8d746bd4dd84b5cec3c5baa9c063d6f05d561dd4ac7185398ee85286ee50e203.json) | 66 |
+| precool-mount-p03-r4 | P03 · 小面包板 1 副本 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/e97d1d2eed66f433b220d24dec5690ebdd01c6edb5c837a27b394967cfef5a00.json) | 336 |
+| precool-mount-p06-r4 | P06 · 小面包板 1 副本 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/52367b4ca8895de0e2cf331dcb7bffe7bb92b6fcd43516d8b8a2c4bd92d59f1f.json) | 18 |
+| precool-mount-p07-r4 | P07 · 小面包板 8 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/e85ef18659d0a2f38f95dd307049c5e5d055b59b51c9fa31512939016df286b2.json) | 529 |
+| precool-mount-p09-r4 | P09 · 小面包板12 · C镜对中延长R5 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/414c8a3820476253cfc9ffbafe6d90142a0afb1a69019a7228b9c6917f8283c6.json) | 120 |
+| precool-mount-p12-r4 | P12 · P12 · 1inch波片＋反射镜 · 横向反打 R2 · 固定沉孔R4 | 缺模型 | — | [JSON](assets/8c7e87dd5b144d81eb8bb8a6e0a224deac1536f5ccf91b5a4fcd3ceba5bc7dd3.json) | 18 |
+| precool-p08-trim-r7 | P08 · 右侧收窄／01双孔／沉孔迁位 · R7 | 缺模型 | — | [JSON](assets/47816c56c78c81578eb14f3d4b2bc2e2cb7043f4e9a15c27167b067e23669600.json) | 74 |
+| precool-p11-front-mount-r12 | P11 · 成像板 · 六点固定 R12 | 缺模型 | — | [JSON](assets/35988b8e2d11b0440f7c49574fbe36e4bd923b84d17fce288f5d6ceea7b89ad7.json) | 425 |
+| bb780-700550-t12p5-r6 | 780nm R6 700×550×12.5 局部补孔 | [原件](assets/1c5c7b2219b4d79c138607b8e41515cf5eb896aee66fa5b453383486bb620919.step) | [审阅图](assets/e969078baa50b3f015154203f093442b19d325fbe693b72746f29af4236dfa0c.pdf) | [JSON](assets/484616c59fc90b43ca0a9e5bd1d086ab0419c5b2ff4051fc8c5da2dbc370074e.json) | 640 |
+| dp-f100-board-r7 | Double Pass f100 · 425×150 · 25mm基础孔阵 R7 | [原件](assets/25aa1fdec59f4cef7759138945a8026dcf7e887d2e2d9186d2ed563039f36cbc.step) | [审阅图](assets/e0e5bd276003a652e8b23f2c40dce01a3807fbcb8b915d614bdbc7946eb43cd2.pdf) | [JSON](assets/baa54c25438f897991fc73af52623ac1f94c5961644bfae7a82ffbf44cad7ef0.json) | 149 |
+| imaging-l-board-r8-t20-cutout-20261104 | 成像小板 R8 · T20 · 右下大避让 · 八支腿 | 缺模型 | — | [JSON](assets/b5cd4b0da94f410291cca19725737baa9facdbc2cddd616c26ca895331c172ec.json) | 598 |
+| right532-board-t20-legs-r10 | 532入射小板 · T20 · 八支腿H18.064 | 缺模型 | — | [JSON](assets/5496f4eee2d684f5e007bc2174e9902954778158f58862e524215aaa4618eb14.json) | 1036 |
+| l532-r7-source-planning-board | 532nm R7 主板 · 真实光源 · 压板朝下 | 缺模型 | — | [JSON](assets/b72fe390b2f60452f75354b67c3151d606244b328efccafd8991d6cfb4c9f4e5.json) | 2485 |
+| l532-r18-cold-plate-900x600 | L532 R18 · 四角 M6 水冷主板 | 缺模型 | — | [JSON](assets/0d112c081fa011f9165601b44e68c531f17dc00c467940bb62d129fda8cf715a.json) | 135 |
+| l532-r16-small-plate-450 | L532 R16 · 450 mm 小面包板 | 缺模型 | — | [JSON](assets/fcb45ec013cca856ff1f9c9bf02993609ec2b35b1e8e9b4b8b3bb838d2fc76ad.json) | 245 |

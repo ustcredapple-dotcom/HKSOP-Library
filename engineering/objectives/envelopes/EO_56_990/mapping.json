@@ -1,0 +1,207 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_56_990",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              5059,
+              100
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "56-990",
+        "name": "3X Mitutoyo Compact Objective",
+        "family": "Mitutoyo Compact Objectives",
+        "manufacturer": "Mitutoyo",
+        "url": "https://www.edmundoptics.co.uk/p/3x-mitutoyo-compact-objective/13959/",
+        "spec_url": "https://www.edmundoptics.co.uk/catalog/partnumber/_GridDetails/?partNumberID=13959&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/mitutoyo-compact-objectives/12908/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 3,
+        "na": {
+          "$q": [
+            7,
+            100
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            389,
+            5
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            5059,
+            100
+          ]
+        },
+        "thread": "M26 x 36 TPI",
+        "parfocal_mm": 110,
+        "diameter_mm": 30,
+        "length_mm": {
+          "$q": [
+            161,
+            5
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Model Number": "375-033",
+          "Type": "Microscope Objective",
+          "Style": "Finite Conjugate",
+          "Manufacturer": "Mitutoyo",
+          "Length (mm)": "32.20",
+          "Length excluding Threads (mm)": "32.20",
+          "Maximum Diameter (mm)": "30",
+          "Weight (g)": "35.00",
+          "Effective Focal Length EFL (mm)": "50.59",
+          "Horizontal Field of View, 1/2\" Sensor": "2.10mm",
+          "Horizontal Field of View, 2/3\" Sensor": "2.90mm",
+          "Focal Length FL (mm)": "50.61",
+          "Magnification": "3X",
+          "Numerical Aperture NA": "0.07",
+          "Resolving Power (μm)": "2.5",
+          "Depth of Field (μm)": "23.00",
+          "Field of View, 18 Diameter Field Eyepiece (mm)": "6.0",
+          "Field of View, 24 Diameter Field Eyepiece (mm)": "8.0",
+          "Working Distance (mm)": "77.8",
+          "Wavelength Range (nm)": "435 - 655",
+          "Field Number (mm)": "24",
+          "Parfocal Length (mm)": "110",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M26 x 36 TPI",
+          "Operating Temperature (°C)": "+5 to +35",
+          "Operating Humidity": "65±20%"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_56_990",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              32201,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              30001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 15,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5636,
+        "sha256": "4d7f39e8728498b2a598c687cc94ccf1037f862c06f26186db30397ae2dd1212"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

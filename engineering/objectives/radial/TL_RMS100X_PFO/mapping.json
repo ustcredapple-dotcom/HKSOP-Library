@@ -1,0 +1,231 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_RMS100X_PFO",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              9,
+              5
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "RMS100X-PFO",
+        "name": "100X Evident Plan Fluorite Oil Immersion Objective, 1.30 NA, 0.20 mm WD",
+        "family": "Imaging/Focusing Microscope Objectives, Oil Immersion",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/rms100x-pfo",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/imagingfocusing-microscope-objectives-oil-immersion",
+        "step_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms100x-pfo/rms100x-pfo-e0w.step?v=0903060119",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms100x-pfo/rms100x-pfo-e0w.pdf?v=0903060118",
+        "mag": 100,
+        "na": {
+          "$q": [
+            13,
+            10
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            1,
+            5
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            9,
+            5
+          ]
+        },
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            2253,
+            50
+          ]
+        },
+        "diameter_mm": 26,
+        "length_mm": {
+          "$q": [
+            246,
+            5
+          ]
+        },
+        "immersion": "Oil",
+        "conjugate": "Infinity",
+        "specs": {
+          "Objective Class": "Plan Fluorite",
+          "Magnification": "100X",
+          "Numerical Aperture (NA)": "1.3",
+          "Working Distance (WD)": "0.2 mm",
+          "Parfocal Length": "45.06 mm",
+          "Compatible Tube Lens Focal Length": "180 mm",
+          "Threading": "RMS",
+          "Thread Depth": "4.5 mm",
+          "Entrance Pupil Diameter": "4.7 mm",
+          "Effective Focal Length (EFL)": "1.8 mm",
+          "Resolution": "0.3 µm",
+          "Coverslip Correction": "0.17 mm",
+          "Diameter": "26 mm",
+          "Length": "49.2 mm",
+          "Design Wavelength Range": "Visible and NIR",
+          "Optical Field Number": "26.5",
+          "Required Oil": "MOIL-30"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "a23424f2f3311dde5cab11655c98ad74df41b1dee2d03b1d2ffed5dcf8cfbe27",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              199517,
+              20000
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                205613,
+                10000
+              ]
+            },
+            {
+              "$q": [
+                48641,
+                2000
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_RMS100X_PFO",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              983,
+              20
+            ]
+          },
+          {
+            "$q": [
+              27561,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            689,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 299057,
+        "sha256": "102151ad76e2ed0db69ea4df6cf8389703ef235f97d83e2578cecea1a60b9635"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

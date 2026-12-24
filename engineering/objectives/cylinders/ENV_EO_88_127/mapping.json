@@ -1,0 +1,165 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "ENV_EO_88_127",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.extent": [
+            "scale",
+            {
+              "$q": [
+                3,
+                10
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "source_id": "EO_88_127",
+        "sku": "88-127",
+        "vendor": "Edmund Optics",
+        "url": "https://www.edmundoptics.com.sg/p/olympus-sz51sz61-03x-objective-lens/30406/",
+        "source_sha256": "8653698e7fb1a6ed97b762fe6b42931d931d8240f72f450c515adb173b330ecd",
+        "geometry": "envelope",
+        "cad_method": "bounding_cylinder",
+        "geometry_scope": "光机布局预审的无孔占位实体。未还原装配肩位、螺纹、内部结构或通光面，不能用来确认装配、干涉、有效口径或生产。",
+        "axis_reference": "局部 X 为镜筒轴线，X=0 为轴向中点，Y=0、Z=半径为光轴，Z=0 为包络底切面。",
+        "placementAllowed": false,
+        "physical_front_back": "unknown",
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "r1_reference_height_mm": 25,
+        "r1_axial_span_mm": [
+          {
+            "$q": [
+              -319,
+              20
+            ]
+          },
+          {
+            "$q": [
+              319,
+              20
+            ]
+          }
+        ],
+        "r1_sampled_radius_mm": 25,
+        "radial_allowance_mm": {
+          "$q": [
+            3,
+            100
+          ]
+        },
+        "round_up_mm": {
+          "$q": [
+            1,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            2503,
+            50
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            319,
+            10
+          ]
+        },
+        "usage": "仅沿用原物镜的名义光学算例，圆柱仅供空间预留。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "ENV_EO_88_127",
+        "revision": "ENV-R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              319,
+              10
+            ]
+          },
+          {
+            "$q": [
+              2503,
+              50
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            2503,
+            100
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5723,
+        "sha256": "f8607c89572755ea3025ce7e38c7a3a518ddf8f61b2922dd771212b8028cc65c"
+      }
+    }
+  },
+  "models": []
+}

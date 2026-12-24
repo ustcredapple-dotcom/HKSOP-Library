@@ -1,0 +1,176 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_26_218",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 80
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "26-218",
+        "name": "2.5X SWIR PE IR Plan APO Objective",
+        "family": "SWIR Plan APO Infinity Corrected Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.co.uk/p/25x-swir-pe-ir-plan-apo-objective/52162/",
+        "spec_url": "https://www.edmundoptics.co.uk/catalog/partnumber/_GridDetails/?partNumberID=52162&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/swir-plan-apo-infinity-corrected-objectives/40041/",
+        "step_url": null,
+        "drawing_url": "https://www.seiwaopt.co.jp/catalog/up_img/1636597692-704935.pdf#page=15",
+        "mag": {
+          "$q": [
+            5,
+            2
+          ]
+        },
+        "na": {
+          "$q": [
+            1,
+            10
+          ]
+        },
+        "wd_mm": 28,
+        "efl_mm": 80,
+        "thread": "M26",
+        "parfocal_mm": null,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Weight (g)": "300",
+          "Focal Length FL (mm)": "80.00",
+          "Magnification": "2.5X",
+          "Numerical Aperture NA": "0.10",
+          "Resolving Power (μm)": "6.7",
+          "Depth of Field (μm)": "55.00",
+          "Cover Glass Correction": "Not Available",
+          "Working Distance (mm)": "28",
+          "Wavelength Range (nm)": "450 - 1600",
+          "Maximum Image Circle (mm)": "24.00",
+          "Mounting Threads": "M26"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "Seiwa PE IR Plan 图纸名义镜身包络，不含螺纹。厂商身份与螺纹版本待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_26_218",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              67001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              34001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 17,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5637,
+        "sha256": "0bf6391c1828db83fb8e4914e039e5e44fa9732c2b894077d0f0d82eb2c27682"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

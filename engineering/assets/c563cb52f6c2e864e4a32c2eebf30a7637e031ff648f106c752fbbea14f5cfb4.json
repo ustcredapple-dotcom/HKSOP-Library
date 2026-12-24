@@ -1,0 +1,2510 @@
+{
+  "id": "dpt3-short-threaded-board-h86-r4",
+  "revision": "DPT3-B_R4T-T23p5-20261021",
+  "units": "mm",
+  "holesMm": [
+    {
+      "id": "G1",
+      "xMm": 12.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G2",
+      "xMm": 12.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G3",
+      "xMm": 12.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G4",
+      "xMm": 12.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G5",
+      "xMm": 25.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G6",
+      "xMm": 25.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G7",
+      "xMm": 25.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G8",
+      "xMm": 25.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G9",
+      "xMm": 25.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G10",
+      "xMm": 25.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G11",
+      "xMm": 37.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G12",
+      "xMm": 37.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G13",
+      "xMm": 37.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G14",
+      "xMm": 37.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G15",
+      "xMm": 37.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G16",
+      "xMm": 37.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G17",
+      "xMm": 50.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G18",
+      "xMm": 50.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G19",
+      "xMm": 50.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G20",
+      "xMm": 50.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G21",
+      "xMm": 50.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G22",
+      "xMm": 50.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G23",
+      "xMm": 62.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G24",
+      "xMm": 62.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G25",
+      "xMm": 62.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G26",
+      "xMm": 62.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G27",
+      "xMm": 62.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G28",
+      "xMm": 62.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G29",
+      "xMm": 75.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G30",
+      "xMm": 75.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G31",
+      "xMm": 75.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G32",
+      "xMm": 75.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G33",
+      "xMm": 75.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G34",
+      "xMm": 75.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G35",
+      "xMm": 87.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G36",
+      "xMm": 87.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G37",
+      "xMm": 87.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G38",
+      "xMm": 87.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G39",
+      "xMm": 87.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G40",
+      "xMm": 87.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G41",
+      "xMm": 100.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G42",
+      "xMm": 100.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G43",
+      "xMm": 100.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G44",
+      "xMm": 100.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G45",
+      "xMm": 100.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G46",
+      "xMm": 100.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G47",
+      "xMm": 112.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G48",
+      "xMm": 112.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G49",
+      "xMm": 112.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G50",
+      "xMm": 112.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G51",
+      "xMm": 112.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G52",
+      "xMm": 112.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G53",
+      "xMm": 125.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G54",
+      "xMm": 125.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G55",
+      "xMm": 125.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G56",
+      "xMm": 125.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G57",
+      "xMm": 125.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G58",
+      "xMm": 125.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G59",
+      "xMm": 137.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G60",
+      "xMm": 137.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G61",
+      "xMm": 137.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G62",
+      "xMm": 137.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G63",
+      "xMm": 137.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G64",
+      "xMm": 137.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G65",
+      "xMm": 150.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G66",
+      "xMm": 150.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G67",
+      "xMm": 150.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G68",
+      "xMm": 150.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G69",
+      "xMm": 150.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G70",
+      "xMm": 150.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G71",
+      "xMm": 162.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G72",
+      "xMm": 162.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G73",
+      "xMm": 162.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G74",
+      "xMm": 162.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G75",
+      "xMm": 162.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G76",
+      "xMm": 162.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G77",
+      "xMm": 175.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G78",
+      "xMm": 175.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G79",
+      "xMm": 175.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G80",
+      "xMm": 175.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G81",
+      "xMm": 175.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G82",
+      "xMm": 175.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G83",
+      "xMm": 187.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G84",
+      "xMm": 187.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G85",
+      "xMm": 187.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G86",
+      "xMm": 187.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G87",
+      "xMm": 187.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G88",
+      "xMm": 187.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G89",
+      "xMm": 200.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G90",
+      "xMm": 200.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G91",
+      "xMm": 200.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G92",
+      "xMm": 200.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G93",
+      "xMm": 200.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G94",
+      "xMm": 200.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G95",
+      "xMm": 212.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G96",
+      "xMm": 212.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G97",
+      "xMm": 212.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G98",
+      "xMm": 212.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G99",
+      "xMm": 212.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G100",
+      "xMm": 212.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G101",
+      "xMm": 225.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G102",
+      "xMm": 225.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G103",
+      "xMm": 225.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G104",
+      "xMm": 225.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G105",
+      "xMm": 225.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G106",
+      "xMm": 225.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G107",
+      "xMm": 237.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G108",
+      "xMm": 237.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G109",
+      "xMm": 237.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G110",
+      "xMm": 237.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G111",
+      "xMm": 237.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G112",
+      "xMm": 237.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G113",
+      "xMm": 250.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G114",
+      "xMm": 250.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G115",
+      "xMm": 250.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G116",
+      "xMm": 250.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G117",
+      "xMm": 250.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G118",
+      "xMm": 250.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G119",
+      "xMm": 250.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G120",
+      "xMm": 250.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G121",
+      "xMm": 250.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G122",
+      "xMm": 250.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G123",
+      "xMm": 250.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G124",
+      "xMm": 250.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G125",
+      "xMm": 250.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G126",
+      "xMm": 250.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G127",
+      "xMm": 250.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G128",
+      "xMm": 250.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G144",
+      "xMm": 262.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G145",
+      "xMm": 262.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G146",
+      "xMm": 262.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G147",
+      "xMm": 262.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G148",
+      "xMm": 262.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G149",
+      "xMm": 262.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G150",
+      "xMm": 262.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G151",
+      "xMm": 262.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G152",
+      "xMm": 262.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G153",
+      "xMm": 262.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G154",
+      "xMm": 262.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G155",
+      "xMm": 262.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G156",
+      "xMm": 262.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G171",
+      "xMm": 275.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G172",
+      "xMm": 275.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G173",
+      "xMm": 275.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G174",
+      "xMm": 275.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G175",
+      "xMm": 275.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G176",
+      "xMm": 275.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G177",
+      "xMm": 275.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G178",
+      "xMm": 275.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G179",
+      "xMm": 275.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G180",
+      "xMm": 275.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G181",
+      "xMm": 275.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G182",
+      "xMm": 275.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G183",
+      "xMm": 275.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G184",
+      "xMm": 275.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G185",
+      "xMm": 275.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G186",
+      "xMm": 275.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G202",
+      "xMm": 287.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G203",
+      "xMm": 287.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G204",
+      "xMm": 287.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G205",
+      "xMm": 287.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G206",
+      "xMm": 287.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G207",
+      "xMm": 287.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G208",
+      "xMm": 287.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G209",
+      "xMm": 287.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G210",
+      "xMm": 287.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G211",
+      "xMm": 287.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G212",
+      "xMm": 287.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G213",
+      "xMm": 287.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G214",
+      "xMm": 287.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G215",
+      "xMm": 287.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G216",
+      "xMm": 287.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G217",
+      "xMm": 287.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G233",
+      "xMm": 300.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G234",
+      "xMm": 300.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G235",
+      "xMm": 300.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G236",
+      "xMm": 300.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G237",
+      "xMm": 300.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G238",
+      "xMm": 300.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G239",
+      "xMm": 300.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G240",
+      "xMm": 300.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G241",
+      "xMm": 300.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G242",
+      "xMm": 300.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G243",
+      "xMm": 300.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G244",
+      "xMm": 300.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G245",
+      "xMm": 300.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G246",
+      "xMm": 300.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G247",
+      "xMm": 300.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G248",
+      "xMm": 300.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G264",
+      "xMm": 312.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G265",
+      "xMm": 312.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G266",
+      "xMm": 312.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G267",
+      "xMm": 312.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G268",
+      "xMm": 312.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G269",
+      "xMm": 312.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G270",
+      "xMm": 312.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G271",
+      "xMm": 312.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G272",
+      "xMm": 312.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G273",
+      "xMm": 312.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G274",
+      "xMm": 312.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G275",
+      "xMm": 312.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G276",
+      "xMm": 312.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G277",
+      "xMm": 312.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G278",
+      "xMm": 312.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G279",
+      "xMm": 312.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G295",
+      "xMm": 325.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G296",
+      "xMm": 325.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G297",
+      "xMm": 325.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G298",
+      "xMm": 325.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G299",
+      "xMm": 325.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G300",
+      "xMm": 325.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G301",
+      "xMm": 325.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G302",
+      "xMm": 325.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G303",
+      "xMm": 325.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G304",
+      "xMm": 325.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G305",
+      "xMm": 325.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G306",
+      "xMm": 325.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G307",
+      "xMm": 325.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G308",
+      "xMm": 325.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G309",
+      "xMm": 325.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G310",
+      "xMm": 325.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G326",
+      "xMm": 337.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G327",
+      "xMm": 337.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G328",
+      "xMm": 337.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G329",
+      "xMm": 337.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G330",
+      "xMm": 337.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G331",
+      "xMm": 337.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G332",
+      "xMm": 337.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G333",
+      "xMm": 337.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G334",
+      "xMm": 337.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G335",
+      "xMm": 337.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G336",
+      "xMm": 337.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G337",
+      "xMm": 337.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G338",
+      "xMm": 337.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G339",
+      "xMm": 337.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G355",
+      "xMm": 350.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G356",
+      "xMm": 350.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G357",
+      "xMm": 350.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G358",
+      "xMm": 350.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G359",
+      "xMm": 350.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G360",
+      "xMm": 350.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G361",
+      "xMm": 350.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G362",
+      "xMm": 350.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G363",
+      "xMm": 350.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G364",
+      "xMm": 350.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G365",
+      "xMm": 350.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G366",
+      "xMm": 350.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G367",
+      "xMm": 350.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G368",
+      "xMm": 350.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G384",
+      "xMm": 362.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G385",
+      "xMm": 362.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G386",
+      "xMm": 362.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G387",
+      "xMm": 362.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G388",
+      "xMm": 362.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G389",
+      "xMm": 362.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G390",
+      "xMm": 362.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G391",
+      "xMm": 362.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G392",
+      "xMm": 362.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G393",
+      "xMm": 362.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G394",
+      "xMm": 362.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G395",
+      "xMm": 362.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G396",
+      "xMm": 362.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G397",
+      "xMm": 362.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G398",
+      "xMm": 362.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G412",
+      "xMm": 375.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G413",
+      "xMm": 375.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G414",
+      "xMm": 375.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "G415",
+      "xMm": 375.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "L1",
+      "xMm": 342.5,
+      "yMm": 147.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "L2",
+      "xMm": 372.5,
+      "yMm": 147.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "L3",
+      "xMm": 342.5,
+      "yMm": 197.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "L4",
+      "xMm": 372.5,
+      "yMm": 197.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5
+    },
+    {
+      "id": "F1",
+      "xMm": 12.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    },
+    {
+      "id": "F2",
+      "xMm": 262.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    },
+    {
+      "id": "F3",
+      "xMm": 12.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    },
+    {
+      "id": "F4",
+      "xMm": 262.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    },
+    {
+      "id": "F5",
+      "xMm": 262.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    },
+    {
+      "id": "F6",
+      "xMm": 362.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6.0,
+      "thread": "M6x1.0",
+      "tapDrillDiameterMm": 5.0
+    }
+  ],
+  "manufacturing_released": false
+}

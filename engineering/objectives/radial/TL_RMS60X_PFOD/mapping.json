@@ -1,0 +1,221 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_RMS60X_PFOD",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 3
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "RMS60X-PFOD",
+        "name": "60X Evident Plan Fluorite Oil Immersion Objective with Iris, 1.25-0.65 NA, 0.12 mm WD",
+        "family": "Imaging/Focusing Microscope Objectives, Oil Immersion",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/rms60x-pfod",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/imagingfocusing-microscope-objectives-oil-immersion",
+        "step_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms60x-pfod/rms60x-pfod-e0w.step?v=0903060135",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/r/rm/rms/rms60x-pfod/rms60x-pfod-e0w.pdf?v=0903060134",
+        "mag": 60,
+        "na": {
+          "$q": [
+            5,
+            4
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            3,
+            25
+          ]
+        },
+        "efl_mm": 3,
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            2253,
+            50
+          ]
+        },
+        "diameter_mm": 28,
+        "length_mm": {
+          "$q": [
+            99,
+            2
+          ]
+        },
+        "immersion": "Oil",
+        "conjugate": "Infinity",
+        "specs": {
+          "Objective Class": "Plan Fluorite",
+          "Magnification": "60X",
+          "Numerical Aperture (NA)": "1.25 - 0.65",
+          "Working Distance (WD)": "0.12 mm",
+          "Parfocal Length": "45.06 mm",
+          "Compatible Tube Lens Focal Length": "180 mm",
+          "Threading": "RMS",
+          "Thread Depth": "4.7 mm",
+          "Entrance Pupil Diameter": "7.5 - 3.9 mm",
+          "Effective Focal Length (EFL)": "3 mm",
+          "Resolution": "0.3 µm",
+          "Coverslip Correction": "0.17 mm",
+          "Diameter": "28 mm",
+          "Length": "49.5 mm",
+          "Design Wavelength Range": "Visible and NIR",
+          "Optical Field Number": "26.5",
+          "Required Oil": "MOIL-30"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "bc5963ad209f807723a4ca595aeaa7f8475fbf400555ca4e3332b6109671e001",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              199009,
+              20000
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                1803263,
+                100000
+              ]
+            },
+            {
+              "$q": [
+                22107,
+                1000
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_RMS60X_PFOD",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              44723,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              28881,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            361,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 266196,
+        "sha256": "3e3b2e78e6efe1bc762779fadee5e5c582ac869bf5468906837a9f6719c55763"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

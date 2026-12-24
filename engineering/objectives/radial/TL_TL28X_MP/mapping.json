@@ -1,0 +1,237 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_TL28X_MP",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              71,
+              10
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "TL28X-MP",
+        "name": "28X Plan Extended Apochromatic Microscope Objective, 1.10 NA, 2.8 mm WD",
+        "family": "Thorlabs Microscope Objectives for Life Sciences",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/tl28x-mp",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/thorlabs-microscope-objectives-for-life-sciences",
+        "step_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl2/tl28x-mp/tl28x-mp-e0w.step?v=0116031846",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl2/tl28x-mp/tl28x-mp-e0w.pdf?v=0116031842",
+        "mag": 28,
+        "na": {
+          "$q": [
+            11,
+            10
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            14,
+            5
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            71,
+            10
+          ]
+        },
+        "thread": "M32 x 0.75",
+        "parfocal_mm": 95,
+        "diameter_mm": {
+          "$q": [
+            218,
+            5
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            488,
+            5
+          ]
+        },
+        "immersion": "Water Dipping or Water Immersion (Coverslip)",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "28X",
+          "Manufacturer": "Thorlabs",
+          "Manufacturer Part #": "TL28X-MP",
+          "Objective Class": "Apochromat",
+          "Numerical Aperture (NA)": "1.10",
+          "Effective Focal Length (EFL)": "7.1 mm",
+          "Entrance Pupil": "Ø15.6 mm",
+          "Working Distance": "2.8 mm",
+          "Resolution": "0.3 µm",
+          "Parfocal Length": "95.0 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Coverslip Correction": "Yes",
+          "Immersion": "Water Dipping or Water Immersion (Coverslip)",
+          "Wavelength Range": "400 - 1650 nm",
+          "Threading": "M32 x 0.75",
+          "Thread Depth": "5.4 mm",
+          "Temperature Range": "N/A",
+          "AR Coating Range": "400 - 1650 nm",
+          "Typical Total Transmission": "T avg > 80% (400 - 650 nm), T avg > 75% (650 - 1650 nm)",
+          "Axial Color": "Diffraction Limited over 900 - 1650 nm",
+          "Field of View": "Ø0.79 mm",
+          "Entrance Pupil Diameter": "15.6 mm",
+          "Diameter": "43.6 mm",
+          "Length": "97.6 mm",
+          "Housing Threads": "M32 x 0.75",
+          "Field Number": "22",
+          "Cover Glass Thickness": "0 - 0.23 mm",
+          "Coverslip Correction (water)": "0 - 0.23 mm"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "6b128b7eb5f4d640169e597d5e6366b2ae8ac9bd5d06e510e989256189fcb237",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": 16,
+          "matching_radius_mm": {
+            "$q": [
+              3183,
+              200
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                4648569,
+                100000
+              ]
+            },
+            {
+              "$q": [
+                4695501,
+                100000
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_TL28X_MP",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              97567,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              43641,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            1091,
+            50
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 393443,
+        "sha256": "078cd7cc61cacb9f058bf3232fd3adb59a339f2d4239b8b6100fdd073db682f4"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

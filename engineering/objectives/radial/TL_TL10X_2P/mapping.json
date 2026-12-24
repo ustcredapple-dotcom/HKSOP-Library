@@ -1,0 +1,219 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_TL10X_2P",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 20
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "TL10X-2P",
+        "name": "10X Plan Extended Apochromatic Microscope Objective, 0.50 NA, 7.77 mm WD",
+        "family": "Thorlabs Microscope Objectives for Life Sciences",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/tl10x-2p",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/thorlabs-microscope-objectives-for-life-sciences",
+        "step_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl1/tl10x-2p/ttn142896-e0w.step?v=0501060152",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/t/tl/tl1/tl10x-2p/ttn142896-e0w.pdf?v=0501060151",
+        "mag": 10,
+        "na": {
+          "$q": [
+            1,
+            2
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            777,
+            100
+          ]
+        },
+        "efl_mm": 20,
+        "thread": "M32 x 0.75",
+        "parfocal_mm": 95,
+        "diameter_mm": null,
+        "length_mm": {
+          "$q": [
+            452,
+            5
+          ]
+        },
+        "immersion": "Air",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "10X",
+          "Numerical Aperture (NA)": "0.50",
+          "Working Distance": "7.77 mm",
+          "Parfocal Length": "95.0 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "M32 x 0.75",
+          "Threading Depth": "3.2 mm",
+          "Entrance Pupil Diameter": "20.0 mm",
+          "Effective Focal Length (EFL)": "20 mm",
+          "Resolution": "0.7 µm",
+          "Cover Glass Thickness": "0 - 2.6 mm",
+          "Diameter": "43.2 mm",
+          "Length": "90.4 mm",
+          "Wavelength Range": "400 - 1300 nm",
+          "Antireflection Coating": "R abs < 3% (400 - 450 nm) R abs < 2%(450 - 1300 nm) @ 0° - 25° AOI",
+          "Field of View": "Ø2.2 mm",
+          "Optical Field Number": "22",
+          "Coverslip Correction Collar": "Yes",
+          "AR Coating Range": "400 - 1300 nm",
+          "AR Coating Reflectance Per Surface": "R abs < 3% (400 - 450 nm) R abs < 2% (450 - 1300 nm) @ 0° - 25° AOI",
+          "Axial Color": "Diffraction Limited over 400 - 750 nm",
+          "Housing Threads": "M32 x 0.75",
+          "Thread Depth": "3.2 mm",
+          "Field Number": "22",
+          "Coverslip Correction": "Yes"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "a888ec2962935de3774d738fbbae845bbdc34f9d8be11ca11dcad6b718200179",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": 16,
+          "matching_radius_mm": {
+            "$q": [
+              31907,
+              2000
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -4520353,
+                100000
+              ]
+            },
+            {
+              "$q": [
+                -4482853,
+                100000
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_TL10X_2P",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              11301,
+              125
+            ]
+          },
+          {
+            "$q": [
+              43281,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            541,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 331407,
+        "sha256": "fe7759482f3607423fab17e008b8415ea45ab198a14bacc9e5470b19f15c40dd"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

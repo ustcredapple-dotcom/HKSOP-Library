@@ -1,0 +1,756 @@
+{
+  "id": "precool-p08-trim-r7",
+  "revision": "20261106-TRIM-R7",
+  "units": "mm",
+  "holesMm": [
+    {
+      "id": "G01_07",
+      "xMm": 12.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G01_08",
+      "xMm": 12.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G01_09",
+      "xMm": 12.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G01_10",
+      "xMm": 12.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G02_07",
+      "xMm": 25.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G02_08",
+      "xMm": 25.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G02_09",
+      "xMm": 25.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G02_10",
+      "xMm": 25.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G03_07",
+      "xMm": 37.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G03_08",
+      "xMm": 37.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G03_09",
+      "xMm": 37.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G03_10",
+      "xMm": 37.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_07",
+      "xMm": 50.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_08",
+      "xMm": 50.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_09",
+      "xMm": 50.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_10",
+      "xMm": 50.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G05_07",
+      "xMm": 62.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "M03",
+      "xMm": 62.5,
+      "yMm": 100.0,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "through": true,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top"
+    },
+    {
+      "id": "G05_09",
+      "xMm": 62.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "M02",
+      "xMm": 62.5,
+      "yMm": 125.0,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "through": true,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top"
+    },
+    {
+      "id": "G06_07",
+      "xMm": 75.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G06_08",
+      "xMm": 75.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G06_09",
+      "xMm": 75.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G06_10",
+      "xMm": 75.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_01",
+      "xMm": 87.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_02",
+      "xMm": 87.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_03",
+      "xMm": 87.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_04",
+      "xMm": 87.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_05",
+      "xMm": 87.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_06",
+      "xMm": 87.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_07",
+      "xMm": 87.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_08",
+      "xMm": 87.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_09",
+      "xMm": 87.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G07_10",
+      "xMm": 87.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_01",
+      "xMm": 100.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_02",
+      "xMm": 100.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_03",
+      "xMm": 100.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_04",
+      "xMm": 100.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_05",
+      "xMm": 100.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_06",
+      "xMm": 100.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_07",
+      "xMm": 100.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_08",
+      "xMm": 100.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_09",
+      "xMm": 100.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G08_10",
+      "xMm": 100.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_01",
+      "xMm": 112.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_02",
+      "xMm": 112.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_03",
+      "xMm": 112.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_04",
+      "xMm": 112.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_05",
+      "xMm": 112.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_06",
+      "xMm": 112.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_07",
+      "xMm": 112.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_08",
+      "xMm": 112.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_09",
+      "xMm": 112.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G09_10",
+      "xMm": 112.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_01",
+      "xMm": 125.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_02",
+      "xMm": 125.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_03",
+      "xMm": 125.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_04",
+      "xMm": 125.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_05",
+      "xMm": 125.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_06",
+      "xMm": 125.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_07",
+      "xMm": 125.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_08",
+      "xMm": 125.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_09",
+      "xMm": 125.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G10_10",
+      "xMm": 125.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_01",
+      "xMm": 137.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "M04",
+      "xMm": 137.5,
+      "yMm": 25.0,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "through": true,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top"
+    },
+    {
+      "id": "G11_03",
+      "xMm": 137.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_04",
+      "xMm": 137.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_05",
+      "xMm": 137.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_06",
+      "xMm": 137.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_07",
+      "xMm": 137.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_08",
+      "xMm": 137.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G11_09",
+      "xMm": 137.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "through": true,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "M01",
+      "xMm": 137.5,
+      "yMm": 125.0,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "drillDiameterMm": 6.6,
+      "through": true,
+      "counterboreDiameterMm": 11,
+      "counterboreDepthMm": 6.5,
+      "counterboreOpeningSide": "selected-top"
+    }
+  ],
+  "manufacturing_released": false
+}

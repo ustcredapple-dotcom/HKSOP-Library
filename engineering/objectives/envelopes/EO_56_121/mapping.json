@@ -1,0 +1,188 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_56_121",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 100
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "56-121",
+        "name": "2X Infinity Achrovid Microscope Objective",
+        "family": "Infinity Achrovid™ Microscope Objectives",
+        "manufacturer": "Infinity",
+        "url": "https://www.edmundoptics.co.kr/p/2x-infinity-achrovid-microscope-objective/12990/",
+        "spec_url": "https://www.edmundoptics.co.kr/catalog/partnumber/_GridDetails/?partNumberID=12990&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/infinity-achrovidtrade-microscope-objectives/12617/",
+        "step_url": null,
+        "drawing_url": "https://infinity-usa.com/wp-content/uploads/Model-KC-VideoMax-OEM-Handbook-090121.pdf#page=13",
+        "mag": 2,
+        "na": {
+          "$q": [
+            1,
+            20
+          ]
+        },
+        "wd_mm": 37,
+        "efl_mm": 100,
+        "thread": "M26 x 36 TPI",
+        "parfocal_mm": null,
+        "diameter_mm": {
+          "$q": [
+            161,
+            5
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            127,
+            2
+          ]
+        },
+        "immersion": null,
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Manufacturer": "Infinity",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Weight (g)": "96",
+          "Horizontal Field of View, 2/3\" Sensor": "4.40mm",
+          "Horizontal Field of View, 1/2\" Sensor": "3.20mm",
+          "Numerical Aperture NA": "0.05",
+          "Resolving Power (μm)": "6.2",
+          "Focal Length FL (mm)": "100.00",
+          "Depth of Field (μm)": "91.00",
+          "Working Distance (mm)": "37.00",
+          "Magnification": "2X",
+          "Mounting Threads": "M26 x 36 TPI"
+        },
+        "efl_basis": null,
+        "geometry_source": "https://infinity-usa.com/wp-content/uploads/Model-KC-VideoMax-OEM-Handbook-090121.pdf#page=13",
+        "cross_reference": "https://infinity-usa.com/wp-content/uploads/Achrovid-OEM-Handbook-090121.pdf#page=5",
+        "dimension_note": "KC VideoMax 原厂手册第 13 页的 ACHROVID-SERIES OBJECTIVE 图以 10× 为例，标明系列典型最大径 32.20、前筒径 30.00、肩至前端 63.50 mm。采用系列典型包络，排除螺纹，未获单料号公差。",
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "KC VideoMax 原厂手册第 13 页的 ACHROVID-SERIES OBJECTIVE 图以 10× 为例，标明系列典型最大径 32.20、前筒径 30.00、肩至前端 63.50 mm。采用系列典型包络，排除螺纹，未获单料号公差。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_56_121",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              63501,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              32201,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            161,
+            10
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5658,
+        "sha256": "60139b9852ef524ad0e6431370e1b42539595d4ff7ba2adc7d32816fda681715"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

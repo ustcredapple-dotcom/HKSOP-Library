@@ -1,0 +1,217 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMU_15X_193",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 12
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMU-15X-193",
+        "name": "MicroSpot Focusing Objective, 15X, 192 - 194 nm, NA = 0.35",
+        "family": "High-Power MicroSpot® Focusing Objectives for UV Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmu-15x-193",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-uv-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-15x-193/stn004160-e0w.step?v=0116125306",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-15x-193/stn004160-e0w.pdf?v=0116125304",
+        "mag": 15,
+        "na": {
+          "$q": [
+            7,
+            20
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            36,
+            5
+          ]
+        },
+        "efl_mm": 12,
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            437,
+            10
+          ]
+        },
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity",
+        "specs": {
+          "AR Coating Range": "192 - 194 nm",
+          "M": "15X",
+          "WD": "7.2 mm",
+          "EFL": "12.0 mm",
+          "PFL": "43.7 mm",
+          "NA": "0.35",
+          "EP": "8.5 mm",
+          "Spot Size": "1 µm",
+          "OFN": "9",
+          "Max Reflectance per Surface": "<0.3% (192 - 194 nm)",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "RMS",
+          "Thread Depth": "3.8 mm"
+        },
+        "efl_basis": "catalog",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "drawing",
+        "cad_method": "drawing",
+        "source_sha256": "0a1f9c9f7a2dfc251194a4e1d96b7261dcbda5358a8781385b07d17e87d25048",
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                8174999999999999,
+                500000000000000
+              ]
+            },
+            {
+              "$q": [
+                403,
+                20
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "原厂曲面分离。按该料号图纸取全长 40.3、前段 Ø17.8 × 5.7、最大径 Ø23.1、RMS 伸出 3.8 mm。中段按最大径预留，省略凹槽、前孔与螺纹牙型。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMU_15X_193",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              40301,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              23101,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            231,
+            20
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 13410,
+        "sha256": "d3fef552ea4d230f0fd98c44c6f84ce743b59a9aae91ba2e5937c2f5a33ab6d2"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

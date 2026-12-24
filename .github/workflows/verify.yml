@@ -16,6 +16,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m pip install .
       - run: python -B -m unittest discover -s tests -v
+      - run: hksop-library engineering --root engineering uma1-r10-mt-am1s5-h2-45 --buses 1 --export /tmp/mirror-review
       - run: hksop-library --help
         working-directory: /tmp
       - run: hksop-library mount-blocks

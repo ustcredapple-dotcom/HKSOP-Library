@@ -1,0 +1,201 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_N10X_PH",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 20
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "N10X-PH",
+        "name": "10X Nikon Phase Contrast Objective, Dark Low Low, 0.30 NA, 16 mm WD",
+        "family": "Phase Contrast Objectives",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/n10x-ph",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/phase-contrast-objectives",
+        "step_url": "https://media.thorlabs.com/globalassets/items/n/n1/n10/n10x-ph/ttn129570-e0w.step?v=0116013341",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/n/n1/n10/n10x-ph/ttn129570-e0w.pdf?v=0116013338",
+        "mag": 10,
+        "na": {
+          "$q": [
+            3,
+            10
+          ]
+        },
+        "wd_mm": 16,
+        "efl_mm": 20,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": 60,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": "Air",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "10X",
+          "Manufacturer Part #": "MRH10101",
+          "Numerical Aperture (NA)": "0.30",
+          "Working Distance (WD)": "16 mm",
+          "Parfocal Length": "60 mm",
+          "Compatible Tube Lens Focal Length": "200 mm",
+          "Coverslip Correction": "0.17 mm",
+          "Aberration Correction": "Plan Fluorite",
+          "Phase Ring": "Ph1",
+          "Phase Type": "Dark Low Low (Positive Phase)",
+          "Threading": "M25 x 0.75",
+          "Thread Depth": "6.8 mm"
+        },
+        "efl_basis": "derived",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "2ef19031c8faaa66ab215138bd492507c939ca5090579591f010f2f81d809e6c",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              25,
+              2
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -121901,
+                5000
+              ]
+            },
+            {
+              "$q": [
+                -91901,
+                5000
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_N10X_PH",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              50261,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              30081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            376,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 175847,
+        "sha256": "c297da2fb92ee8b13cffb0cee5eecc753d9bf374fef9a34227305318931cb2a6"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

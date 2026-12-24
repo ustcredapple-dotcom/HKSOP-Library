@@ -1,0 +1,207 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMH_5X_1064",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 40
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMH-5X-1064",
+        "name": "High-Power MicroSpot Focusing Objective, 5X, 980 - 1130 nm, NA = 0.13",
+        "family": "High-Power MicroSpot® Focusing Objectives for VIS and NIR Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmh-5x-1064",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-vis-and-nir-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmh/lmh-5x-1064/17539-e0w.step?v=0116125217",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmh/lmh-5x-1064/17539-e0w.pdf?v=0116125215",
+        "mag": 5,
+        "na": {
+          "$q": [
+            13,
+            100
+          ]
+        },
+        "wd_mm": 35,
+        "efl_mm": 40,
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            589,
+            10
+          ]
+        },
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity",
+        "specs": {
+          "AR Coating Range": "980 - 1130 nm",
+          "Transmission (Typical)": ">98%",
+          "M": "5X",
+          "WD": "35 mm",
+          "EFL": "40 mm",
+          "PFL": "58.9 mm",
+          "NA": "0.13",
+          "EP": "9.9 mm",
+          "OFN": "12",
+          "Spot Size": "7.9 µm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "RMS Thread Depth": "3.8 mm",
+          "Threading": "RMS"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "d2d87f6c5f90d0e7137f91db06eb64b8cf11ac5ab9bdc94c5495c2c2819c2d17",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -13543,
+                1000
+              ]
+            },
+            {
+              "$q": [
+                -11349,
+                1000
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMH_5X_1064",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              27687,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              23201,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            58,
+            5
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 114172,
+        "sha256": "8e4318af69fbe0a39fc27545e6b3605b58a8d6187208f5596efc9a8f4881ec96"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

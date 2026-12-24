@@ -1,0 +1,222 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMU_40X_UVB",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              26,
+              5
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMU-40X-UVB",
+        "name": "MicroSpot Focusing Objective, 40X, 240 - 360 nm, NA = 0.49",
+        "family": "High-Power MicroSpot® Focusing Objectives for UV Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmu-40x-uvb",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-uv-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-40x-uvb/stn012113-e0w.step?v=0116125316",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmu/lmu-40x-uvb/stn012113-e0w.pdf?v=0116125314",
+        "mag": 40,
+        "na": {
+          "$q": [
+            49,
+            100
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            4,
+            5
+          ]
+        },
+        "efl_mm": {
+          "$q": [
+            26,
+            5
+          ]
+        },
+        "thread": "RMS",
+        "parfocal_mm": {
+          "$q": [
+            172,
+            5
+          ]
+        },
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity",
+        "specs": {
+          "AR Coating Range": "240 - 360 nm",
+          "M": "40X",
+          "WD": "0.8 mm",
+          "EFL": "5.2 mm",
+          "PFL": "34.4 mm",
+          "NA": "0.49",
+          "EP": "5.1 mm",
+          "Spot Size": "1 µm",
+          "OFN": "10",
+          "Max Reflectance per Surface": "<1.5% (240 - 360 nm)",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "RMS",
+          "Thread Depth": "3.8 mm"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "1a5c8de17dd26f77e58333278ce7904df68fe80a23c10df8e979f2a4b0058484",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -7373,
+                400
+              ]
+            },
+            {
+              "$q": [
+                -32477,
+                2000
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMU_40X_UVB",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              18733,
+              500
+            ]
+          },
+          {
+            "$q": [
+              23201,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            58,
+            5
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 110113,
+        "sha256": "190746609a789b4642d95052516cc20e55dfd964e5dc7fbd4b72dee33edf2c1d"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

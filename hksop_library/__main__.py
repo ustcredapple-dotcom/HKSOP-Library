@@ -6,7 +6,7 @@ from pathlib import Path
 
 from hksop_language import core
 
-from hksop_library import directory, module, mounts, objectives, review
+from hksop_library import directory, engineering, module, mounts, objectives, review
 
 
 def _measurement(value):
@@ -44,9 +44,19 @@ def main():
     p = actions.add_parser("read")
     p.add_argument("folder")
     p.add_argument("--id", help="Read this ID from a separately supplied R1 objective pack")
+    p = actions.add_parser("engineering", help="Collect mechanical records and verified files")
+    p.add_argument("ids", nargs="*")
+    p.add_argument("--root", type=Path, default=engineering.DEFAULT,
+                   help="Path to the engineering directory in a Library checkout")
+    p.add_argument("--bundle", type=Path, help="Layer layout or propose bundle")
+    p.add_argument("--buses", type=int, help="Number of independent servo buses")
+    p.add_argument("--export", type=Path, help="New folder for engineering review")
     args = parser.parse_args()
     try:
-        if args.action == "mount-blocks":
+        if args.action == "engineering":
+            report = engineering.select(args.root, args.ids, bundle=args.bundle,
+                                        buses=args.buses, export=args.export)
+        elif args.action == "mount-blocks":
             report = mounts.catalog()
         elif args.action == "mirror":
             rows = directory.mirror_mounts(**{k: v for k, v in vars(args).items() if k != "action"})

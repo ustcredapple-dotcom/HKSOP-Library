@@ -1,0 +1,8304 @@
+{
+  "id": "right532-board-t20-legs-r10",
+  "revision": "2026-11-04.10",
+  "units": "mm",
+  "holesMm": [
+    {
+      "id": "G01_01",
+      "xMm": 12.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_01",
+      "xMm": 25.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_01",
+      "xMm": 37.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_01",
+      "xMm": 50.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_01",
+      "xMm": 62.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_01",
+      "xMm": 75.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_01",
+      "xMm": 87.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_01",
+      "xMm": 100.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_01",
+      "xMm": 112.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_01",
+      "xMm": 125.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_01",
+      "xMm": 137.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_01",
+      "xMm": 150.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_01",
+      "xMm": 162.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_01",
+      "xMm": 175.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_01",
+      "xMm": 187.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_01",
+      "xMm": 200.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_01",
+      "xMm": 212.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_01",
+      "xMm": 225.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_01",
+      "xMm": 237.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_01",
+      "xMm": 250.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_01",
+      "xMm": 262.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_01",
+      "xMm": 275.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_01",
+      "xMm": 287.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_01",
+      "xMm": 300.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_01",
+      "xMm": 312.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_01",
+      "xMm": 325.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_01",
+      "xMm": 337.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_01",
+      "xMm": 350.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_01",
+      "xMm": 362.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_01",
+      "xMm": 375.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_01",
+      "xMm": 387.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_01",
+      "xMm": 400.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_01",
+      "xMm": 412.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_01",
+      "xMm": 425.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_01",
+      "xMm": 437.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_01",
+      "xMm": 450.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_01",
+      "xMm": 462.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_01",
+      "xMm": 475.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_01",
+      "xMm": 487.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_01",
+      "xMm": 500.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_01",
+      "xMm": 512.5,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_01",
+      "xMm": 525.0,
+      "yMm": 12.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_02",
+      "xMm": 12.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_02",
+      "xMm": 25.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_02",
+      "xMm": 37.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_02",
+      "xMm": 50.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_02",
+      "xMm": 62.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_02",
+      "xMm": 75.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_02",
+      "xMm": 87.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_02",
+      "xMm": 100.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_02",
+      "xMm": 112.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_02",
+      "xMm": 125.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_02",
+      "xMm": 137.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_02",
+      "xMm": 150.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_02",
+      "xMm": 162.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_02",
+      "xMm": 175.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_02",
+      "xMm": 187.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_02",
+      "xMm": 200.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_02",
+      "xMm": 212.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_02",
+      "xMm": 225.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_02",
+      "xMm": 237.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_02",
+      "xMm": 250.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_02",
+      "xMm": 262.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_02",
+      "xMm": 275.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_02",
+      "xMm": 287.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_02",
+      "xMm": 300.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_02",
+      "xMm": 312.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_02",
+      "xMm": 325.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_02",
+      "xMm": 337.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_02",
+      "xMm": 350.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_02",
+      "xMm": 362.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_02",
+      "xMm": 375.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_02",
+      "xMm": 387.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_02",
+      "xMm": 400.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_02",
+      "xMm": 412.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_02",
+      "xMm": 425.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_02",
+      "xMm": 437.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_02",
+      "xMm": 450.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_02",
+      "xMm": 462.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_02",
+      "xMm": 475.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_02",
+      "xMm": 487.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_02",
+      "xMm": 500.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_02",
+      "xMm": 512.5,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_02",
+      "xMm": 525.0,
+      "yMm": 25.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_03",
+      "xMm": 12.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_03",
+      "xMm": 25.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G03_03",
+      "xMm": 37.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_03",
+      "xMm": 50.0,
+      "yMm": 37.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G05_03",
+      "xMm": 62.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_03",
+      "xMm": 75.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_03",
+      "xMm": 87.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_03",
+      "xMm": 100.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_03",
+      "xMm": 112.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_03",
+      "xMm": 125.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_03",
+      "xMm": 137.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_03",
+      "xMm": 150.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_03",
+      "xMm": 162.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_03",
+      "xMm": 175.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_03",
+      "xMm": 187.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G16_03",
+      "xMm": 200.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_03",
+      "xMm": 212.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_03",
+      "xMm": 225.0,
+      "yMm": 37.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G19_03",
+      "xMm": 237.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_03",
+      "xMm": 250.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_03",
+      "xMm": 262.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_03",
+      "xMm": 275.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_03",
+      "xMm": 287.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_03",
+      "xMm": 300.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_03",
+      "xMm": 312.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_03",
+      "xMm": 325.0,
+      "yMm": 37.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G27_03",
+      "xMm": 337.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G28_03",
+      "xMm": 350.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_03",
+      "xMm": 362.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_03",
+      "xMm": 375.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_03",
+      "xMm": 387.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_03",
+      "xMm": 400.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_03",
+      "xMm": 412.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_03",
+      "xMm": 425.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_03",
+      "xMm": 437.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_03",
+      "xMm": 450.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_03",
+      "xMm": 462.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_03",
+      "xMm": 475.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_03",
+      "xMm": 487.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G40_03",
+      "xMm": 500.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_03",
+      "xMm": 512.5,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_03",
+      "xMm": 525.0,
+      "yMm": 37.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_04",
+      "xMm": 12.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_04",
+      "xMm": 25.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_04",
+      "xMm": 37.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_04",
+      "xMm": 50.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_04",
+      "xMm": 62.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_04",
+      "xMm": 75.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_04",
+      "xMm": 87.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_04",
+      "xMm": 100.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_04",
+      "xMm": 112.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_04",
+      "xMm": 125.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_04",
+      "xMm": 137.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_04",
+      "xMm": 150.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_04",
+      "xMm": 162.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_04",
+      "xMm": 175.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_04",
+      "xMm": 187.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_04",
+      "xMm": 200.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_04",
+      "xMm": 212.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_04",
+      "xMm": 225.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_04",
+      "xMm": 237.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_04",
+      "xMm": 250.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_04",
+      "xMm": 262.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_04",
+      "xMm": 275.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_04",
+      "xMm": 287.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_04",
+      "xMm": 300.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_04",
+      "xMm": 312.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_04",
+      "xMm": 325.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_04",
+      "xMm": 337.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_04",
+      "xMm": 350.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_04",
+      "xMm": 362.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_04",
+      "xMm": 375.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_04",
+      "xMm": 387.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_04",
+      "xMm": 400.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_04",
+      "xMm": 412.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_04",
+      "xMm": 425.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_04",
+      "xMm": 437.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_04",
+      "xMm": 450.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_04",
+      "xMm": 462.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_04",
+      "xMm": 475.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_04",
+      "xMm": 487.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_04",
+      "xMm": 500.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_04",
+      "xMm": 512.5,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_04",
+      "xMm": 525.0,
+      "yMm": 50.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_05",
+      "xMm": 12.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_05",
+      "xMm": 25.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_05",
+      "xMm": 37.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_05",
+      "xMm": 50.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_05",
+      "xMm": 62.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_05",
+      "xMm": 75.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_05",
+      "xMm": 87.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_05",
+      "xMm": 100.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_05",
+      "xMm": 112.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_05",
+      "xMm": 125.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_05",
+      "xMm": 137.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_05",
+      "xMm": 150.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_05",
+      "xMm": 162.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_05",
+      "xMm": 175.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_05",
+      "xMm": 187.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_05",
+      "xMm": 200.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_05",
+      "xMm": 212.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_05",
+      "xMm": 225.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_05",
+      "xMm": 237.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_05",
+      "xMm": 250.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_05",
+      "xMm": 262.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_05",
+      "xMm": 275.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_05",
+      "xMm": 287.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_05",
+      "xMm": 300.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_05",
+      "xMm": 312.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_05",
+      "xMm": 325.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_05",
+      "xMm": 337.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_05",
+      "xMm": 350.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_05",
+      "xMm": 362.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_05",
+      "xMm": 375.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_05",
+      "xMm": 387.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_05",
+      "xMm": 400.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_05",
+      "xMm": 412.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_05",
+      "xMm": 425.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_05",
+      "xMm": 437.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_05",
+      "xMm": 450.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_05",
+      "xMm": 462.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_05",
+      "xMm": 475.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_05",
+      "xMm": 487.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_05",
+      "xMm": 500.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_05",
+      "xMm": 512.5,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_05",
+      "xMm": 525.0,
+      "yMm": 62.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_06",
+      "xMm": 12.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_06",
+      "xMm": 25.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_06",
+      "xMm": 37.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_06",
+      "xMm": 50.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_06",
+      "xMm": 62.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_06",
+      "xMm": 75.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_06",
+      "xMm": 87.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_06",
+      "xMm": 100.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_06",
+      "xMm": 112.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_06",
+      "xMm": 125.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_06",
+      "xMm": 137.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_06",
+      "xMm": 150.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_06",
+      "xMm": 162.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_06",
+      "xMm": 175.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_06",
+      "xMm": 187.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_06",
+      "xMm": 200.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_06",
+      "xMm": 212.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_06",
+      "xMm": 225.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_06",
+      "xMm": 237.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_06",
+      "xMm": 250.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_06",
+      "xMm": 262.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_06",
+      "xMm": 275.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_06",
+      "xMm": 287.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_06",
+      "xMm": 300.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_06",
+      "xMm": 312.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_06",
+      "xMm": 325.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_06",
+      "xMm": 337.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_06",
+      "xMm": 350.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_06",
+      "xMm": 362.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_06",
+      "xMm": 375.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_06",
+      "xMm": 387.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_06",
+      "xMm": 400.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_06",
+      "xMm": 412.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_06",
+      "xMm": 425.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_06",
+      "xMm": 437.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_06",
+      "xMm": 450.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_06",
+      "xMm": 462.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_06",
+      "xMm": 475.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_06",
+      "xMm": 487.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_06",
+      "xMm": 500.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_06",
+      "xMm": 512.5,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_06",
+      "xMm": 525.0,
+      "yMm": 75.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_07",
+      "xMm": 12.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_07",
+      "xMm": 25.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_07",
+      "xMm": 37.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_07",
+      "xMm": 50.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_07",
+      "xMm": 62.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_07",
+      "xMm": 75.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_07",
+      "xMm": 87.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_07",
+      "xMm": 100.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_07",
+      "xMm": 112.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_07",
+      "xMm": 125.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_07",
+      "xMm": 137.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_07",
+      "xMm": 150.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_07",
+      "xMm": 162.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_07",
+      "xMm": 175.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_07",
+      "xMm": 187.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_07",
+      "xMm": 200.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_07",
+      "xMm": 212.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_07",
+      "xMm": 225.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_07",
+      "xMm": 237.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_07",
+      "xMm": 250.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_07",
+      "xMm": 262.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_07",
+      "xMm": 275.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_07",
+      "xMm": 287.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_07",
+      "xMm": 300.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_07",
+      "xMm": 312.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_07",
+      "xMm": 325.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_07",
+      "xMm": 337.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_07",
+      "xMm": 350.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_07",
+      "xMm": 362.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_07",
+      "xMm": 375.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_07",
+      "xMm": 387.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_07",
+      "xMm": 400.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_07",
+      "xMm": 412.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_07",
+      "xMm": 425.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_07",
+      "xMm": 437.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_07",
+      "xMm": 450.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_07",
+      "xMm": 462.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_07",
+      "xMm": 475.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_07",
+      "xMm": 487.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_07",
+      "xMm": 500.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_07",
+      "xMm": 512.5,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_07",
+      "xMm": 525.0,
+      "yMm": 87.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_08",
+      "xMm": 12.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_08",
+      "xMm": 25.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_08",
+      "xMm": 37.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_08",
+      "xMm": 50.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_08",
+      "xMm": 62.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_08",
+      "xMm": 75.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_08",
+      "xMm": 87.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_08",
+      "xMm": 100.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_08",
+      "xMm": 112.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_08",
+      "xMm": 125.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_08",
+      "xMm": 137.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_08",
+      "xMm": 150.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_08",
+      "xMm": 162.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_08",
+      "xMm": 175.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_08",
+      "xMm": 187.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_08",
+      "xMm": 200.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_08",
+      "xMm": 212.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_08",
+      "xMm": 225.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_08",
+      "xMm": 237.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_08",
+      "xMm": 250.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_08",
+      "xMm": 262.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_08",
+      "xMm": 275.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_08",
+      "xMm": 287.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_08",
+      "xMm": 300.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_08",
+      "xMm": 312.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_08",
+      "xMm": 325.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_08",
+      "xMm": 337.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_08",
+      "xMm": 350.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_08",
+      "xMm": 362.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_08",
+      "xMm": 375.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_08",
+      "xMm": 387.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_08",
+      "xMm": 400.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_08",
+      "xMm": 412.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_08",
+      "xMm": 425.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_08",
+      "xMm": 437.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_08",
+      "xMm": 450.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_08",
+      "xMm": 462.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_08",
+      "xMm": 475.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_08",
+      "xMm": 487.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_08",
+      "xMm": 500.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_08",
+      "xMm": 512.5,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_08",
+      "xMm": 525.0,
+      "yMm": 100.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_09",
+      "xMm": 12.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_09",
+      "xMm": 25.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_09",
+      "xMm": 37.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_09",
+      "xMm": 50.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_09",
+      "xMm": 62.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_09",
+      "xMm": 75.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_09",
+      "xMm": 87.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_09",
+      "xMm": 100.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_09",
+      "xMm": 112.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_09",
+      "xMm": 125.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_09",
+      "xMm": 137.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_09",
+      "xMm": 150.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_09",
+      "xMm": 162.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_09",
+      "xMm": 175.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_09",
+      "xMm": 187.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_09",
+      "xMm": 237.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_09",
+      "xMm": 250.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_09",
+      "xMm": 262.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_09",
+      "xMm": 275.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_09",
+      "xMm": 287.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_09",
+      "xMm": 300.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_09",
+      "xMm": 312.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_09",
+      "xMm": 325.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_09",
+      "xMm": 337.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_09",
+      "xMm": 350.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_09",
+      "xMm": 362.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_09",
+      "xMm": 375.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_09",
+      "xMm": 387.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_09",
+      "xMm": 400.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_09",
+      "xMm": 412.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_09",
+      "xMm": 425.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_09",
+      "xMm": 437.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_09",
+      "xMm": 450.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_09",
+      "xMm": 462.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_09",
+      "xMm": 475.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_09",
+      "xMm": 487.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_09",
+      "xMm": 500.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_09",
+      "xMm": 512.5,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_09",
+      "xMm": 525.0,
+      "yMm": 112.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_10",
+      "xMm": 12.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_10",
+      "xMm": 25.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_10",
+      "xMm": 37.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_10",
+      "xMm": 50.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_10",
+      "xMm": 62.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_10",
+      "xMm": 75.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_10",
+      "xMm": 87.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_10",
+      "xMm": 100.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_10",
+      "xMm": 112.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_10",
+      "xMm": 125.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_10",
+      "xMm": 137.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_10",
+      "xMm": 150.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_10",
+      "xMm": 162.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_10",
+      "xMm": 175.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_10",
+      "xMm": 187.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_10",
+      "xMm": 237.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_10",
+      "xMm": 250.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_10",
+      "xMm": 262.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_10",
+      "xMm": 275.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_10",
+      "xMm": 287.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_10",
+      "xMm": 300.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_10",
+      "xMm": 312.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_10",
+      "xMm": 325.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_10",
+      "xMm": 337.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_10",
+      "xMm": 350.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_10",
+      "xMm": 362.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_10",
+      "xMm": 375.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_10",
+      "xMm": 387.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_10",
+      "xMm": 400.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_10",
+      "xMm": 412.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_10",
+      "xMm": 425.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_10",
+      "xMm": 437.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_10",
+      "xMm": 450.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_10",
+      "xMm": 462.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_10",
+      "xMm": 475.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_10",
+      "xMm": 487.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_10",
+      "xMm": 500.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_10",
+      "xMm": 512.5,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_10",
+      "xMm": 525.0,
+      "yMm": 125.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_11",
+      "xMm": 12.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_11",
+      "xMm": 25.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_11",
+      "xMm": 37.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_11",
+      "xMm": 50.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_11",
+      "xMm": 62.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_11",
+      "xMm": 75.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_11",
+      "xMm": 87.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_11",
+      "xMm": 100.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_11",
+      "xMm": 112.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_11",
+      "xMm": 125.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_11",
+      "xMm": 137.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_11",
+      "xMm": 150.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_11",
+      "xMm": 162.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_11",
+      "xMm": 175.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_11",
+      "xMm": 187.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_11",
+      "xMm": 237.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_11",
+      "xMm": 250.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_11",
+      "xMm": 262.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_11",
+      "xMm": 275.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_11",
+      "xMm": 287.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_11",
+      "xMm": 300.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_11",
+      "xMm": 312.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_11",
+      "xMm": 325.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_11",
+      "xMm": 337.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_11",
+      "xMm": 350.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_11",
+      "xMm": 362.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_11",
+      "xMm": 375.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_11",
+      "xMm": 387.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_11",
+      "xMm": 400.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_11",
+      "xMm": 412.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_11",
+      "xMm": 425.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_11",
+      "xMm": 437.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_11",
+      "xMm": 450.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_11",
+      "xMm": 462.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_11",
+      "xMm": 475.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_11",
+      "xMm": 487.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_11",
+      "xMm": 500.0,
+      "yMm": 137.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G41_11",
+      "xMm": 512.5,
+      "yMm": 137.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_11",
+      "xMm": 525.0,
+      "yMm": 137.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G01_12",
+      "xMm": 12.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_12",
+      "xMm": 25.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_12",
+      "xMm": 37.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_12",
+      "xMm": 50.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_12",
+      "xMm": 62.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_12",
+      "xMm": 75.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_12",
+      "xMm": 87.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_12",
+      "xMm": 100.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_12",
+      "xMm": 112.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_12",
+      "xMm": 125.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_12",
+      "xMm": 137.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_12",
+      "xMm": 150.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_12",
+      "xMm": 162.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_12",
+      "xMm": 175.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_12",
+      "xMm": 187.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_12",
+      "xMm": 200.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_12",
+      "xMm": 212.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_12",
+      "xMm": 225.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_12",
+      "xMm": 237.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_12",
+      "xMm": 250.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_12",
+      "xMm": 262.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_12",
+      "xMm": 275.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_12",
+      "xMm": 287.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_12",
+      "xMm": 300.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_12",
+      "xMm": 312.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_12",
+      "xMm": 325.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_12",
+      "xMm": 337.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_12",
+      "xMm": 350.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_12",
+      "xMm": 362.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_12",
+      "xMm": 375.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_12",
+      "xMm": 387.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_12",
+      "xMm": 400.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_12",
+      "xMm": 412.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_12",
+      "xMm": 425.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_12",
+      "xMm": 437.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_12",
+      "xMm": 450.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_12",
+      "xMm": 462.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_12",
+      "xMm": 475.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_12",
+      "xMm": 487.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_12",
+      "xMm": 500.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_12",
+      "xMm": 512.5,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_12",
+      "xMm": 525.0,
+      "yMm": 150.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_13",
+      "xMm": 12.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_13",
+      "xMm": 25.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_13",
+      "xMm": 37.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_13",
+      "xMm": 50.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_13",
+      "xMm": 62.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_13",
+      "xMm": 75.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_13",
+      "xMm": 87.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_13",
+      "xMm": 100.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_13",
+      "xMm": 112.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_13",
+      "xMm": 125.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_13",
+      "xMm": 137.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_13",
+      "xMm": 150.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_13",
+      "xMm": 162.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_13",
+      "xMm": 175.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_13",
+      "xMm": 187.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_13",
+      "xMm": 200.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_13",
+      "xMm": 212.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_13",
+      "xMm": 225.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_13",
+      "xMm": 237.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_13",
+      "xMm": 250.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_13",
+      "xMm": 262.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_13",
+      "xMm": 275.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_13",
+      "xMm": 287.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_13",
+      "xMm": 300.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_13",
+      "xMm": 312.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_13",
+      "xMm": 325.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_13",
+      "xMm": 337.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_13",
+      "xMm": 350.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_13",
+      "xMm": 362.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_13",
+      "xMm": 375.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_13",
+      "xMm": 387.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_13",
+      "xMm": 400.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_13",
+      "xMm": 412.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_13",
+      "xMm": 425.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_13",
+      "xMm": 437.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_13",
+      "xMm": 450.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_13",
+      "xMm": 462.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_13",
+      "xMm": 475.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_13",
+      "xMm": 487.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_13",
+      "xMm": 500.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_13",
+      "xMm": 512.5,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_13",
+      "xMm": 525.0,
+      "yMm": 162.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_14",
+      "xMm": 12.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_14",
+      "xMm": 25.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_14",
+      "xMm": 37.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_14",
+      "xMm": 50.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_14",
+      "xMm": 62.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_14",
+      "xMm": 75.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_14",
+      "xMm": 87.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_14",
+      "xMm": 100.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_14",
+      "xMm": 112.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_14",
+      "xMm": 125.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_14",
+      "xMm": 137.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_14",
+      "xMm": 150.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_14",
+      "xMm": 162.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_14",
+      "xMm": 175.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_14",
+      "xMm": 187.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_14",
+      "xMm": 200.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_14",
+      "xMm": 212.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_14",
+      "xMm": 225.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_14",
+      "xMm": 237.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_14",
+      "xMm": 250.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_14",
+      "xMm": 262.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_14",
+      "xMm": 275.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_14",
+      "xMm": 287.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_14",
+      "xMm": 300.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_14",
+      "xMm": 312.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_14",
+      "xMm": 325.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_14",
+      "xMm": 337.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_14",
+      "xMm": 350.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_14",
+      "xMm": 362.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_14",
+      "xMm": 375.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_14",
+      "xMm": 387.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_14",
+      "xMm": 400.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_14",
+      "xMm": 412.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_14",
+      "xMm": 425.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_14",
+      "xMm": 437.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_14",
+      "xMm": 450.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_14",
+      "xMm": 462.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_14",
+      "xMm": 475.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_14",
+      "xMm": 487.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_14",
+      "xMm": 500.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_14",
+      "xMm": 512.5,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_14",
+      "xMm": 525.0,
+      "yMm": 175.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_15",
+      "xMm": 12.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_15",
+      "xMm": 25.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_15",
+      "xMm": 37.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_15",
+      "xMm": 50.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_15",
+      "xMm": 62.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_15",
+      "xMm": 75.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_15",
+      "xMm": 87.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_15",
+      "xMm": 100.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_15",
+      "xMm": 112.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_15",
+      "xMm": 125.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_15",
+      "xMm": 137.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_15",
+      "xMm": 150.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_15",
+      "xMm": 162.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_15",
+      "xMm": 175.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_15",
+      "xMm": 187.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_15",
+      "xMm": 200.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_15",
+      "xMm": 212.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_15",
+      "xMm": 225.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_15",
+      "xMm": 237.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_15",
+      "xMm": 250.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_15",
+      "xMm": 262.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_15",
+      "xMm": 275.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_15",
+      "xMm": 287.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_15",
+      "xMm": 300.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_15",
+      "xMm": 312.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_15",
+      "xMm": 325.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_15",
+      "xMm": 337.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_15",
+      "xMm": 350.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_15",
+      "xMm": 362.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_15",
+      "xMm": 375.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_15",
+      "xMm": 387.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_15",
+      "xMm": 400.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_15",
+      "xMm": 412.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_15",
+      "xMm": 425.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_15",
+      "xMm": 437.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_15",
+      "xMm": 450.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_15",
+      "xMm": 462.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_15",
+      "xMm": 475.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_15",
+      "xMm": 487.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_15",
+      "xMm": 500.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_15",
+      "xMm": 512.5,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_15",
+      "xMm": 525.0,
+      "yMm": 187.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_16",
+      "xMm": 12.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_16",
+      "xMm": 25.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_16",
+      "xMm": 37.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_16",
+      "xMm": 50.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_16",
+      "xMm": 62.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_16",
+      "xMm": 75.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_16",
+      "xMm": 87.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_16",
+      "xMm": 100.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_16",
+      "xMm": 112.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_16",
+      "xMm": 125.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_16",
+      "xMm": 137.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_16",
+      "xMm": 150.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_16",
+      "xMm": 162.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_16",
+      "xMm": 175.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_16",
+      "xMm": 187.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_16",
+      "xMm": 200.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_16",
+      "xMm": 212.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_16",
+      "xMm": 225.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_16",
+      "xMm": 237.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_16",
+      "xMm": 250.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_16",
+      "xMm": 262.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_16",
+      "xMm": 275.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_16",
+      "xMm": 287.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_16",
+      "xMm": 300.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_16",
+      "xMm": 312.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_16",
+      "xMm": 325.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_16",
+      "xMm": 337.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_16",
+      "xMm": 350.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_16",
+      "xMm": 362.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_16",
+      "xMm": 375.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_16",
+      "xMm": 387.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_16",
+      "xMm": 400.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_16",
+      "xMm": 412.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_16",
+      "xMm": 425.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_16",
+      "xMm": 437.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_16",
+      "xMm": 450.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_16",
+      "xMm": 462.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_16",
+      "xMm": 475.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_16",
+      "xMm": 487.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_16",
+      "xMm": 500.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_16",
+      "xMm": 512.5,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_16",
+      "xMm": 525.0,
+      "yMm": 200.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_17",
+      "xMm": 12.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_17",
+      "xMm": 25.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_17",
+      "xMm": 37.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_17",
+      "xMm": 50.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_17",
+      "xMm": 62.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_17",
+      "xMm": 75.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_17",
+      "xMm": 87.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_17",
+      "xMm": 100.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_17",
+      "xMm": 112.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_17",
+      "xMm": 125.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_17",
+      "xMm": 137.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_17",
+      "xMm": 150.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_17",
+      "xMm": 162.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_17",
+      "xMm": 175.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_17",
+      "xMm": 187.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_17",
+      "xMm": 200.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_17",
+      "xMm": 212.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_17",
+      "xMm": 225.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_17",
+      "xMm": 237.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_17",
+      "xMm": 250.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_17",
+      "xMm": 262.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_17",
+      "xMm": 275.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_17",
+      "xMm": 287.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_17",
+      "xMm": 300.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_17",
+      "xMm": 312.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_17",
+      "xMm": 325.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_17",
+      "xMm": 337.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_17",
+      "xMm": 350.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_17",
+      "xMm": 362.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_17",
+      "xMm": 375.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_17",
+      "xMm": 387.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_17",
+      "xMm": 400.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_17",
+      "xMm": 412.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_17",
+      "xMm": 425.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_17",
+      "xMm": 437.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_17",
+      "xMm": 450.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_17",
+      "xMm": 462.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_17",
+      "xMm": 475.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_17",
+      "xMm": 487.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_17",
+      "xMm": 500.0,
+      "yMm": 212.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G41_17",
+      "xMm": 512.5,
+      "yMm": 212.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_17",
+      "xMm": 525.0,
+      "yMm": 212.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G01_18",
+      "xMm": 12.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_18",
+      "xMm": 25.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_18",
+      "xMm": 37.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_18",
+      "xMm": 50.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_18",
+      "xMm": 62.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_18",
+      "xMm": 75.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_18",
+      "xMm": 87.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_18",
+      "xMm": 100.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_18",
+      "xMm": 112.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_18",
+      "xMm": 125.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_18",
+      "xMm": 137.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_18",
+      "xMm": 150.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_18",
+      "xMm": 162.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_18",
+      "xMm": 175.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_18",
+      "xMm": 187.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_18",
+      "xMm": 200.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_18",
+      "xMm": 212.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_18",
+      "xMm": 225.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_18",
+      "xMm": 237.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_18",
+      "xMm": 250.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_18",
+      "xMm": 262.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_18",
+      "xMm": 275.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_18",
+      "xMm": 287.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_18",
+      "xMm": 300.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_18",
+      "xMm": 312.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_18",
+      "xMm": 325.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_18",
+      "xMm": 337.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_18",
+      "xMm": 350.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_18",
+      "xMm": 362.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_18",
+      "xMm": 375.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_18",
+      "xMm": 387.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_18",
+      "xMm": 400.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_18",
+      "xMm": 412.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_18",
+      "xMm": 425.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_18",
+      "xMm": 437.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_18",
+      "xMm": 450.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_18",
+      "xMm": 462.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_18",
+      "xMm": 475.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_18",
+      "xMm": 487.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_18",
+      "xMm": 500.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_18",
+      "xMm": 512.5,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_18",
+      "xMm": 525.0,
+      "yMm": 225.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_19",
+      "xMm": 12.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_19",
+      "xMm": 25.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_19",
+      "xMm": 37.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_19",
+      "xMm": 50.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_19",
+      "xMm": 62.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_19",
+      "xMm": 75.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_19",
+      "xMm": 87.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_19",
+      "xMm": 100.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_19",
+      "xMm": 112.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_19",
+      "xMm": 125.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_19",
+      "xMm": 137.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_19",
+      "xMm": 150.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_19",
+      "xMm": 162.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_19",
+      "xMm": 175.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_19",
+      "xMm": 187.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_19",
+      "xMm": 200.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_19",
+      "xMm": 212.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_19",
+      "xMm": 225.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_19",
+      "xMm": 237.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_19",
+      "xMm": 250.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_19",
+      "xMm": 262.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_19",
+      "xMm": 275.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_19",
+      "xMm": 287.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_19",
+      "xMm": 300.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_19",
+      "xMm": 312.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_19",
+      "xMm": 325.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_19",
+      "xMm": 337.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_19",
+      "xMm": 350.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_19",
+      "xMm": 362.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_19",
+      "xMm": 375.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_19",
+      "xMm": 387.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_19",
+      "xMm": 400.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_19",
+      "xMm": 412.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_19",
+      "xMm": 425.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_19",
+      "xMm": 437.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_19",
+      "xMm": 450.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_19",
+      "xMm": 462.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_19",
+      "xMm": 475.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_19",
+      "xMm": 487.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_19",
+      "xMm": 500.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_19",
+      "xMm": 512.5,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_19",
+      "xMm": 525.0,
+      "yMm": 237.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_20",
+      "xMm": 12.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_20",
+      "xMm": 25.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_20",
+      "xMm": 37.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_20",
+      "xMm": 50.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_20",
+      "xMm": 62.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_20",
+      "xMm": 75.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_20",
+      "xMm": 87.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_20",
+      "xMm": 100.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_20",
+      "xMm": 112.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_20",
+      "xMm": 125.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_20",
+      "xMm": 137.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_20",
+      "xMm": 150.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_20",
+      "xMm": 162.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_20",
+      "xMm": 175.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_20",
+      "xMm": 187.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_20",
+      "xMm": 200.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_20",
+      "xMm": 212.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_20",
+      "xMm": 225.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_20",
+      "xMm": 237.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_20",
+      "xMm": 250.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_20",
+      "xMm": 262.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_20",
+      "xMm": 275.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_20",
+      "xMm": 287.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_20",
+      "xMm": 300.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_20",
+      "xMm": 312.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_20",
+      "xMm": 325.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_20",
+      "xMm": 337.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_20",
+      "xMm": 350.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_20",
+      "xMm": 362.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_20",
+      "xMm": 375.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_20",
+      "xMm": 387.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_20",
+      "xMm": 400.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_20",
+      "xMm": 412.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_20",
+      "xMm": 425.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_20",
+      "xMm": 437.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_20",
+      "xMm": 450.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_20",
+      "xMm": 462.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_20",
+      "xMm": 475.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_20",
+      "xMm": 487.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_20",
+      "xMm": 500.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_20",
+      "xMm": 512.5,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_20",
+      "xMm": 525.0,
+      "yMm": 250.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_21",
+      "xMm": 12.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_21",
+      "xMm": 25.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_21",
+      "xMm": 37.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_21",
+      "xMm": 50.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_21",
+      "xMm": 62.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_21",
+      "xMm": 75.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_21",
+      "xMm": 87.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_21",
+      "xMm": 100.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_21",
+      "xMm": 112.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_21",
+      "xMm": 125.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_21",
+      "xMm": 137.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_21",
+      "xMm": 150.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_21",
+      "xMm": 162.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_21",
+      "xMm": 175.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_21",
+      "xMm": 187.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_21",
+      "xMm": 200.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_21",
+      "xMm": 212.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_21",
+      "xMm": 225.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_21",
+      "xMm": 237.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_21",
+      "xMm": 250.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_21",
+      "xMm": 262.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_21",
+      "xMm": 275.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_21",
+      "xMm": 287.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_21",
+      "xMm": 300.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_21",
+      "xMm": 312.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_21",
+      "xMm": 325.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_21",
+      "xMm": 337.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_21",
+      "xMm": 350.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_21",
+      "xMm": 362.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_21",
+      "xMm": 375.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_21",
+      "xMm": 387.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_21",
+      "xMm": 400.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_21",
+      "xMm": 412.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_21",
+      "xMm": 425.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_21",
+      "xMm": 437.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_21",
+      "xMm": 450.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_21",
+      "xMm": 462.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_21",
+      "xMm": 475.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_21",
+      "xMm": 487.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_21",
+      "xMm": 500.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_21",
+      "xMm": 512.5,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_21",
+      "xMm": 525.0,
+      "yMm": 262.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_22",
+      "xMm": 12.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_22",
+      "xMm": 25.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_22",
+      "xMm": 37.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_22",
+      "xMm": 50.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_22",
+      "xMm": 62.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_22",
+      "xMm": 75.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_22",
+      "xMm": 87.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_22",
+      "xMm": 100.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_22",
+      "xMm": 112.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_22",
+      "xMm": 125.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_22",
+      "xMm": 137.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_22",
+      "xMm": 150.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_22",
+      "xMm": 162.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_22",
+      "xMm": 175.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_22",
+      "xMm": 187.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_22",
+      "xMm": 200.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_22",
+      "xMm": 212.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_22",
+      "xMm": 225.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_22",
+      "xMm": 237.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_22",
+      "xMm": 250.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_22",
+      "xMm": 262.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_22",
+      "xMm": 275.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_22",
+      "xMm": 287.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_22",
+      "xMm": 300.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_22",
+      "xMm": 312.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_22",
+      "xMm": 325.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_22",
+      "xMm": 337.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_22",
+      "xMm": 350.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_22",
+      "xMm": 362.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_22",
+      "xMm": 375.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_22",
+      "xMm": 387.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_22",
+      "xMm": 400.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_22",
+      "xMm": 412.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_22",
+      "xMm": 425.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_22",
+      "xMm": 437.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_22",
+      "xMm": 450.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_22",
+      "xMm": 462.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_22",
+      "xMm": 475.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_22",
+      "xMm": 487.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_22",
+      "xMm": 500.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_22",
+      "xMm": 512.5,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_22",
+      "xMm": 525.0,
+      "yMm": 275.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_23",
+      "xMm": 12.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_23",
+      "xMm": 25.0,
+      "yMm": 287.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G03_23",
+      "xMm": 37.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G04_23",
+      "xMm": 50.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_23",
+      "xMm": 62.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_23",
+      "xMm": 75.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_23",
+      "xMm": 87.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_23",
+      "xMm": 100.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_23",
+      "xMm": 112.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_23",
+      "xMm": 125.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_23",
+      "xMm": 137.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_23",
+      "xMm": 150.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_23",
+      "xMm": 162.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_23",
+      "xMm": 175.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_23",
+      "xMm": 187.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G16_23",
+      "xMm": 200.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_23",
+      "xMm": 212.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_23",
+      "xMm": 225.0,
+      "yMm": 287.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G19_23",
+      "xMm": 237.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_23",
+      "xMm": 250.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_23",
+      "xMm": 262.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_23",
+      "xMm": 275.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_23",
+      "xMm": 287.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_23",
+      "xMm": 300.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_23",
+      "xMm": 312.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_23",
+      "xMm": 325.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_23",
+      "xMm": 337.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G28_23",
+      "xMm": 350.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_23",
+      "xMm": 362.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_23",
+      "xMm": 375.0,
+      "yMm": 287.5,
+      "type": "counterbore",
+      "diameterMm": 6.4,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "G31_23",
+      "xMm": 387.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_23",
+      "xMm": 400.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_23",
+      "xMm": 412.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_23",
+      "xMm": 425.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_23",
+      "xMm": 437.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_23",
+      "xMm": 450.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_23",
+      "xMm": 462.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_23",
+      "xMm": 475.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_23",
+      "xMm": 487.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "diameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "G40_23",
+      "xMm": 500.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_23",
+      "xMm": 512.5,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_23",
+      "xMm": 525.0,
+      "yMm": 287.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_24",
+      "xMm": 12.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_24",
+      "xMm": 25.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_24",
+      "xMm": 37.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_24",
+      "xMm": 50.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_24",
+      "xMm": 62.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_24",
+      "xMm": 75.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_24",
+      "xMm": 87.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_24",
+      "xMm": 100.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_24",
+      "xMm": 112.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_24",
+      "xMm": 125.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_24",
+      "xMm": 137.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_24",
+      "xMm": 150.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_24",
+      "xMm": 162.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_24",
+      "xMm": 175.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G15_24",
+      "xMm": 187.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G16_24",
+      "xMm": 200.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G17_24",
+      "xMm": 212.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G18_24",
+      "xMm": 225.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G19_24",
+      "xMm": 237.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_24",
+      "xMm": 250.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_24",
+      "xMm": 262.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_24",
+      "xMm": 275.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_24",
+      "xMm": 287.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_24",
+      "xMm": 300.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_24",
+      "xMm": 312.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_24",
+      "xMm": 325.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_24",
+      "xMm": 337.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_24",
+      "xMm": 350.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_24",
+      "xMm": 362.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_24",
+      "xMm": 375.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_24",
+      "xMm": 387.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_24",
+      "xMm": 400.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_24",
+      "xMm": 412.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_24",
+      "xMm": 425.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_24",
+      "xMm": 437.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_24",
+      "xMm": 450.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_24",
+      "xMm": 462.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_24",
+      "xMm": 475.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_24",
+      "xMm": 487.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_24",
+      "xMm": 500.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_24",
+      "xMm": 512.5,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_24",
+      "xMm": 525.0,
+      "yMm": 300.0,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G01_25",
+      "xMm": 12.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G02_25",
+      "xMm": 25.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G03_25",
+      "xMm": 37.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G04_25",
+      "xMm": 50.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G05_25",
+      "xMm": 62.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G06_25",
+      "xMm": 75.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G07_25",
+      "xMm": 87.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G08_25",
+      "xMm": 100.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G09_25",
+      "xMm": 112.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G10_25",
+      "xMm": 125.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G11_25",
+      "xMm": 137.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G12_25",
+      "xMm": 150.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G13_25",
+      "xMm": 162.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G14_25",
+      "xMm": 175.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G20_25",
+      "xMm": 250.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G21_25",
+      "xMm": 262.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G22_25",
+      "xMm": 275.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G23_25",
+      "xMm": 287.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G24_25",
+      "xMm": 300.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G25_25",
+      "xMm": 312.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G26_25",
+      "xMm": 325.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G27_25",
+      "xMm": 337.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G28_25",
+      "xMm": 350.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G29_25",
+      "xMm": 362.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G30_25",
+      "xMm": 375.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G31_25",
+      "xMm": 387.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G32_25",
+      "xMm": 400.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G33_25",
+      "xMm": 412.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G34_25",
+      "xMm": 425.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G35_25",
+      "xMm": 437.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G36_25",
+      "xMm": 450.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G37_25",
+      "xMm": 462.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G38_25",
+      "xMm": 475.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G39_25",
+      "xMm": 487.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G40_25",
+      "xMm": 500.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G41_25",
+      "xMm": 512.5,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    },
+    {
+      "id": "G42_25",
+      "xMm": 525.0,
+      "yMm": 312.5,
+      "type": "thread",
+      "thread": "M6x1.0",
+      "diameterMm": 5
+    }
+  ],
+  "manufacturing_released": false
+}

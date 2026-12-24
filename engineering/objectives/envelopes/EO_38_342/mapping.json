@@ -1,0 +1,166 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_38_342",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.extent": [
+            "scale",
+            10,
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "38-342",
+        "name": "10X DIN Semi-Plan Intl Standard Objective",
+        "family": "International Standard Microscope Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.es/p/10x-din-semi-plan-intl-standard-objective/4326/",
+        "spec_url": "https://www.edmundoptics.es/catalog/partnumber/_GridDetails/?partNumberID=4326&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.es/f/international-standard-microscope-objectives/11958/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 10,
+        "na": {
+          "$q": [
+            1,
+            4
+          ]
+        },
+        "wd_mm": 10,
+        "efl_mm": null,
+        "thread": "RMS / 20.32mm x 36 TPI",
+        "parfocal_mm": null,
+        "diameter_mm": 25,
+        "length_mm": {
+          "$q": [
+            387,
+            10
+          ]
+        },
+        "immersion": null,
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Type": "Semi-Plan",
+          "Note": "Designed to include a cover glass with 0.17mm in thickness",
+          "Length excluding Threads (mm)": "38.70",
+          "Maximum Diameter (mm)": "25.0",
+          "Magnification": "10X",
+          "Numerical Aperture NA": "0.25",
+          "Field of View, 18 Diameter Field Eyepiece (mm)": "1.80",
+          "Working Distance (mm)": "10.0",
+          "Mounting Threads": "RMS / 20.32mm x 36 TPI"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "magnification",
+        "usage": "标称倍率 · 配套成像系统的物像尺寸绝对值",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_38_342",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              38701,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              25001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            25,
+            2
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5662,
+        "sha256": "6b5a9954fe3c3815d013127bd7aab42f6fbc1cb28ab5df944c09fe2a4a8a0e18"
+      }
+    }
+  },
+  "models": []
+}

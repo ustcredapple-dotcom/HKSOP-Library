@@ -1,0 +1,6005 @@
+{
+  "id": "vacuum-upper-breadboard-v2",
+  "revision": "V2-b9d80d8a6aa2b5f7f748181a",
+  "units": "mm",
+  "holesMm": [
+    {
+      "id": "A1",
+      "xMm": 38.0,
+      "yMm": 240.0,
+      "through": true,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "A2",
+      "xMm": 162.0,
+      "yMm": 240.0,
+      "through": true,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "A3",
+      "xMm": 38.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "A4",
+      "xMm": 162.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "A5",
+      "xMm": 375.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "counterbore",
+      "diameterMm": 6.6,
+      "counterboreDiameterMm": 11.25,
+      "counterboreDepthMm": 6
+    },
+    {
+      "id": "B1",
+      "xMm": 75.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "clearance",
+      "diameterMm": 5,
+      "diameterToleranceMm": 0.01
+    },
+    {
+      "id": "B2",
+      "xMm": 100.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "clearance",
+      "diameterMm": 5,
+      "diameterToleranceMm": 0.01
+    },
+    {
+      "id": "B3",
+      "xMm": 125.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "clearance",
+      "diameterMm": 5,
+      "diameterToleranceMm": 0.01
+    },
+    {
+      "id": "T001",
+      "xMm": 12.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T002",
+      "xMm": 25.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T003",
+      "xMm": 37.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T004",
+      "xMm": 50.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T005",
+      "xMm": 62.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T006",
+      "xMm": 75.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T007",
+      "xMm": 87.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T008",
+      "xMm": 100.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T009",
+      "xMm": 112.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T010",
+      "xMm": 125.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T011",
+      "xMm": 137.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T012",
+      "xMm": 150.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T013",
+      "xMm": 162.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T014",
+      "xMm": 175.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T015",
+      "xMm": 187.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T016",
+      "xMm": 200.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T017",
+      "xMm": 212.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T018",
+      "xMm": 225.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T019",
+      "xMm": 237.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T020",
+      "xMm": 250.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T021",
+      "xMm": 262.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T022",
+      "xMm": 275.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T023",
+      "xMm": 287.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T024",
+      "xMm": 300.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T025",
+      "xMm": 312.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T026",
+      "xMm": 325.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T027",
+      "xMm": 337.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T028",
+      "xMm": 350.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T029",
+      "xMm": 362.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T030",
+      "xMm": 375.0,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T031",
+      "xMm": 387.5,
+      "yMm": 12.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T032",
+      "xMm": 12.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T033",
+      "xMm": 25.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T034",
+      "xMm": 37.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T035",
+      "xMm": 50.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T036",
+      "xMm": 62.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T037",
+      "xMm": 75.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T038",
+      "xMm": 87.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T039",
+      "xMm": 100.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T040",
+      "xMm": 112.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T041",
+      "xMm": 125.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T042",
+      "xMm": 137.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T043",
+      "xMm": 150.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T044",
+      "xMm": 162.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T045",
+      "xMm": 175.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T046",
+      "xMm": 187.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T047",
+      "xMm": 200.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T048",
+      "xMm": 212.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T049",
+      "xMm": 225.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T050",
+      "xMm": 237.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T051",
+      "xMm": 250.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T052",
+      "xMm": 262.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T053",
+      "xMm": 275.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T054",
+      "xMm": 287.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T055",
+      "xMm": 300.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T056",
+      "xMm": 312.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T057",
+      "xMm": 325.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T058",
+      "xMm": 337.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T059",
+      "xMm": 350.0,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T060",
+      "xMm": 362.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T061",
+      "xMm": 387.5,
+      "yMm": 25.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T062",
+      "xMm": 12.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T063",
+      "xMm": 25.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T064",
+      "xMm": 37.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T065",
+      "xMm": 50.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T066",
+      "xMm": 62.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T067",
+      "xMm": 75.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T068",
+      "xMm": 87.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T069",
+      "xMm": 100.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T070",
+      "xMm": 112.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T071",
+      "xMm": 125.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T072",
+      "xMm": 137.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T073",
+      "xMm": 150.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T074",
+      "xMm": 162.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T075",
+      "xMm": 175.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T076",
+      "xMm": 187.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T077",
+      "xMm": 200.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T078",
+      "xMm": 212.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T079",
+      "xMm": 225.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T080",
+      "xMm": 237.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T081",
+      "xMm": 250.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T082",
+      "xMm": 262.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T083",
+      "xMm": 275.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T084",
+      "xMm": 287.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T085",
+      "xMm": 300.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T086",
+      "xMm": 312.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T087",
+      "xMm": 325.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T088",
+      "xMm": 337.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T089",
+      "xMm": 350.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T090",
+      "xMm": 362.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T091",
+      "xMm": 375.0,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T092",
+      "xMm": 387.5,
+      "yMm": 37.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T093",
+      "xMm": 12.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T094",
+      "xMm": 25.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T095",
+      "xMm": 37.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T096",
+      "xMm": 50.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T097",
+      "xMm": 62.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T098",
+      "xMm": 75.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T099",
+      "xMm": 87.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T100",
+      "xMm": 100.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T101",
+      "xMm": 112.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T102",
+      "xMm": 125.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T103",
+      "xMm": 137.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T104",
+      "xMm": 150.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T105",
+      "xMm": 162.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T106",
+      "xMm": 175.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T107",
+      "xMm": 187.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T108",
+      "xMm": 200.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T109",
+      "xMm": 212.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T110",
+      "xMm": 225.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T111",
+      "xMm": 237.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T112",
+      "xMm": 250.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T113",
+      "xMm": 262.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T114",
+      "xMm": 275.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T115",
+      "xMm": 287.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T116",
+      "xMm": 300.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T117",
+      "xMm": 312.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T118",
+      "xMm": 325.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T119",
+      "xMm": 337.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T120",
+      "xMm": 350.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T121",
+      "xMm": 362.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T122",
+      "xMm": 375.0,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T123",
+      "xMm": 387.5,
+      "yMm": 50.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T124",
+      "xMm": 12.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T125",
+      "xMm": 25.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T126",
+      "xMm": 37.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T127",
+      "xMm": 50.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T128",
+      "xMm": 62.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T129",
+      "xMm": 75.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T130",
+      "xMm": 87.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T131",
+      "xMm": 100.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T132",
+      "xMm": 112.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T133",
+      "xMm": 125.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T134",
+      "xMm": 137.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T135",
+      "xMm": 150.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T136",
+      "xMm": 162.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T137",
+      "xMm": 175.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T138",
+      "xMm": 187.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T139",
+      "xMm": 200.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T140",
+      "xMm": 212.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T141",
+      "xMm": 225.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T142",
+      "xMm": 237.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T143",
+      "xMm": 250.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T144",
+      "xMm": 262.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T145",
+      "xMm": 275.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T146",
+      "xMm": 287.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T147",
+      "xMm": 300.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T148",
+      "xMm": 312.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T149",
+      "xMm": 325.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T150",
+      "xMm": 337.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T151",
+      "xMm": 350.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T152",
+      "xMm": 362.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T153",
+      "xMm": 375.0,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T154",
+      "xMm": 387.5,
+      "yMm": 62.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T155",
+      "xMm": 12.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T156",
+      "xMm": 25.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T157",
+      "xMm": 37.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T158",
+      "xMm": 50.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T159",
+      "xMm": 62.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T160",
+      "xMm": 75.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T161",
+      "xMm": 87.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T162",
+      "xMm": 100.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T163",
+      "xMm": 112.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T164",
+      "xMm": 125.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T165",
+      "xMm": 137.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T166",
+      "xMm": 150.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T167",
+      "xMm": 162.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T168",
+      "xMm": 175.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T169",
+      "xMm": 187.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T170",
+      "xMm": 200.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T171",
+      "xMm": 212.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T172",
+      "xMm": 225.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T173",
+      "xMm": 237.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T174",
+      "xMm": 250.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T175",
+      "xMm": 262.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T176",
+      "xMm": 275.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T177",
+      "xMm": 287.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T178",
+      "xMm": 300.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T179",
+      "xMm": 312.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T180",
+      "xMm": 325.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T181",
+      "xMm": 337.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T182",
+      "xMm": 350.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T183",
+      "xMm": 362.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T184",
+      "xMm": 375.0,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T185",
+      "xMm": 387.5,
+      "yMm": 75.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T186",
+      "xMm": 12.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T187",
+      "xMm": 25.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T188",
+      "xMm": 37.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T189",
+      "xMm": 50.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T190",
+      "xMm": 62.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T191",
+      "xMm": 75.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T192",
+      "xMm": 87.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T193",
+      "xMm": 100.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T194",
+      "xMm": 112.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T195",
+      "xMm": 125.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T196",
+      "xMm": 137.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T197",
+      "xMm": 150.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T198",
+      "xMm": 162.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T199",
+      "xMm": 175.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T200",
+      "xMm": 187.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T201",
+      "xMm": 200.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T202",
+      "xMm": 212.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T203",
+      "xMm": 225.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T204",
+      "xMm": 237.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T205",
+      "xMm": 250.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T206",
+      "xMm": 262.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T207",
+      "xMm": 275.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T208",
+      "xMm": 287.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T209",
+      "xMm": 300.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T210",
+      "xMm": 312.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T211",
+      "xMm": 325.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T212",
+      "xMm": 337.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T213",
+      "xMm": 350.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T214",
+      "xMm": 362.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T215",
+      "xMm": 375.0,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T216",
+      "xMm": 387.5,
+      "yMm": 87.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T217",
+      "xMm": 12.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T218",
+      "xMm": 25.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T219",
+      "xMm": 50.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T220",
+      "xMm": 62.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T221",
+      "xMm": 87.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T222",
+      "xMm": 112.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T223",
+      "xMm": 137.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T224",
+      "xMm": 150.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T225",
+      "xMm": 175.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T226",
+      "xMm": 187.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T227",
+      "xMm": 200.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T228",
+      "xMm": 212.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T229",
+      "xMm": 225.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T230",
+      "xMm": 237.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T231",
+      "xMm": 250.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T232",
+      "xMm": 262.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T233",
+      "xMm": 275.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T234",
+      "xMm": 287.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T235",
+      "xMm": 300.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T236",
+      "xMm": 312.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T237",
+      "xMm": 325.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T238",
+      "xMm": 337.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T239",
+      "xMm": 350.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T240",
+      "xMm": 362.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T241",
+      "xMm": 375.0,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T242",
+      "xMm": 387.5,
+      "yMm": 100.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T243",
+      "xMm": 12.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T244",
+      "xMm": 25.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T245",
+      "xMm": 37.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T246",
+      "xMm": 50.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T247",
+      "xMm": 62.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T248",
+      "xMm": 75.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T249",
+      "xMm": 125.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T250",
+      "xMm": 137.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T251",
+      "xMm": 150.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T252",
+      "xMm": 162.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T253",
+      "xMm": 175.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T254",
+      "xMm": 187.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T255",
+      "xMm": 200.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T256",
+      "xMm": 212.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T257",
+      "xMm": 225.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T258",
+      "xMm": 237.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T259",
+      "xMm": 250.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T260",
+      "xMm": 262.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T261",
+      "xMm": 275.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T262",
+      "xMm": 287.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T263",
+      "xMm": 300.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T264",
+      "xMm": 312.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T265",
+      "xMm": 325.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T266",
+      "xMm": 337.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T267",
+      "xMm": 350.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T268",
+      "xMm": 362.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T269",
+      "xMm": 375.0,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T270",
+      "xMm": 387.5,
+      "yMm": 112.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T271",
+      "xMm": 12.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T272",
+      "xMm": 25.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T273",
+      "xMm": 37.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T274",
+      "xMm": 50.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T275",
+      "xMm": 150.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T276",
+      "xMm": 162.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T277",
+      "xMm": 175.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T278",
+      "xMm": 187.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T279",
+      "xMm": 200.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T280",
+      "xMm": 212.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T281",
+      "xMm": 225.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T282",
+      "xMm": 237.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T283",
+      "xMm": 250.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T284",
+      "xMm": 262.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T285",
+      "xMm": 275.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T286",
+      "xMm": 287.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T287",
+      "xMm": 300.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T288",
+      "xMm": 312.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T289",
+      "xMm": 325.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T290",
+      "xMm": 337.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T291",
+      "xMm": 350.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T292",
+      "xMm": 362.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T293",
+      "xMm": 375.0,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T294",
+      "xMm": 387.5,
+      "yMm": 125.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T295",
+      "xMm": 12.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T296",
+      "xMm": 25.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T297",
+      "xMm": 37.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T298",
+      "xMm": 162.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T299",
+      "xMm": 175.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T300",
+      "xMm": 187.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T301",
+      "xMm": 200.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T302",
+      "xMm": 212.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T303",
+      "xMm": 225.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T304",
+      "xMm": 237.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T305",
+      "xMm": 250.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T306",
+      "xMm": 262.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T307",
+      "xMm": 275.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T308",
+      "xMm": 287.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T309",
+      "xMm": 300.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T310",
+      "xMm": 312.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T311",
+      "xMm": 325.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T312",
+      "xMm": 337.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T313",
+      "xMm": 350.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T314",
+      "xMm": 362.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T315",
+      "xMm": 375.0,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T316",
+      "xMm": 387.5,
+      "yMm": 137.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T317",
+      "xMm": 12.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T318",
+      "xMm": 25.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T319",
+      "xMm": 175.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T320",
+      "xMm": 187.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T321",
+      "xMm": 200.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T322",
+      "xMm": 212.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T323",
+      "xMm": 225.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T324",
+      "xMm": 237.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T325",
+      "xMm": 250.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T326",
+      "xMm": 262.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T327",
+      "xMm": 275.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T328",
+      "xMm": 287.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T329",
+      "xMm": 300.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T330",
+      "xMm": 312.5,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T331",
+      "xMm": 325.0,
+      "yMm": 150.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T332",
+      "xMm": 12.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T333",
+      "xMm": 25.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T334",
+      "xMm": 175.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T335",
+      "xMm": 187.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T336",
+      "xMm": 200.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T337",
+      "xMm": 212.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T338",
+      "xMm": 225.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T339",
+      "xMm": 237.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T340",
+      "xMm": 250.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T341",
+      "xMm": 262.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T342",
+      "xMm": 275.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T343",
+      "xMm": 287.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T344",
+      "xMm": 300.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T345",
+      "xMm": 312.5,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T346",
+      "xMm": 325.0,
+      "yMm": 162.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T347",
+      "xMm": 12.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T348",
+      "xMm": 25.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T349",
+      "xMm": 175.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T350",
+      "xMm": 187.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T351",
+      "xMm": 200.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T352",
+      "xMm": 212.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T353",
+      "xMm": 225.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T354",
+      "xMm": 237.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T355",
+      "xMm": 250.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T356",
+      "xMm": 262.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T357",
+      "xMm": 275.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T358",
+      "xMm": 287.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T359",
+      "xMm": 300.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T360",
+      "xMm": 312.5,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T361",
+      "xMm": 325.0,
+      "yMm": 175.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T362",
+      "xMm": 12.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T363",
+      "xMm": 25.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T364",
+      "xMm": 175.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T365",
+      "xMm": 187.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T366",
+      "xMm": 200.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T367",
+      "xMm": 212.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T368",
+      "xMm": 225.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T369",
+      "xMm": 237.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T370",
+      "xMm": 250.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T371",
+      "xMm": 262.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T372",
+      "xMm": 275.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T373",
+      "xMm": 287.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T374",
+      "xMm": 300.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T375",
+      "xMm": 312.5,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T376",
+      "xMm": 325.0,
+      "yMm": 187.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T377",
+      "xMm": 12.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T378",
+      "xMm": 25.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T379",
+      "xMm": 175.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T380",
+      "xMm": 187.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T381",
+      "xMm": 200.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T382",
+      "xMm": 212.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T383",
+      "xMm": 225.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T384",
+      "xMm": 237.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T385",
+      "xMm": 250.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T386",
+      "xMm": 262.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T387",
+      "xMm": 275.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T388",
+      "xMm": 287.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T389",
+      "xMm": 300.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T390",
+      "xMm": 312.5,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T391",
+      "xMm": 325.0,
+      "yMm": 200.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T392",
+      "xMm": 12.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T393",
+      "xMm": 25.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T394",
+      "xMm": 175.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T395",
+      "xMm": 187.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T396",
+      "xMm": 200.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T397",
+      "xMm": 212.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T398",
+      "xMm": 225.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T399",
+      "xMm": 237.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T400",
+      "xMm": 250.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T401",
+      "xMm": 262.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T402",
+      "xMm": 275.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T403",
+      "xMm": 287.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T404",
+      "xMm": 300.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T405",
+      "xMm": 312.5,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T406",
+      "xMm": 325.0,
+      "yMm": 212.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T407",
+      "xMm": 12.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T408",
+      "xMm": 25.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T409",
+      "xMm": 175.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T410",
+      "xMm": 187.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T411",
+      "xMm": 200.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T412",
+      "xMm": 212.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T413",
+      "xMm": 225.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T414",
+      "xMm": 237.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T415",
+      "xMm": 250.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T416",
+      "xMm": 262.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T417",
+      "xMm": 275.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T418",
+      "xMm": 287.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T419",
+      "xMm": 300.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T420",
+      "xMm": 312.5,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T421",
+      "xMm": 325.0,
+      "yMm": 225.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T422",
+      "xMm": 12.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T423",
+      "xMm": 25.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T424",
+      "xMm": 175.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T425",
+      "xMm": 187.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T426",
+      "xMm": 200.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T427",
+      "xMm": 212.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T428",
+      "xMm": 225.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T429",
+      "xMm": 237.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T430",
+      "xMm": 250.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T431",
+      "xMm": 262.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T432",
+      "xMm": 275.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T433",
+      "xMm": 287.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T434",
+      "xMm": 300.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T435",
+      "xMm": 312.5,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T436",
+      "xMm": 325.0,
+      "yMm": 237.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T437",
+      "xMm": 175.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T438",
+      "xMm": 187.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T439",
+      "xMm": 200.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T440",
+      "xMm": 212.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T441",
+      "xMm": 225.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T442",
+      "xMm": 237.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T443",
+      "xMm": 250.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T444",
+      "xMm": 262.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T445",
+      "xMm": 275.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T446",
+      "xMm": 287.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T447",
+      "xMm": 300.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T448",
+      "xMm": 312.5,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T449",
+      "xMm": 325.0,
+      "yMm": 250.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T450",
+      "xMm": 175.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T451",
+      "xMm": 187.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T452",
+      "xMm": 200.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T453",
+      "xMm": 212.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T454",
+      "xMm": 225.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T455",
+      "xMm": 237.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T456",
+      "xMm": 250.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T457",
+      "xMm": 262.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T458",
+      "xMm": 275.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T459",
+      "xMm": 287.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T460",
+      "xMm": 300.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T461",
+      "xMm": 312.5,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T462",
+      "xMm": 325.0,
+      "yMm": 262.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T463",
+      "xMm": 175.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T464",
+      "xMm": 187.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T465",
+      "xMm": 200.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T466",
+      "xMm": 212.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T467",
+      "xMm": 225.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T468",
+      "xMm": 237.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T469",
+      "xMm": 250.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T470",
+      "xMm": 262.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T471",
+      "xMm": 275.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T472",
+      "xMm": 287.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T473",
+      "xMm": 300.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T474",
+      "xMm": 312.5,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T475",
+      "xMm": 325.0,
+      "yMm": 275.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T476",
+      "xMm": 175.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T477",
+      "xMm": 187.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T478",
+      "xMm": 200.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T479",
+      "xMm": 212.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T480",
+      "xMm": 225.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T481",
+      "xMm": 237.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T482",
+      "xMm": 250.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T483",
+      "xMm": 262.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T484",
+      "xMm": 275.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T485",
+      "xMm": 287.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T486",
+      "xMm": 300.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T487",
+      "xMm": 312.5,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T488",
+      "xMm": 325.0,
+      "yMm": 287.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T489",
+      "xMm": 175.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T490",
+      "xMm": 187.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T491",
+      "xMm": 200.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T492",
+      "xMm": 212.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T493",
+      "xMm": 225.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T494",
+      "xMm": 237.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T495",
+      "xMm": 250.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T496",
+      "xMm": 262.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T497",
+      "xMm": 275.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T498",
+      "xMm": 287.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T499",
+      "xMm": 300.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T500",
+      "xMm": 312.5,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T501",
+      "xMm": 325.0,
+      "yMm": 300.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T502",
+      "xMm": 175.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T503",
+      "xMm": 187.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T504",
+      "xMm": 200.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T505",
+      "xMm": 212.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T506",
+      "xMm": 225.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T507",
+      "xMm": 237.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T508",
+      "xMm": 250.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T509",
+      "xMm": 262.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T510",
+      "xMm": 275.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T511",
+      "xMm": 287.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T512",
+      "xMm": 300.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T513",
+      "xMm": 312.5,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T514",
+      "xMm": 325.0,
+      "yMm": 312.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T515",
+      "xMm": 175.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T516",
+      "xMm": 187.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T517",
+      "xMm": 200.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T518",
+      "xMm": 212.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T519",
+      "xMm": 225.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T520",
+      "xMm": 237.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T521",
+      "xMm": 250.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T522",
+      "xMm": 262.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T523",
+      "xMm": 275.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T524",
+      "xMm": 287.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T525",
+      "xMm": 300.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T526",
+      "xMm": 312.5,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T527",
+      "xMm": 325.0,
+      "yMm": 325.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T528",
+      "xMm": 175.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T529",
+      "xMm": 187.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T530",
+      "xMm": 200.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T531",
+      "xMm": 212.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T532",
+      "xMm": 225.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T533",
+      "xMm": 237.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T534",
+      "xMm": 250.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T535",
+      "xMm": 262.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T536",
+      "xMm": 275.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T537",
+      "xMm": 287.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T538",
+      "xMm": 300.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T539",
+      "xMm": 312.5,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T540",
+      "xMm": 325.0,
+      "yMm": 337.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T541",
+      "xMm": 175.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T542",
+      "xMm": 187.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T543",
+      "xMm": 200.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T544",
+      "xMm": 212.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T545",
+      "xMm": 225.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T546",
+      "xMm": 237.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T547",
+      "xMm": 250.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T548",
+      "xMm": 262.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T549",
+      "xMm": 275.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T550",
+      "xMm": 287.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T551",
+      "xMm": 300.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T552",
+      "xMm": 312.5,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T553",
+      "xMm": 325.0,
+      "yMm": 350.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T554",
+      "xMm": 175.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T555",
+      "xMm": 187.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T556",
+      "xMm": 200.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T557",
+      "xMm": 212.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T558",
+      "xMm": 225.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T559",
+      "xMm": 237.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T560",
+      "xMm": 250.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T561",
+      "xMm": 262.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T562",
+      "xMm": 275.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T563",
+      "xMm": 287.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T564",
+      "xMm": 300.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T565",
+      "xMm": 312.5,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T566",
+      "xMm": 325.0,
+      "yMm": 362.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T567",
+      "xMm": 175.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T568",
+      "xMm": 187.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T569",
+      "xMm": 200.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T570",
+      "xMm": 212.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T571",
+      "xMm": 225.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T572",
+      "xMm": 237.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T573",
+      "xMm": 250.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T574",
+      "xMm": 262.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T575",
+      "xMm": 275.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T576",
+      "xMm": 287.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T577",
+      "xMm": 300.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T578",
+      "xMm": 312.5,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T579",
+      "xMm": 325.0,
+      "yMm": 375.0,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T580",
+      "xMm": 175.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T581",
+      "xMm": 187.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T582",
+      "xMm": 200.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T583",
+      "xMm": 212.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T584",
+      "xMm": 225.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T585",
+      "xMm": 237.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T586",
+      "xMm": 250.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T587",
+      "xMm": 262.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T588",
+      "xMm": 275.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T589",
+      "xMm": 287.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T590",
+      "xMm": 300.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T591",
+      "xMm": 312.5,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    },
+    {
+      "id": "T592",
+      "xMm": 325.0,
+      "yMm": 387.5,
+      "through": true,
+      "type": "thread",
+      "diameterMm": 6,
+      "drillDiameterMm": 5,
+      "thread": "M6x1.0"
+    }
+  ],
+  "manufacturing_released": false
+}

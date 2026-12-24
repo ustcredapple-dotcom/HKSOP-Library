@@ -1,0 +1,178 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "ENV_EO_86_830",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              18,
+              5
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "source_id": "EO_86_830",
+        "sku": "86-830",
+        "vendor": "Edmund Optics",
+        "url": "https://www.edmundoptics.in/p/olympus-lmplfln-bd-50x-objective/29239/",
+        "source_sha256": "117a32710a9c19602c697c464a80805cf3af94e834a56637354be4da99279c5f",
+        "geometry": "envelope",
+        "cad_method": "bounding_cylinder",
+        "geometry_scope": "光机布局预审的无孔占位实体。未还原装配肩位、螺纹、内部结构或通光面，不能用来确认装配、干涉、有效口径或生产。",
+        "axis_reference": "局部 X 为镜筒轴线，X=0 为轴向中点，Y=0、Z=半径为光轴，Z=0 为包络底切面。",
+        "placementAllowed": false,
+        "physical_front_back": "unknown",
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "r1_reference_height_mm": 16,
+        "r1_axial_span_mm": [
+          {
+            "$q": [
+              -98,
+              5
+            ]
+          },
+          {
+            "$q": [
+              98,
+              5
+            ]
+          }
+        ],
+        "r1_sampled_radius_mm": 16,
+        "radial_allowance_mm": {
+          "$q": [
+            3,
+            100
+          ]
+        },
+        "round_up_mm": {
+          "$q": [
+            1,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            1603,
+            50
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            196,
+            5
+          ]
+        },
+        "usage": "仅沿用原物镜的名义光学算例，圆柱仅供空间预留。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "ENV_EO_86_830",
+        "revision": "ENV-R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              196,
+              5
+            ]
+          },
+          {
+            "$q": [
+              1603,
+              50
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            1603,
+            100
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5713,
+        "sha256": "34a14a8ced1addc016b568387177129ba9ba924455f776f85e215d7973ade028"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

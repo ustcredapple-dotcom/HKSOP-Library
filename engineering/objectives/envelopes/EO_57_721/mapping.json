@@ -1,0 +1,182 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_57_721",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "extent": "um",
+      "minimum": "um",
+      "maximum": "um"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "extent": 10
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.minimum": [
+            "scale",
+            {
+              "$q": [
+                4,
+                5
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ],
+          "O.maximum": [
+            "scale",
+            {
+              "$q": [
+                7,
+                5
+              ]
+            },
+            "um",
+            "um",
+            "I.extent"
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "57-721",
+        "name": "K2 Close-Focus Objective CF-1/B",
+        "family": "Infinity K2/DistaMax™ Long Distance Video Microscopes",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.ca/p/k2-close-focus-objective-cf-1b/14650/",
+        "spec_url": "https://www.edmundoptics.ca/catalog/partnumber/_GridDetails/?partNumberID=14650&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.ca/f/infinity-k2distamaxtrade-long-distance-video-microscopes/11641/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": null,
+        "na": null,
+        "wd_mm": null,
+        "efl_mm": null,
+        "thread": null,
+        "parfocal_mm": null,
+        "diameter_mm": 58,
+        "length_mm": 53,
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Type": "Lens Accessory",
+          "Length (mm)": "53.00",
+          "Maximum Diameter (mm)": "58.0",
+          "Horizontal Field of View, 1/2\" Sensor": "4.6 - 9.0mm",
+          "Working Distance (mm)": "228 - 388",
+          "Magnification": "1.4X - 0.80X",
+          "Numerical Aperture (NA) Range": "0.083 - 0.049",
+          "Diameter of Compatible Optics (mm)": "49"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": [
+          {
+            "$q": [
+              4,
+              5
+            ]
+          },
+          {
+            "$q": [
+              7,
+              5
+            ]
+          }
+        ],
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "仅按商品页外径及长度建立圆柱占位。未给螺纹伸出量及实际肩位。",
+        "model": "range",
+        "usage": "配套系统标称倍率范围 · 物像尺寸上下限",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_57_721",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              53001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              58001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 29,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5637,
+        "sha256": "2e3495bd02b3afe39dee42bdd0d54eafe3a74d9e0bc257bd78c8f3d36b35dcb6"
+      }
+    }
+  },
+  "models": []
+}

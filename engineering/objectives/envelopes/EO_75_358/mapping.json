@@ -1,0 +1,205 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_75_358",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 2
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "75-358",
+        "name": "100X Oil Immersion Objective, CFI Plan Achromatic",
+        "family": "Nikon CFI Plan Achromat Objectives",
+        "manufacturer": "Nikon",
+        "url": "https://www.edmundoptics.com.au/p/100x-oil-immersion-objective-cfi-plan-achromatic/57184/",
+        "spec_url": "https://www.edmundoptics.com.au/catalog/partnumber/_GridDetails/?partNumberID=57184&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/nikon-cfi-plan-achromat-objectives/40282/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 100,
+        "na": {
+          "$q": [
+            5,
+            4
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            1,
+            5
+          ]
+        },
+        "efl_mm": 2,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            5987,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            55,
+            2
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            5967,
+            100
+          ]
+        },
+        "immersion": "Oil",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "MRL01903",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 200mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Nikon",
+          "Field of View (mm)": "0.22",
+          "Length excluding Threads (mm)": "59.67",
+          "Maximum Diameter (mm)": "27.5",
+          "Weight (g)": "170",
+          "Compatible Cover Glass Thickness (mm)": "0.17",
+          "Horizontal Field of View, 1/2\" Sensor": "0.064",
+          "Horizontal Field of View, 2/3\" Sensor": "0.088",
+          "Magnification": "100X",
+          "Numerical Aperture NA": "1.25",
+          "Working Distance (mm)": "0.2",
+          "Field Number (mm)": "22",
+          "Parfocal Length (mm)": "59.87",
+          "Immersion Liquid": "Oil",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M25 x 0.75"
+        },
+        "efl_basis": "derived",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_75_358",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              59671,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              27501,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            55,
+            4
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5685,
+        "sha256": "278fbda1a81defdc38cbb39bfd75a5bf841ec7fea9c55d4d0bbe441426255233"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

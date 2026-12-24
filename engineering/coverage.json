@@ -1,0 +1,80 @@
+{
+  "custom": {
+    "rows": 300,
+    "step": 300,
+    "drawing": 292,
+    "reference_step": 0,
+    "bom": 0,
+    "projections": {
+      "first_angle": 207,
+      "third_angle": 39,
+      "unknown": 46
+    }
+  },
+  "kits": {
+    "rows": 361,
+    "step": 6,
+    "drawing": 0,
+    "reference_step": 308,
+    "bom": 355,
+    "projections": {}
+  },
+  "boards": {
+    "rows": 33,
+    "step": 18,
+    "drawing": 13,
+    "reference_step": 0,
+    "bom": 0,
+    "projections": {
+      "first_angle": 6,
+      "third_angle": 5,
+      "unknown": 2
+    }
+  },
+  "others": {
+    "rows": 287,
+    "step": 0,
+    "drawing": 0,
+    "reference_step": 231,
+    "bom": 0,
+    "projections": {}
+  },
+  "primary_parts": {
+    "rows": 288,
+    "step": 288,
+    "drawing": 288,
+    "reference_step": 0,
+    "bom": 0,
+    "projections": {
+      "first_angle": 203,
+      "third_angle": 39,
+      "unknown": 46
+    }
+  },
+  "primary_kits": {
+    "rows": 352,
+    "step": 3,
+    "drawing": 0,
+    "reference_step": 302,
+    "bom": 346,
+    "projections": {}
+  },
+  "board_holes": 15818,
+  "suppliers": {
+    "components": {
+      "product": 111,
+      "family": 128
+    },
+    "lbtek": {
+      "product": 89
+    },
+    "lbtek_candidates": {
+      "product": 28
+    },
+    "records": {
+      "family": 6,
+      "product": 3
+    }
+  },
+  "manufacturing_released": false
+}

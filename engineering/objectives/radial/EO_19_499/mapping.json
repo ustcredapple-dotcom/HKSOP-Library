@@ -1,0 +1,190 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_19_499",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "requiredNA": "1",
+      "marginNA": "1"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "requiredNA": {
+            "$q": [
+              1,
+              100
+            ]
+          }
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.marginNA": [
+            "+",
+            {
+              "$q": [
+                4,
+                5
+              ]
+            },
+            [
+              "scale",
+              -1,
+              "1",
+              "1",
+              "I.requiredNA"
+            ]
+          ]
+        }
+      }
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "19-499",
+        "name": "1064nm, 0.80 NA, foXXus Multi-Focus Objective | foXXus_0.015-0.047_NA0.8_1064",
+        "family": "AdlOptica foXXus Multi-Focus Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.co.kr/p/1064nm-080-na-foxxus-multi-focus-objective-foxxus0015-0047na081064/46385/",
+        "spec_url": "https://www.edmundoptics.co.kr/catalog/partnumber/_GridDetails/?partNumberID=46385&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/adloptica-foxxus-multi-focus-objectives/39811/",
+        "step_url": "https://www.edmundoptics.fr/document/download/518481",
+        "drawing_url": "https://www.edmundoptics.co.kr/document/download/518478",
+        "mag": null,
+        "na": {
+          "$q": [
+            4,
+            5
+          ]
+        },
+        "wd_mm": 1,
+        "efl_mm": {
+          "$q": [
+            81,
+            10
+          ]
+        },
+        "thread": "C-Mount",
+        "parfocal_mm": null,
+        "diameter_mm": {
+          "$q": [
+            69,
+            2
+          ]
+        },
+        "length_mm": {
+          "$q": [
+            198,
+            5
+          ]
+        },
+        "immersion": null,
+        "conjugate": null,
+        "specs": {
+          "Model Number": "foXXus_0.015-0.047_NA0.8_1064",
+          "Type": "Objective",
+          "Field of View (°)": "±1",
+          "Note": "Includes foXXus objective and pre-mounted protective window ( #19-500 )",
+          "Length (mm)": "39.60",
+          "Clear Aperture CA (mm)": "12.9",
+          "Diameter (mm)": "34.50",
+          "Focal Length FL (mm)": "8.10",
+          "Numerical Aperture NA": "0.80",
+          "Working Distance (mm)": "1.0",
+          "Design Wavelength DWL (nm)": "1064",
+          "Beam Diameter (mm)": "12.9 (maximum)",
+          "Mount": "C-Mount"
+        },
+        "efl_basis": null,
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "ef6f3c62a98ca22496c5992b97ad04f8a880b0ca41fbbab0c81237afd1c6ef4b",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "na",
+        "usage": "仅计算样品侧标称 NA 余量",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_19_499",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              45751,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              34601,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            173,
+            10
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 261617,
+        "sha256": "ea1742604c14bff2bd54b67406d31bbba6e0abaef2f5197326a0fb457a996457"
+      }
+    }
+  },
+  "models": []
+}

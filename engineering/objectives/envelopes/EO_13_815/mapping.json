@@ -1,0 +1,199 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_13_815",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 33
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "13-815",
+        "name": "5X ZEISS A-Plan Objective",
+        "family": "ZEISS A-Plan Infinity Corrected Objectives",
+        "manufacturer": "Zeiss",
+        "url": "https://www.edmundoptics.es/p/5x-zeiss-a-plan-objective/42355/",
+        "spec_url": "https://www.edmundoptics.es/catalog/partnumber/_GridDetails/?partNumberID=42355&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.eu/f/zeiss-a-plan-objectives/39628/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 5,
+        "na": {
+          "$q": [
+            3,
+            25
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            101,
+            10
+          ]
+        },
+        "efl_mm": 33,
+        "thread": "M27 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            2253,
+            50
+          ]
+        },
+        "diameter_mm": 30,
+        "length_mm": {
+          "$q": [
+            174,
+            5
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "421030-9900-000",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 164.50mm",
+          "Type": "Microscope Objective",
+          "Typical Applications": "Fluorescence, BrightField",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Zeiss",
+          "Field of View (mm)": "4.6",
+          "Length excluding Threads (mm)": "34.80",
+          "Maximum Diameter (mm)": "30",
+          "Weight (g)": "143",
+          "Compatible Cover Glass Thickness (mm)": "0.17",
+          "Focal Length FL (mm)": "33.00",
+          "Magnification": "5X",
+          "Numerical Aperture NA": "0.12",
+          "Resolving Power (μm)": "2.3",
+          "Depth of Field (μm)": "19.10",
+          "Working Distance (mm)": "10.1",
+          "Wavelength Range (nm)": "480 - 650",
+          "Field Number (mm)": "23",
+          "Parfocal Length (mm)": "45.06",
+          "Immersion Liquid": "N/A",
+          "Mounting Threads": "M27 x 0.75",
+          "Operating Temperature (°C)": "+10 to +40",
+          "Operating Humidity": "75% at 35°C"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_13_815",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              34801,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              30001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 15,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5638,
+        "sha256": "26562338c313c00eb2ae4516336b17b350275411c5d808e476005a3032cc2184"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

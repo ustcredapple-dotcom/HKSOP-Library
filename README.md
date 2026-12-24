@@ -1,5 +1,7 @@
 # HKSOP Library
 
+**[工程资料与按光路导出](engineering/README.md)** · [自制件 STEP 和图纸](engineering/parts.md) · [商购件](engineering/buy.md) · [套件和数量](engineering/kits.md) · [物镜](engineering/objectives.md) · [缺项](engineering/gaps.md)
+
 **按 ID 找器件，按端口找能力，按证据决定能否用于设计。** 日常摆放以完整模块为单位。例如光高 62.5 mm 和 75 mm 的两个装配版本应保留各自的几何、映射和版本。镜片提供光学性质，镜架提供可调范围，执行器提供控制能力。
 
 [镜架选型与一英寸通用杆](docs/mirror-mounts.zh-CN.md) · [公开目录](hksop_library/directory.json) · [光学映射词典](docs/maps.zh-CN.md) · [28 类关系](hksop_library/families.json) · [LBTEK 选择表](hksop_library/lbtek.json) · [封装接口](docs/module.md) · [可调器件与回装](docs/mounts.zh-CN.md)
@@ -20,7 +22,7 @@ Layer 与 Creator 共用[逐站交接合同](docs/mounts.zh-CN.md#逐站交接�
 | `lbtek_candidates` | 28 个另行整理的厂家候选及产品链接 | 查证候选，两项厚度冲突保留，未自动绑定任何组件 |
 | [`objectives`](#商用物镜与三压电镜架) | 471 个物镜料号，关联 455 个名义装配 | 查物镜、转接件和镜架，运行正算或读取本地模块 |
 
-这些索引存在重叠，不能相加作为库存。公开目录按字段选取，不包含实验项目源文件、私有 CAD、生产图、厂商附件或完整装配清单。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
+这些索引存在重叠，不能相加作为库存。轻量目录按字段选取。仓库的 engineering 目录另附自制模型、图纸、套件物料及采购证据。厂家名称和链接用于核对来源，产品性能按对应型号、波段和使用条件复核。
 
 ## 选择镜架
 
@@ -50,7 +52,7 @@ hksop-library show hiwonder-buslinker-v3
 - 在 144 个主选 ID 中，137 个提供非空孔位。主选与备选合计 207 个有孔位，全目录含历史条目共 252 个有孔位。没有给出的字段保留未知，不能由另一个型号补齐。`status` 为 `blocked` 或 `reference` 的套件不能按已有可用装配参与验收。
 - `mountingHoleOffsetsMm` 和 `opticalCenterMm` 都在同一个安装基准下。旋转套件时一起旋转。落孔后按光心计算传播。UMA1 的柱轴与光心可能有偏移。以各装配的实际光面基准为准。后置 MFT 头的参考点沿局部 Y 偏 9.55 mm。
 - `collisionBoundsMm` 给出向外取到 0.1 mm 的静态矩形，适合早期排除冲突。实际外形、运动范围、工具与光束净空另验。`opticalSlots` 只保留几何选配信息。镜架、所装光学件和实测标定各自有独立证据。
-- 已登记板型有明确 `pitchMm` 和 `edgeOffsetMm` 时保留这两项。真实板的缺孔、沉孔和禁用区仍需读对应版本的完整孔表。此公开目录不分发原始 CAD、投影、生产图或实验装配表。
+- 已登记板型有明确 `pitchMm` 和 `edgeOffsetMm` 时保留这两项。真实板的缺孔、沉孔和禁用区仍需读对应版本的完整孔表。参见[逐孔表和板件图](engineering/boards.md)。
 
 ## 原件微调
 

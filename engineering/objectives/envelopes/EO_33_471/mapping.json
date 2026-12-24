@@ -1,0 +1,202 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_33_471",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 4
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "33-471",
+        "name": "40X DIN Semi-Plan, Finite Intl Standard Objective",
+        "family": "International Standard Microscope Objectives",
+        "manufacturer": null,
+        "url": "https://www.edmundoptics.in/p/40x-din-semi-plan-finite-intl-standard-objective/3166/",
+        "spec_url": "https://www.edmundoptics.in/catalog/partnumber/_GridDetails/?partNumberID=3166&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/international-standard-microscope-objectives/11958/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 40,
+        "na": {
+          "$q": [
+            13,
+            20
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            9,
+            20
+          ]
+        },
+        "efl_mm": 4,
+        "thread": "RMS / 20.32mm x 36 TPI",
+        "parfocal_mm": {
+          "$q": [
+            901,
+            20
+          ]
+        },
+        "diameter_mm": 25,
+        "length_mm": {
+          "$q": [
+            222,
+            5
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Finite Conjugate",
+        "specs": {
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 160mm",
+          "Type": "Semi-Plan",
+          "Style": "Finite Conjugate",
+          "Note": "Designed to include a cover glass with 0.17mm in thickness",
+          "Field of View (mm)": "0.5",
+          "Length excluding Threads (mm)": "44.40",
+          "Maximum Diameter (mm)": "25",
+          "Weight (g)": "83.4",
+          "Design Wavelength DWL (nm)": "546",
+          "Focal Length FL (mm)": "4.00",
+          "Magnification": "40X",
+          "Numerical Aperture NA": "0.65",
+          "Depth of Field (μm)": "1.89",
+          "Field of View, 18 Diameter Field Eyepiece (mm)": "0.45",
+          "Working Distance (mm)": "0.45",
+          "Wavelength Range (nm)": "400 - 700",
+          "Field Number (mm)": "20",
+          "Parfocal Length (mm)": "45.05",
+          "Immersion Liquid": "N/A",
+          "Mounting Threads": "RMS / 20.32mm x 36 TPI",
+          "Operating Temperature (°C)": "+10 to +40",
+          "Operating Humidity": "Max 85% at 35°C with no condensation"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_33_471",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              44401,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              25001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            25,
+            2
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5650,
+        "sha256": "893e13d1c1d3aa33922a5516cda1b730cb722ce40fc5633dacf0c1f4fe3fa119"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

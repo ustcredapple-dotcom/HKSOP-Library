@@ -1,0 +1,195 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_MY7X_807",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": {
+            "$q": [
+              267,
+              10
+            ]
+          }
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "MY7X-807",
+        "name": "7.5X Mitutoyo Plan Apochromat Objective, 436 - 656 nm, 0.21 NA, 35 mm WD",
+        "family": "Long Working Distance Objectives",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/my7x-807",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/long-working-distance-objectives",
+        "step_url": "https://media.thorlabs.com/globalassets/items/m/my/my7/my7x-807/ttn190011-e0w.step?v=0116013323",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/m/my/my7/my7x-807/ttn190011-e0w.pdf?v=0116013321",
+        "mag": {
+          "$q": [
+            15,
+            2
+          ]
+        },
+        "na": {
+          "$q": [
+            21,
+            100
+          ]
+        },
+        "wd_mm": 35,
+        "efl_mm": {
+          "$q": [
+            267,
+            10
+          ]
+        },
+        "thread": "W26 x 0.706",
+        "parfocal_mm": 95,
+        "diameter_mm": 34,
+        "length_mm": 65,
+        "immersion": "Air",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "7.5X",
+          "Numerical Aperture (NA)": "0.21",
+          "Working Distance": "35.0 mm",
+          "Parfocal Length": "95 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Threading": "W26 x 0.706",
+          "Threading Depth": "5 mm",
+          "Entrance Pupil Diameter": "11.2 mm",
+          "Effective Focal Length (EFL)": "26.7 mm",
+          "Resolution": "1.6 µm",
+          "Cover Glass Thickness": "0 mm",
+          "Diameter": "34.0 mm",
+          "Length": "65.0 mm",
+          "Wavelength Range": "436 - 656 nm",
+          "Antireflection Coating": "Not Available",
+          "Field of View": "Ø3.2 mm",
+          "Optical Field Number": "24",
+          "Coverslip Correction Collar": "No",
+          "Performance Graphs": "Not Available",
+          "Antireflection Coating Reflectance": "Not Available"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "a94a05c9df9e9c446b608b6fc2f661a13aaa6d582e3a9482e2e5b9cde96dd5b4",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_MY7X_807",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              65001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              34081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            426,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 130873,
+        "sha256": "2cad56f7d37073f378fd4a907faf9a10c6c771838110c5edec3b8ad41a513b33"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

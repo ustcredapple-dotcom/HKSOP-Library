@@ -1,0 +1,303 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "AD_CL52_SM2",
+    "root": "Affine",
+    "mode": "candidate",
+    "units": {
+      "diameter": "mm",
+      "margin": "mm"
+    },
+    "factors": {},
+    "constraints": [],
+    "vectors": {
+      "I": {
+        "v": {
+          "diameter": 2
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Affine": {
+        "op": "expr",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "expr": {
+          "O.margin": [
+            "+",
+            46,
+            [
+              "scale",
+              -1,
+              "mm",
+              "mm",
+              "I.diameter"
+            ]
+          ]
+        }
+      }
+    },
+    "meta": {
+      "hardware": {
+        "objective_side": "Ø52 mm 最大径套筒，3 × M3×0.5 软头紧定螺钉，120° 均布，孔中心距入口 3.5 mm，未装螺钉",
+        "frame_side": "SM2 (2.035″-40) 外牙候选",
+        "seat_to_frame_mm": 12,
+        "OD_mm": 64,
+        "external_stub_mm": 4,
+        "model_spigot_mm": {
+          "$q": [
+            205,
+            4
+          ]
+        },
+        "model_bore_mm": {
+          "$q": [
+            523,
+            10
+          ]
+        },
+        "model_throat_mm": 46,
+        "engagement_zone_mm": 7,
+        "profile_mm": [
+          [
+            -12,
+            {
+              "$q": [
+                157,
+                5
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                -57,
+                5
+              ]
+            },
+            32
+          ],
+          [
+            {
+              "$q": [
+                -1,
+                2
+              ]
+            },
+            32
+          ],
+          [
+            0,
+            {
+              "$q": [
+                63,
+                2
+              ]
+            }
+          ],
+          [
+            0,
+            {
+              "$q": [
+                1007,
+                40
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                13,
+                20
+              ]
+            },
+            {
+              "$q": [
+                1007,
+                40
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                13,
+                20
+              ]
+            },
+            {
+              "$q": [
+                205,
+                8
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                18,
+                5
+              ]
+            },
+            {
+              "$q": [
+                205,
+                8
+              ]
+            }
+          ],
+          [
+            4,
+            {
+              "$q": [
+                1009,
+                40
+              ]
+            }
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            -5,
+            23
+          ],
+          [
+            -5,
+            {
+              "$q": [
+                523,
+                20
+              ]
+            }
+          ],
+          [
+            {
+              "$q": [
+                -294,
+                25
+              ]
+            },
+            {
+              "$q": [
+                523,
+                20
+              ]
+            }
+          ],
+          [
+            -12,
+            {
+              "$q": [
+                26389999999999997,
+                1000000000000000
+              ]
+            }
+          ]
+        ],
+        "clamp": true,
+        "fit": "unknown",
+        "tolerance": "unknown",
+        "notes": "仅名义避让，螺纹用无牙光滑圆柱表示，CAD 避让直径不可作为车牙尺寸。须核实有连续同径圆柱带，套筒按目录最大径试配。通孔只画底孔，紧定件长度、压痕、轴向止脱与同轴度待验。",
+        "frame": "MT-AM2T",
+        "check_frame_mm_mm3": [
+          0,
+          0,
+          "common"
+        ],
+        "placementAllowed": false,
+        "approval": "pending",
+        "installation": "unknown",
+        "module_to_mount": [
+          1,
+          0,
+          0,
+          -4,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          {
+            "$q": [
+              -320000001,
+              10000000
+            ]
+          },
+          0,
+          0,
+          0,
+          1
+        ],
+        "usage": "无牙简化模型最小内径减测试直径。不能用作真实通光验收。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "AD_CL52_SM2",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              16001,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              64001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            320000001,
+            10000000
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 114539,
+        "sha256": "27d9f75eb38ba6702bd47bae7284861676c992a47ae0d434e003b76f01eb81d8"
+      }
+    }
+  },
+  "models": []
+}

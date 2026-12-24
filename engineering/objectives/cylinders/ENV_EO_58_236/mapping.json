@@ -1,0 +1,173 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "ENV_EO_58_236",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 20
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "source_id": "EO_58_236",
+        "sku": "58-236",
+        "vendor": "Edmund Optics",
+        "url": "https://www.edmundoptics.in/p/10x-mitutoyo-plan-apo-hr-infinity-corrected-objective/15149/",
+        "source_sha256": "35477c89300184b6f79c78a93540f4eabad09f625cebe0508114dc90784b1e09",
+        "geometry": "envelope",
+        "cad_method": "bounding_cylinder",
+        "geometry_scope": "光机布局预审的无孔占位实体。未还原装配肩位、螺纹、内部结构或通光面，不能用来确认装配、干涉、有效口径或生产。",
+        "axis_reference": "局部 X 为镜筒轴线，X=0 为轴向中点，Y=0、Z=半径为光轴，Z=0 为包络底切面。",
+        "placementAllowed": false,
+        "physical_front_back": "unknown",
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "r1_reference_height_mm": {
+          "$q": [
+            194375001,
+            10000000
+          ]
+        },
+        "r1_axial_span_mm": [
+          {
+            "$q": [
+              -85,
+              2
+            ]
+          },
+          {
+            "$q": [
+              85,
+              2
+            ]
+          }
+        ],
+        "r1_sampled_radius_mm": {
+          "$q": [
+            39,
+            2
+          ]
+        },
+        "radial_allowance_mm": {
+          "$q": [
+            3,
+            100
+          ]
+        },
+        "round_up_mm": {
+          "$q": [
+            1,
+            100
+          ]
+        },
+        "diameter_mm": {
+          "$q": [
+            1953,
+            50
+          ]
+        },
+        "length_mm": 85,
+        "usage": "仅沿用原物镜的名义光学算例，圆柱仅供空间预留。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "ENV_EO_58_236",
+        "revision": "ENV-R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          85,
+          {
+            "$q": [
+              1953,
+              50
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            1953,
+            100
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5709,
+        "sha256": "d1f3da3066e1e74b8b44d8f5830537d084732d14f77e1ebd1b7a052154f9ecf4"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

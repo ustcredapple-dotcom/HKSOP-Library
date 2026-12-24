@@ -1,0 +1,208 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_LMH_50X_850",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 4
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "LMH-50X-850",
+        "name": "High-Power MicroSpot Focusing Objective with Correction Collar, 50X, 790 - 910 nm, NA = 0.65",
+        "family": "High-Power MicroSpot® Focusing Objectives for VIS and NIR Lasers",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/lmh-50x-850",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/high-power-microspot-r-focusing-objectives-for-vis-and-nir-lasers",
+        "step_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmh/lmh-50x-850/stn051666-e0w.step?v=0116125218",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/l/lm/lmh/lmh-50x-850/stn051666-e0w.pdf?v=0116125216",
+        "mag": 50,
+        "na": {
+          "$q": [
+            13,
+            20
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            23,
+            10
+          ]
+        },
+        "efl_mm": 4,
+        "thread": "RMS",
+        "parfocal_mm": 45,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": null,
+        "conjugate": "Infinity",
+        "specs": {
+          "AR Coating Range": "790 - 910 nm",
+          "Transmission (Typical)": ">95%",
+          "M": "50X",
+          "WD": "2.3 mm",
+          "EFL": "4 mm",
+          "PFL": "45.0 mm",
+          "NA": "0.65",
+          "EP": "5.3 mm",
+          "OFN": "22",
+          "Spot Size": "1.2 µm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Cover Glass Correction": "0.0 - 1.0 mm of Fused Silica",
+          "RMS Thread Depth": "4.5 mm",
+          "Threading": "RMS"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "776140afa530adb9b1dd1d9c63f9a162673005d438a0e2a86eecb2d231288ebb",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "matching_radius_mm": {
+            "$q": [
+              254,
+              25
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                -446237,
+                20000
+              ]
+            },
+            {
+              "$q": [
+                -412237,
+                20000
+              ]
+            }
+          ],
+          "image_side_sign": -1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_LMH_50X_850",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              5903,
+              125
+            ]
+          },
+          {
+            "$q": [
+              30601,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            153,
+            10
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              -1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 294582,
+        "sha256": "49e8163c4bf677551215e2584b34ea6b30df08c7c64e361339c8ec6e709edb9d"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

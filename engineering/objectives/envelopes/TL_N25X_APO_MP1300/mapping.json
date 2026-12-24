@@ -1,0 +1,206 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_N25X_APO_MP1300",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 8
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "N25X-APO-MP1300",
+        "name": "25X Nikon CFI APO LWD Objective, 420 - 1400 nm, 1.10 NA, 2.0 mm WD",
+        "family": "Microscope Objectives, Water Dipping or Immersion",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/n25x-apo-mp1300",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/microscope-objectives-water-dipping-or-immersion",
+        "step_url": "https://media.thorlabs.com/globalassets/items/n/n2/n25/n25x-apo-mp1300/ttn048940-e0w.step?v=0116013346",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/n/n2/n25/n25x-apo-mp1300/ttn048940-e0w.pdf?v=0116013343",
+        "mag": 25,
+        "na": {
+          "$q": [
+            11,
+            10
+          ]
+        },
+        "wd_mm": 2,
+        "efl_mm": 8,
+        "thread": "M32 x 0.75",
+        "parfocal_mm": 75,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": "Water Dipping or Water Immersion (Coverslip)",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "25X",
+          "Manufacturer": "Nikon",
+          "Manufacturer Part #": "MRD77225",
+          "Objective Class": "Apochromat",
+          "Numerical Aperture (NA)": "1.10",
+          "Effective Focal Length (EFL)": "8.0 mm",
+          "Entrance Pupil": "Ø17.6 mm",
+          "Working Distance": "2.0 mm",
+          "Resolution": "0.3 µm",
+          "Parfocal Length": "75 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Coverslip Correction": "0 - 0.17 mm",
+          "Immersion": "Water Dipping or Water Immersion (Coverslip)",
+          "Wavelength Range": "420 - 1400 nm",
+          "Threading": "M32 x 0.75",
+          "Thread Depth": "4.7 mm",
+          "Temperature Range": "-18 - 60 °C (0 - 140 °F)"
+        },
+        "efl_basis": "catalog",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "drawing",
+        "cad_method": "drawing",
+        "source_sha256": "429bb54694610fd4cc0e78dbcbaba0cf3aa03ec77443bf69247f73cda22fdc49",
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "inferred",
+        "thread_evidence": {
+          "nominal_radius_mm": 16,
+          "matching_radius_mm": {
+            "$q": [
+              317,
+              20
+            ]
+          },
+          "sample_x_mm": [
+            {
+              "$q": [
+                693,
+                20
+              ]
+            },
+            {
+              "$q": [
+                787,
+                20
+              ]
+            }
+          ],
+          "image_side_sign": 1,
+          "evidence": "inferred_from_thread_band_only"
+        },
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "原厂 STEP 两传输根仅一根可转换。按该料号图示肩距 74、牙段 4.7、鼻端 Ø6.4、最大径 Ø37.8 mm 简化重建。锥段取 8.3 mm 轴向边界连至最大径，未还原校正环。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_N25X_APO_MP1300",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              78701,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              37801,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            189,
+            10
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 14316,
+        "sha256": "e37ae6b1d7496a6b0a9c2c1cec5321e5d2afca9eba0aaaed6cb45e03f3e7e79a"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

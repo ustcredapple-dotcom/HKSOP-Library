@@ -1,0 +1,194 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_58_517",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 10
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "58-517",
+        "name": "20X Nikon CFI60 TU Plan Epi ELWD Infinity Corrected Obj",
+        "family": "Nikon CFI60 Infinity Corrected Brightfield Objectives",
+        "manufacturer": "Nikon",
+        "url": "https://www.edmundoptics.com.au/p/20x-nikon-cfi60-tu-plan-epi-elwd-infinity-corrected-obj/15371/",
+        "spec_url": "https://www.edmundoptics.com.au/catalog/partnumber/_GridDetails/?partNumberID=15371&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.com.au/f/nikon-cfi60-infinity-corrected-brightfield-objectives/13147/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 20,
+        "na": {
+          "$q": [
+            2,
+            5
+          ]
+        },
+        "wd_mm": 19,
+        "efl_mm": 10,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": 60,
+        "diameter_mm": 29,
+        "length_mm": {
+          "$q": [
+            409,
+            10
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "MUE21200",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 200mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Nikon",
+          "Field of View (mm)": "1.10",
+          "Length excluding Threads (mm)": "40.90",
+          "Maximum Diameter (mm)": "29",
+          "Weight (g)": "90.00",
+          "Horizontal Field of View, 1/2\" Sensor": "0.32mm",
+          "Horizontal Field of View, 2/3\" Sensor": "0.44mm",
+          "Focal Length FL (mm)": "10.00",
+          "Magnification": "20X",
+          "Numerical Aperture NA": "0.40",
+          "Resolving Power (μm)": "0.7",
+          "Depth of Field (μm)": "1.72",
+          "Field of View, 22 Diameter Field Eyepiece (mm)": "1.1",
+          "Field of View, 25 Diameter Field Eyepiece (mm)": "1.25",
+          "Working Distance (mm)": "19.00",
+          "Field Number (mm)": "22",
+          "Parfocal Length (mm)": "60",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M25 x 0.75"
+        },
+        "efl_basis": null,
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_58_517",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              40901,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              29001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            29,
+            2
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5662,
+        "sha256": "bd115c34c8e56c18b5dac50df5bd9c6fa807a16065b8e3c5d3f7ed9ea88d875d"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

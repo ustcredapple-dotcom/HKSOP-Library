@@ -1,0 +1,2276 @@
+{
+  "revision": "R1",
+  "directory_commit": "add019c632ad4f1b6d10aef2f135d2bc38efe66b",
+  "scope": "名义安装外形，尺寸为 mm。所有螺纹按光滑圆柱近似。尺寸表只用于补全相应的几何字段，材料、实际规格、牙深、配合及采购状态待核。",
+  "manufacturing_released": false,
+  "evidence": "nominal",
+  "sources": {
+    "iso4762": "https://fullerfasteners.com/tech/iso-4762-12474-specifications-hex-socket-cap-screws/",
+    "din7984": "https://www.tme.eu/Document/51db4ab3b87cee6ebe7947147359b49a/BN_2844.pdf",
+    "din7991": "https://jmarfont.com/wp-content/uploads/2021/12/ARFONT-7991.pdf",
+    "gn912": "https://live-katalog.ganternorm.com/pdf/ganter/en/912_3.pdf?dispositiontype=attachment",
+    "gn913": "https://live-katalog.ganternorm.com/pdf/ganter/EN/913_5.pdf",
+    "nbk": "https://www.nbk1560.com/en/products/specialscrew/nedzicom/miniaturescrew/SNSS-SD/SNSS-M6-SD/SNSS-M6-10-SD/",
+    "misumi": "https://my.misumi-ec.com/pdf/fa/2014/p2_193.pdf",
+    "directory": "https://github.com/ustcredapple-dotcom/HKSOP-Library/blob/add019c632ad4f1b6d10aef2f135d2bc38efe66b/hksop_library/directory.json#L3130"
+  },
+  "components": {
+    "dpt3-pin-d2x5": {
+      "name": "圆柱定位销 Ø2×5",
+      "model": "Ø2×5",
+      "geometry": "Dowel-D2x5",
+      "file": "models/Dowel-D2x5.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "d11a0f1fd5c0826ede3777da9260f63f48808e95c09c5d70b1d655dae7bfc6f5"
+    },
+    "f1xs-iso4762-m3x16-r1": {
+      "name": "M3×16 内六角圆柱头螺钉 · 上板至台面",
+      "model": "M3×16",
+      "geometry": "Cap-M3x16",
+      "file": "models/Cap-M3x16.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "823336570abb5653bfa789519dfb64a358bf6509ff383014d17cd91cd209753e"
+    },
+    "flir-focus-iso4762-m3x4": {
+      "name": "M3×4 内六角圆柱头螺钉",
+      "model": "M3×4",
+      "geometry": "Cap-M3x4",
+      "file": "models/Cap-M3x4.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "ac4c1c631e1651bc8818ba0887d62cd31b93eef1a298b0346781e7bdedc0552c"
+    },
+    "flxs-iso4762-m3x12-r1": {
+      "name": "M3×12 内六角圆柱头螺钉 · 上板到台面",
+      "model": "M3×12",
+      "geometry": "Cap-M3x12",
+      "file": "models/Cap-M3x12.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "4cbecae8f524c1bb1610550761a8000b0ce2ef6b3f04d85b8fb3bf62b2ccf0a2"
+    },
+    "flxs-iso4762-m4x14-r1": {
+      "name": "M4×14 内六角圆柱头螺钉 · 上板到FLFT2A",
+      "model": "M4×14",
+      "geometry": "Cap-M4x14",
+      "file": "models/Cap-M4x14.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "8813a3c5c48ac11ff942fdc0d6f3af10eff30943dd7348bc5ff66b1ca1db7486"
+    },
+    "ganter-gn9135-m3-3-ku": {
+      "name": "M3×3 POM胶头机米",
+      "model": "GN 913.5-M3-3-KU",
+      "geometry": "GN913p5-M3x3-KU",
+      "file": "models/GN913p5-M3x3-KU.step",
+      "basis": "gn913",
+      "scope": "directory",
+      "sha256": "d3b5332c0452ada5a30e4a628ac6b0c8319e0e75d8fbdb15778c0c2a93c07131"
+    },
+    "hardware-ai21-d1p5x10": {
+      "name": "AI21 分度销 Ø1.5×10",
+      "model": "Ø1.5×10",
+      "geometry": "Dowel-D1p5x10",
+      "file": "models/Dowel-D1p5x10.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "8b53aca82917ca5e8d398461ff36ce498d6cfc171a7e319a038fb009b0035a86"
+    },
+    "hardware-ai21-m4x30": {
+      "name": "AI21 中心内六角圆柱头螺钉 M4×30",
+      "model": "M4×0.7×30",
+      "geometry": "Cap-M4x30",
+      "file": "models/Cap-M4x30.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "8585e52981888d5c53665c0658b4374c74fd6040a2a2b190572ee02e47edaa25"
+    },
+    "hardware-aom-k4-m2x10": {
+      "name": "AOM底装 M2×10 内六角圆柱头螺钉",
+      "model": "M2×10",
+      "geometry": "Cap-M2x10",
+      "file": "models/Cap-M2x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "80049f4a9100d80558bc3a66bfba3b5b5e054fea9e25ed04a10ee6fa57ce9c03"
+    },
+    "hardware-din7984-m6x6-a4": {
+      "name": "DIN7984 M6×1×6 低头螺钉 · A4",
+      "model": "DIN7984 M6×6",
+      "geometry": "DIN7984-M6x6",
+      "file": "models/DIN7984-M6x6.step",
+      "basis": "din7984",
+      "scope": "head_reference",
+      "note": "仅参考 DIN 7984 的 M6 头部尺寸。资料中的 A2 系列不证明有 A4 M6×6 现货或可替换。",
+      "sha256": "b9e9cc5597ae2fc3b429cda06dc28cd7326cafd7f1c3c3fa6094656b1f1addb3"
+    },
+    "hardware-dowel-d2x10": {
+      "name": "圆柱定位销 Ø2×10",
+      "model": "Ø2×10",
+      "geometry": "Dowel-D2x10",
+      "file": "models/Dowel-D2x10.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "74bf58712eee4592c1192de8c2c9d5bbc8ee7dd659c790cba56409fce1e0447b"
+    },
+    "hardware-dowel-d2x6": {
+      "name": "Ø2×6 方向定位销",
+      "model": "D2×6",
+      "geometry": "Dowel-D2x6",
+      "file": "models/Dowel-D2x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a"
+    },
+    "hardware-flat-set-m3x3": {
+      "name": "M3×3 平端紧定螺钉",
+      "model": "M3×3 平端紧定螺钉",
+      "geometry": "FlatSet-M3x3",
+      "file": "models/FlatSet-M3x3.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "e2bfb99cd9e18fac12ed3610f040c40f481e39845b81761d4c4251df35ac9fbd"
+    },
+    "hardware-flat-set-m3x4": {
+      "name": "M3×4 平端紧定螺钉",
+      "model": "M3×4 平端紧定螺钉",
+      "geometry": "FlatSet-M3x4",
+      "file": "models/FlatSet-M3x4.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "59857a3741c7a1126493a12b72c6a94e69297821f8c466aa68ee37398ebf5045"
+    },
+    "hardware-flat-set-m3x6-soft-tip": {
+      "name": "M3×6 软平端紧定螺钉",
+      "model": "M3×6 软平端紧定螺钉",
+      "geometry": "FlatSet-M3x6",
+      "file": "models/FlatSet-M3x6.step",
+      "basis": "directory",
+      "scope": "body_only",
+      "note": "软端伸出与压缩量未定，仅保留标称长度。",
+      "sha256": "b782b7bc878f09833fbf07903b83a28e67c8c1b61845283f906c111a0c3723a4"
+    },
+    "hardware-flir-m3x4-socket-r2": {
+      "name": "M3×4 内六角圆柱头螺钉_FLIR",
+      "model": "M3×4",
+      "geometry": "Cap-M3x4",
+      "file": "models/Cap-M3x4.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "ac4c1c631e1651bc8818ba0887d62cd31b93eef1a298b0346781e7bdedc0552c"
+    },
+    "hardware-h2-r3-m2x10": {
+      "name": "H2 R3 M2×10 舵机安装螺钉 · 名义头Ø3.8×2",
+      "model": "M2×10, head Ø3.8×2",
+      "geometry": "H2R3-M2x10",
+      "file": "models/H2R3-M2x10.step",
+      "basis": "directory",
+      "scope": "directory",
+      "note": "按 H2 R3 目录名义头径和高度，实际头型待核。",
+      "sha256": "040431428ae4644e7eb2eab935d0af1d7d7a82c0b2e7511e053d52c89898435f"
+    },
+    "hardware-h2-r3-m2x10--history-421cacc16a93": {
+      "name": "H2 R3 M2×10 舵机安装螺钉 · 名义头Ø3.8×2",
+      "model": "M2×10, head Ø3.8×2",
+      "legacy": true,
+      "geometry": "H2R3-M2x10",
+      "file": "models/H2R3-M2x10.step",
+      "basis": "directory",
+      "scope": "directory",
+      "note": "按 H2 R3 目录名义头径和高度，实际头型待核。",
+      "sha256": "040431428ae4644e7eb2eab935d0af1d7d7a82c0b2e7511e053d52c89898435f"
+    },
+    "hardware-h2-r3-m4-washer": {
+      "name": "H2 R3 M4 垫圈 · Ø4.3/Ø9×0.8",
+      "model": "ID4.3 OD9 T0.8",
+      "geometry": "Washer-4p3x9x0p8",
+      "file": "models/Washer-4p3x9x0p8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "d8d31a160f1fcaf006b31b8ab122c513b7b61e039b444ab30855af0833726b39"
+    },
+    "hardware-h2-r3-m4-washer--history-7a162c26ddc0": {
+      "name": "H2 R3 M4 垫圈 · Ø4.3/Ø9×0.8",
+      "model": "ID4.3 OD9 T0.8",
+      "legacy": true,
+      "geometry": "Washer-4p3x9x0p8",
+      "file": "models/Washer-4p3x9x0p8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "d8d31a160f1fcaf006b31b8ab122c513b7b61e039b444ab30855af0833726b39"
+    },
+    "hardware-h2-r3-m4x20": {
+      "name": "H2 R3 M4×20 侧板夹紧螺钉 · 名义头Ø7×4",
+      "model": "M4×20, head Ø7×4",
+      "geometry": "H2R3-M4x20",
+      "file": "models/H2R3-M4x20.step",
+      "basis": "directory",
+      "scope": "directory",
+      "note": "按 H2 R3 目录名义头径和高度，实际头型待核。",
+      "sha256": "f108ee5653e0a484ab0323ebd4cdd7433ee98a7112ca40a078873f43b4bbdd32"
+    },
+    "hardware-h2-r3-m4x20--history-597cdbd4361c": {
+      "name": "H2 R3 M4×20 侧板夹紧螺钉 · 名义头Ø7×4",
+      "model": "M4×20, head Ø7×4",
+      "legacy": true,
+      "geometry": "H2R3-M4x20",
+      "file": "models/H2R3-M4x20.step",
+      "basis": "directory",
+      "scope": "directory",
+      "note": "按 H2 R3 目录名义头径和高度，实际头型待核。",
+      "sha256": "f108ee5653e0a484ab0323ebd4cdd7433ee98a7112ca40a078873f43b4bbdd32"
+    },
+    "hardware-iso4762-m2p5x5": {
+      "name": "ISO 4762 M2.5×5 内六角圆柱头螺钉",
+      "model": "M2.5×5",
+      "geometry": "Cap-M2p5x5",
+      "file": "models/Cap-M2p5x5.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "564d5d8b768d59445b4d23022ab8ebc13c57d54c9dd3d929324cb72704564462"
+    },
+    "hardware-iso4762-m2p5x8": {
+      "name": "M2.5×8 内六角圆柱头螺钉",
+      "model": "M2.5×0.45×8",
+      "geometry": "Cap-M2p5x8",
+      "file": "models/Cap-M2p5x8.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "49c2aba3311e17c7b6d56e00cb8eb3752d8d604efddce1e29b22e0d1d04f5738"
+    },
+    "hardware-iso4762-m2x5": {
+      "name": "ISO 4762 M2×5 内六角圆柱头螺钉",
+      "model": "M2×5",
+      "geometry": "Cap-M2x5",
+      "file": "models/Cap-M2x5.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "632f4b29f1cb002c82c0dbfb480b717b8c592ea759841c7c2eac2d12c67599b3"
+    },
+    "hardware-iso4762-m2x8": {
+      "name": "ISO 4762 M2×8 内六角圆柱头螺钉",
+      "model": "M2×8",
+      "geometry": "Cap-M2x8",
+      "file": "models/Cap-M2x8.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "b723b8afcc5c7cb5b6609ce5a3dbf24d80d38f52da5f341d1a14d73a52f75108"
+    },
+    "hardware-iso4762-m3x10": {
+      "name": "ISO 4762 M3x10 内六角圆柱头螺钉",
+      "model": "M3×10",
+      "geometry": "Cap-M3x10",
+      "file": "models/Cap-M3x10.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "1fc676993e697755e1de97d29242f158e70f703104cd237c7075a91dfa5ce85b"
+    },
+    "hardware-iso4762-m3x5": {
+      "name": "内六角圆柱头螺钉 M3×5",
+      "model": "M3×5 ISO4762",
+      "geometry": "Cap-M3x5",
+      "file": "models/Cap-M3x5.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "d7bc4c16d3034b07f9a8a19c2af3671f44fb2e28ec0ba5ab514972ac06f62f00"
+    },
+    "hardware-iso4762-m3x8": {
+      "name": "ISO 4762 M3x8 内六角圆柱头螺钉",
+      "model": "M3×8",
+      "geometry": "Cap-M3x8",
+      "file": "models/Cap-M3x8.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "ac9cb2fa33225d16cc67ceeb0ae19af9b4a0c9c4884e900a443b50dbe2bf88d9"
+    },
+    "hardware-iso4762-m3x8--history-853a3d4b164d": {
+      "name": "ISO 4762 M3x8 内六角圆柱头螺钉",
+      "model": "M3×8",
+      "legacy": true,
+      "geometry": "Cap-M3x8",
+      "file": "models/Cap-M3x8.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "ac9cb2fa33225d16cc67ceeb0ae19af9b4a0c9c4884e900a443b50dbe2bf88d9"
+    },
+    "hardware-iso4762-m6x10": {
+      "name": "ISO 4762 M6x10 内六角圆柱头螺钉",
+      "model": "M6×10",
+      "geometry": "Cap-M6x10",
+      "file": "models/Cap-M6x10.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "5b4d843a40acebb64bc9ddfaca71bdee4aae05e7271276c6f18ded22e4f8f49b"
+    },
+    "hardware-iso4762-m6x12": {
+      "name": "ISO 4762 M6x12 内六角圆柱头螺钉",
+      "model": "M6×12",
+      "geometry": "Cap-M6x12",
+      "file": "models/Cap-M6x12.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "7755ef518bd4717735fe2024d4b98edffcf8e8eb231b5abd4a6d98243ee4efaf"
+    },
+    "hardware-iso4762-m6x16": {
+      "name": "ISO 4762 M6x16 内六角圆柱头螺钉",
+      "model": "M6×16",
+      "geometry": "Cap-M6x16",
+      "file": "models/Cap-M6x16.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "b88b1ad200b38c5a4442cbba3c40847c3a83eb9fb43c1702e58dd5eda5506196"
+    },
+    "hardware-iso7089-m4": {
+      "name": "ISO 7089 M4 平垫圈",
+      "model": "Ø4.3 / Ø9 / 厚0.8mm",
+      "geometry": "Washer-4p3x9x0p8",
+      "file": "models/Washer-4p3x9x0p8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "d8d31a160f1fcaf006b31b8ab122c513b7b61e039b444ab30855af0833726b39"
+    },
+    "hardware-m6x8-camera-trial": {
+      "name": "内六角圆柱头螺钉 M6×8",
+      "model": "M6×8",
+      "geometry": "Cap-M6x8",
+      "file": "models/Cap-M6x8.step",
+      "basis": "iso4762",
+      "scope": "candidate",
+      "note": "长度为候选值，待实配核实。",
+      "sha256": "4968b81b5285b2ae0a5f0e495c6ca01e7db1cb880f75f403bd35a77904d1bb62"
+    },
+    "hardware-nbk-snss-m6x10-sd": {
+      "name": "NBK SNSS-M6-10-SD 不锈钢内六角小头螺钉",
+      "model": "SNSS-M6-10-SD",
+      "geometry": "NBK-SNSS-M6x10-SD",
+      "file": "models/NBK-SNSS-M6x10-SD.step",
+      "basis": "nbk",
+      "scope": "directory",
+      "sha256": "706afa7407abd775a44a4f31d0aa0103b404808b14ca3debc02c9650b22a303e"
+    },
+    "hardware-r6-iso4762-m6x16": {
+      "name": "ISO4762 M6×16",
+      "model": "ISO4762 M6×16",
+      "geometry": "Cap-M6x16",
+      "file": "models/Cap-M6x16.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "b88b1ad200b38c5a4442cbba3c40847c3a83eb9fb43c1702e58dd5eda5506196"
+    },
+    "hardware-txyfixed-iso4762-m4x12": {
+      "name": "ISO4762 M4×12",
+      "model": "ISO4762 M4×12",
+      "geometry": "Cap-M4x12",
+      "file": "models/Cap-M4x12.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102"
+    },
+    "hardware-txyfixed-iso4762-m6x10": {
+      "name": "ISO4762 M6×10",
+      "model": "ISO4762 M6×10",
+      "geometry": "Cap-M6x10",
+      "file": "models/Cap-M6x10.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "5b4d843a40acebb64bc9ddfaca71bdee4aae05e7271276c6f18ded22e4f8f49b"
+    },
+    "hardware-txyfixed-iso4762-m6x20": {
+      "name": "ISO4762 M6×20",
+      "model": "ISO4762 M6×20",
+      "geometry": "Cap-M6x20",
+      "file": "models/Cap-M6x20.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "f430520c6c7a9dcea0ffd85b7b007b55c43e08fade12fb237ff2d20dd4cddb85"
+    },
+    "hardware-txyfixed-iso4762-m6x25": {
+      "name": "ISO4762 M6×25",
+      "model": "ISO4762 M6×25",
+      "geometry": "Cap-M6x25",
+      "file": "models/Cap-M6x25.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "24eaa51d11320c2cad413e2a92ccd6498521efe0a8b8d5b2da8023a8bee62daa"
+    },
+    "hardware-xbk-cbs2-5-lowhead": {
+      "name": "低头内六角螺钉 M2×5",
+      "model": "MISUMI CBS2-5 名义包络",
+      "geometry": "MISUMI-CBS2-5",
+      "file": "models/MISUMI-CBS2-5.step",
+      "basis": "misumi",
+      "scope": "directory",
+      "sha256": "84a31af7ef4b19e61eef51c29fba11801611e77a7ef3b1e2868e8dff3a793c84"
+    },
+    "hardware-xbk-iso4762-m6x8": {
+      "name": "内六角圆柱头螺钉 M6×8",
+      "model": "ISO4762 M6×8",
+      "geometry": "Cap-M6x8",
+      "file": "models/Cap-M6x8.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "4968b81b5285b2ae0a5f0e495c6ca01e7db1cb880f75f403bd35a77904d1bb62"
+    },
+    "i532v3-m3x10": {
+      "name": "M3×10 内六角圆柱头螺钉 · 钛材候选",
+      "model": "M3×10",
+      "geometry": "Cap-M3x10",
+      "file": "models/Cap-M3x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "1fc676993e697755e1de97d29242f158e70f703104cd237c7075a91dfa5ce85b"
+    },
+    "i532v3-m3x6": {
+      "name": "M3×6 内六角圆柱头螺钉 · 钛材候选",
+      "model": "M3×6",
+      "geometry": "Cap-M3x6",
+      "file": "models/Cap-M3x6.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "dc35d39f92570fb7b15adf29a26708bc5b09d8f160a191bc963ba772dbd5c908"
+    },
+    "i532v3-m4x8": {
+      "name": "M4×8 内六角圆柱头螺钉 · 钛材候选",
+      "model": "M4×8",
+      "geometry": "Cap-M4x8",
+      "file": "models/Cap-M4x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76"
+    },
+    "i532v3-pin-d2x8": {
+      "name": "Ø2×8 非铁磁定位销",
+      "model": "Ø2×8",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "it75-r3-m6x20": {
+      "name": "M6×20 内六角圆柱头螺钉",
+      "model": "M6×20 ISO4762",
+      "geometry": "Cap-M6x20",
+      "file": "models/Cap-M6x20.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "f430520c6c7a9dcea0ffd85b7b007b55c43e08fade12fb237ff2d20dd4cddb85"
+    },
+    "it75-r3-m6x30": {
+      "name": "M6×30 内六角圆柱头螺钉",
+      "model": "M6×30 ISO4762",
+      "geometry": "Cap-M6x30",
+      "file": "models/Cap-M6x30.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "37a6efde19cce2eecefa23662c02d066eda58a2cd977740546f1fbea2a814061"
+    },
+    "ls75-d2x6": {
+      "name": "Ø2×6 圆柱定位销",
+      "model": "Ø2×6 圆柱定位销",
+      "geometry": "Dowel-D2x6",
+      "file": "models/Dowel-D2x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a"
+    },
+    "ls75-din7984-m6x10": {
+      "name": "DIN 7984 M6×10 低头内六角螺钉",
+      "model": "DIN 7984 M6×10 低头内六角螺钉",
+      "geometry": "DIN7984-M6x10",
+      "file": "models/DIN7984-M6x10.step",
+      "basis": "din7984",
+      "scope": "directory",
+      "sha256": "9346dff2e13ff6d4b070e8720a2444ef847527a701a1b7538e050202f7aac92f"
+    },
+    "ls75-m4x16": {
+      "name": "M4×16 内六角圆柱头螺钉",
+      "model": "M4×16 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "ls75-m4x6": {
+      "name": "M4×6 内六角圆柱头螺钉",
+      "model": "M4×6 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x6",
+      "file": "models/Cap-M4x6.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "2382dda45a96962a76b753ed2f995a09bdd49d19f1a9444b5ca1105575bdf036"
+    },
+    "metric-m1-post-m4x12": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×12",
+      "model": "M4×12",
+      "geometry": "Cap-M4x12",
+      "file": "models/Cap-M4x12.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102"
+    },
+    "metric-m1-post-m4x14": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×14",
+      "model": "M4×14",
+      "geometry": "Cap-M4x14",
+      "file": "models/Cap-M4x14.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "8813a3c5c48ac11ff942fdc0d6f3af10eff30943dd7348bc5ff66b1ca1db7486"
+    },
+    "metric-m1-post-m4x16": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×16",
+      "model": "M4×16",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "metric-m1-post-m4x18": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×18",
+      "model": "M4×18",
+      "geometry": "Cap-M4x18",
+      "file": "models/Cap-M4x18.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "66599fa0a1d0b6989c0f1276b0f7fd6718bcfc0251a1c530841a16d4a86b7f28"
+    },
+    "metric-m1-post-m4x20": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×20",
+      "model": "M4×20",
+      "geometry": "Cap-M4x20",
+      "file": "models/Cap-M4x20.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "9f4b179d629ae857000141ac4a08ce03702a732a8fbe2a87bbd5f82465b84bae"
+    },
+    "metric-m1-post-m4x8": {
+      "name": "柱侧固定内六角圆柱头螺钉 M4×8",
+      "model": "M4×8",
+      "geometry": "Cap-M4x8",
+      "file": "models/Cap-M4x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76"
+    },
+    "metric-m1-post-pin-d2x14": {
+      "name": "柱顶圆垫接口定位销 Ø2×14",
+      "model": "Ø2×14",
+      "geometry": "Dowel-D2x14",
+      "file": "models/Dowel-D2x14.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "b605fc24ab990ddf019d08b5bea644f713a44b6d644090610fc5e38f7a951bee"
+    },
+    "metric-m1-post-pin-d2x8": {
+      "name": "柱侧定位销 Ø2×8",
+      "model": "Ø2×8",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "new-hardware-0cc1a2908550": {
+      "name": "M4×8 内六角圆柱头螺钉",
+      "model": "M4×8 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x8",
+      "file": "models/Cap-M4x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76"
+    },
+    "new-hardware-1d23c1ca342d": {
+      "name": "M4×12 内六角圆柱头螺钉",
+      "model": "M4×12 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x12",
+      "file": "models/Cap-M4x12.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102"
+    },
+    "new-hardware-2675b0c6a8c3": {
+      "name": "M3×8 内六角圆柱头螺钉",
+      "model": "M3×8 内六角圆柱头螺钉",
+      "geometry": "Cap-M3x8",
+      "file": "models/Cap-M3x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "ac9cb2fa33225d16cc67ceeb0ae19af9b4a0c9c4884e900a443b50dbe2bf88d9"
+    },
+    "new-hardware-87563e9f7b30": {
+      "name": "M3×12 内六角圆柱头螺钉",
+      "model": "M3×12 内六角圆柱头螺钉",
+      "geometry": "Cap-M3x12",
+      "file": "models/Cap-M3x12.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "4cbecae8f524c1bb1610550761a8000b0ce2ef6b3f04d85b8fb3bf62b2ccf0a2"
+    },
+    "new-hardware-8bfe2c119c79": {
+      "name": "M3×6 内六角圆柱头螺钉",
+      "model": "M3×6 内六角圆柱头螺钉",
+      "geometry": "Cap-M3x6",
+      "file": "models/Cap-M3x6.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "dc35d39f92570fb7b15adf29a26708bc5b09d8f160a191bc963ba772dbd5c908"
+    },
+    "new-hardware-a6792320ea05": {
+      "name": "M4×7 内六角圆柱头螺钉",
+      "model": "M4×7 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x7",
+      "file": "models/Cap-M4x7.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "2e3c6e4fc9054824014c2cc2f838bbb421639f3a895a5f1dc7d944a5deb6e1d1"
+    },
+    "new-hardware-aee748b5031c": {
+      "name": "M3×10 内六角圆柱头螺钉",
+      "model": "M3×10 内六角圆柱头螺钉",
+      "geometry": "Cap-M3x10",
+      "file": "models/Cap-M3x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "1fc676993e697755e1de97d29242f158e70f703104cd237c7075a91dfa5ce85b"
+    },
+    "new-hardware-d56c7b8035c3": {
+      "name": "Ø2×6 圆柱销",
+      "model": "Ø2×6 圆柱销",
+      "geometry": "Dowel-D2x6",
+      "file": "models/Dowel-D2x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a"
+    },
+    "new-hardware-f0579b934c7c": {
+      "name": "M4×10 内六角圆柱头螺钉",
+      "model": "M4×10 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x10",
+      "file": "models/Cap-M4x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "6d3a2e8847a378516c88d0b9e130f580ff79ccf57b277c6ab0601936805e5650"
+    },
+    "new-hardware-f1da242532cf": {
+      "name": "M4×16 内六角圆柱头螺钉",
+      "model": "M4×16 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "new-hardware-ff9fb49c865c": {
+      "name": "Ø2×8 圆柱销",
+      "model": "Ø2×8 圆柱销",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "new-r3-hardware-0cc1a2908550": {
+      "name": "M4×8 内六角圆柱头螺钉",
+      "model": "M4×8 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x8",
+      "file": "models/Cap-M4x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76"
+    },
+    "new-r3-hardware-1d23c1ca342d": {
+      "name": "M4×12 内六角圆柱头螺钉",
+      "model": "M4×12 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x12",
+      "file": "models/Cap-M4x12.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102"
+    },
+    "new-r3-hardware-1de8e2c6fbb5": {
+      "name": "GN 912.3-M4-8-NI 缩头内六角螺钉",
+      "model": "GN 912.3-M4-8-NI 缩头内六角螺钉",
+      "geometry": "GN912p3-M4x8-NI",
+      "file": "models/GN912p3-M4x8-NI.step",
+      "basis": "gn912",
+      "scope": "directory",
+      "sha256": "b6fdb087e44032efb5fa476deb9813087ed7f970013810d4447dab923e52dfcf"
+    },
+    "new-r3-hardware-34c30c69c5e6": {
+      "name": "M4×7 内六角圆柱头螺钉（由M4×8截短）",
+      "model": "M4×7 内六角圆柱头螺钉（由M4×8截短）",
+      "geometry": "Cap-M4x7",
+      "file": "models/Cap-M4x7.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "note": "按截短后的 7 mm 长度预留，截短件需核实有效旋合。",
+      "sha256": "2e3c6e4fc9054824014c2cc2f838bbb421639f3a895a5f1dc7d944a5deb6e1d1"
+    },
+    "new-r3-hardware-8bfe2c119c79": {
+      "name": "M3×6 内六角圆柱头螺钉",
+      "model": "M3×6 内六角圆柱头螺钉",
+      "geometry": "Cap-M3x6",
+      "file": "models/Cap-M3x6.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "dc35d39f92570fb7b15adf29a26708bc5b09d8f160a191bc963ba772dbd5c908"
+    },
+    "new-r3-hardware-b63ea2222bac": {
+      "name": "M4×6 内六角圆柱头螺钉",
+      "model": "M4×6 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x6",
+      "file": "models/Cap-M4x6.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "2382dda45a96962a76b753ed2f995a09bdd49d19f1a9444b5ca1105575bdf036"
+    },
+    "new-r3-hardware-b7a3ea97ce89": {
+      "name": "Ø2×5 圆柱销",
+      "model": "Ø2×5 圆柱销",
+      "geometry": "Dowel-D2x5",
+      "file": "models/Dowel-D2x5.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "d11a0f1fd5c0826ede3777da9260f63f48808e95c09c5d70b1d655dae7bfc6f5"
+    },
+    "new-r3-hardware-dbfbf8cee296": {
+      "name": "M6×10 内六角圆柱头螺钉",
+      "model": "M6×10 内六角圆柱头螺钉",
+      "geometry": "Cap-M6x10",
+      "file": "models/Cap-M6x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "5b4d843a40acebb64bc9ddfaca71bdee4aae05e7271276c6f18ded22e4f8f49b"
+    },
+    "new-r3-hardware-eb2e220803c7": {
+      "name": "DIN7984 / Bossard BN2844 M4×8 低头内六角螺钉",
+      "model": "DIN7984 / Bossard BN2844 M4×8 低头内六角螺钉",
+      "geometry": "DIN7984-M4x8",
+      "file": "models/DIN7984-M4x8.step",
+      "basis": "din7984",
+      "scope": "directory",
+      "sha256": "adb7542bc8f6c6fe5ae0bab66ec2a9e794cabcc24851a7705e2077d10f898e34"
+    },
+    "new-r3-hardware-f0579b934c7c": {
+      "name": "M4×10 内六角圆柱头螺钉",
+      "model": "M4×10 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x10",
+      "file": "models/Cap-M4x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "6d3a2e8847a378516c88d0b9e130f580ff79ccf57b277c6ab0601936805e5650"
+    },
+    "new-r3-hardware-ff9fb49c865c": {
+      "name": "Ø2×8 圆柱销",
+      "model": "Ø2×8 圆柱销",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "new-slm-m4x16": {
+      "name": "柱端内六角圆柱头螺钉",
+      "model": "M4×16",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "new-slm-m6x8-review": {
+      "name": "光头背部内六角圆柱头螺钉",
+      "model": "M6×8（暂定）",
+      "geometry": "Cap-M6x8",
+      "file": "models/Cap-M6x8.step",
+      "basis": "iso4762",
+      "scope": "candidate",
+      "note": "长度为候选值，待实配核实。",
+      "sha256": "4968b81b5285b2ae0a5f0e495c6ca01e7db1cb880f75f403bd35a77904d1bb62"
+    },
+    "periscope-d2x4-pin": {
+      "name": "方向定位销 Ø2×4",
+      "model": "Ø2×4",
+      "geometry": "Dowel-D2x4",
+      "file": "models/Dowel-D2x4.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "0411e0a2d612637fbc75a7e99b700bb4f2f767ad1e1e3039b4f04f8825ebd54f"
+    },
+    "periscope-d2x8-pin": {
+      "name": "板间定位销 Ø2×8",
+      "model": "Ø2×8",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "periscope-m4x14-screw": {
+      "name": "内六角圆柱头螺钉 M4×14",
+      "model": "M4×14",
+      "geometry": "Cap-M4x14",
+      "file": "models/Cap-M4x14.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "8813a3c5c48ac11ff942fdc0d6f3af10eff30943dd7348bc5ff66b1ca1db7486"
+    },
+    "periscope-m4x16-screw": {
+      "name": "内六角圆柱头螺钉 M4×16",
+      "model": "M4×16",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "periscope-m6x12-screw": {
+      "name": "内六角圆柱头螺钉 M6×12",
+      "model": "M6×12",
+      "geometry": "Cap-M6x12",
+      "file": "models/Cap-M6x12.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "7755ef518bd4717735fe2024d4b98edffcf8e8eb231b5abd4a6d98243ee4efaf"
+    },
+    "precool-m4x16": {
+      "name": "M4×16 内六角圆柱头螺钉（H2锁笼板）",
+      "model": "M4×16",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "precool-m4x20": {
+      "name": "M4×20 内六角圆柱头螺钉（自由光阱中心锁紧）",
+      "model": "M4×20",
+      "geometry": "Cap-M4x20",
+      "file": "models/Cap-M4x20.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "9f4b179d629ae857000141ac4a08ce03702a732a8fbe2a87bbd5f82465b84bae"
+    },
+    "right532-pcaod-r1-10": {
+      "name": "M3×10 内六角圆柱头",
+      "model": "M3×10 内六角圆柱头",
+      "geometry": "Cap-M3x10",
+      "file": "models/Cap-M3x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "1fc676993e697755e1de97d29242f158e70f703104cd237c7075a91dfa5ce85b"
+    },
+    "right532-pcaod-r1-11": {
+      "name": "M3平垫圈 Ø7/Ø3.2×0.5",
+      "model": "M3平垫圈 Ø7/Ø3.2×0.5",
+      "geometry": "Washer-3p2x7x0p5",
+      "file": "models/Washer-3p2x7x0p5.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "7dad2a3de08226626c2db75aa1c20cc16b48ffa42328d78dcbf174bbdf1f9310"
+    },
+    "right532-pcaod-r1-5": {
+      "name": "Ø2×6 定向销",
+      "model": "Ø2×6 定向销",
+      "geometry": "Dowel-D2x6",
+      "file": "models/Dowel-D2x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a"
+    },
+    "right532-pcaod-r1-6": {
+      "name": "原厂Ø1.5×6定位销",
+      "model": "原厂Ø1.5×6定位销",
+      "geometry": "Dowel-D1p5x6",
+      "file": "models/Dowel-D1p5x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02acbe83dd55b42dcf27e2e1e4f81d6fa1c47cbc48a65f261045f06a32220da4"
+    },
+    "right532-pcaod-r1-7": {
+      "name": "M4×8 内六角圆柱头",
+      "model": "M4×8 内六角圆柱头",
+      "geometry": "Cap-M4x8",
+      "file": "models/Cap-M4x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76"
+    },
+    "right532-pcaod-r1-8": {
+      "name": "M4×10 内六角圆柱头",
+      "model": "M4×10 内六角圆柱头",
+      "geometry": "Cap-M4x10",
+      "file": "models/Cap-M4x10.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "6d3a2e8847a378516c88d0b9e130f580ff79ccf57b277c6ab0601936805e5650"
+    },
+    "right532-pcaod-r1-9": {
+      "name": "M3×8 内六角圆柱头",
+      "model": "M3×8 内六角圆柱头",
+      "geometry": "Cap-M3x8",
+      "file": "models/Cap-M3x8.step",
+      "basis": "iso4762",
+      "scope": "head_reference",
+      "sha256": "ac9cb2fa33225d16cc67ceeb0ae19af9b4a0c9c4884e900a443b50dbe2bf88d9"
+    },
+    "servo-pd-m3-washer-0p5": {
+      "name": "M3 平垫圈 0.5 mm",
+      "model": "内径3.2 / 外径7 / 厚0.5 mm",
+      "geometry": "Washer-3p2x7x0p5",
+      "file": "models/Washer-3p2x7x0p5.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "7dad2a3de08226626c2db75aa1c20cc16b48ffa42328d78dcbf174bbdf1f9310"
+    },
+    "v7-din7991-m3x10": {
+      "name": "DIN 7991 M3×0.5×10 沉头内六角螺钉",
+      "geometry": "DIN7991-M3x10",
+      "file": "models/DIN7991-M3x10.step",
+      "basis": "din7991",
+      "scope": "directory",
+      "sha256": "e62038328d3c4f24ffafb14405e093822580bbc2b0f645fd39c505dca2f9d594"
+    },
+    "v7-iso4762-m4x12": {
+      "name": "M4×12 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x12",
+      "file": "models/Cap-M4x12.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102"
+    },
+    "v7-iso4762-m4x16": {
+      "name": "M4×16 内六角圆柱头螺钉",
+      "geometry": "Cap-M4x16",
+      "file": "models/Cap-M4x16.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985"
+    },
+    "v7-iso4762-m6x10": {
+      "name": "M6×10 内六角圆柱头螺钉",
+      "geometry": "Cap-M6x10",
+      "file": "models/Cap-M6x10.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "5b4d843a40acebb64bc9ddfaca71bdee4aae05e7271276c6f18ded22e4f8f49b"
+    },
+    "v7-iso4762-m6x16": {
+      "name": "M6×16 内六角圆柱头螺钉",
+      "geometry": "Cap-M6x16",
+      "file": "models/Cap-M6x16.step",
+      "basis": "iso4762",
+      "scope": "directory",
+      "sha256": "b88b1ad200b38c5a4442cbba3c40847c3a83eb9fb43c1702e58dd5eda5506196"
+    },
+    "v7-pin-d2x6": {
+      "name": "圆柱定位销 Ø2×6",
+      "geometry": "Dowel-D2x6",
+      "file": "models/Dowel-D2x6.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a"
+    },
+    "v7-pin-d2x8": {
+      "name": "圆柱定位销 Ø2×8",
+      "geometry": "Dowel-D2x8",
+      "file": "models/Dowel-D2x8.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d"
+    },
+    "v7-source-m4-nut": {
+      "name": "V7 M4 螺母 AF7×3.2",
+      "geometry": "Nut-M4-AF7-H3p2",
+      "file": "models/Nut-M4-AF7-H3p2.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "3941ad38c58f47a7e7e5560257cfecfb401998513b8b172c17f88797d562775e"
+    },
+    "v7-source-m4-nut--history-7c2e89ce38d9": {
+      "name": "V7 M4 螺母 AF7×3.2",
+      "legacy": true,
+      "geometry": "Nut-M4-AF7-H3p2",
+      "file": "models/Nut-M4-AF7-H3p2.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "3941ad38c58f47a7e7e5560257cfecfb401998513b8b172c17f88797d562775e"
+    },
+    "v7-source-retaining-washer": {
+      "name": "V7 压紧垫片 Ø14/Ø4.4×1.2",
+      "geometry": "Washer-4p4x14x1p2",
+      "file": "models/Washer-4p4x14x1p2.step",
+      "basis": "directory",
+      "scope": "directory",
+      "sha256": "3b7d5892255cc04c780ac8065f40b45a4ebf63f4b87955a420e791790d373930"
+    }
+  },
+  "models": {
+    "Dowel-D2x5": {
+      "file": "models/Dowel-D2x5.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 5.0
+      },
+      "basis": "directory",
+      "sha256": "d11a0f1fd5c0826ede3777da9260f63f48808e95c09c5d70b1d655dae7bfc6f5",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        5.0
+      ]
+    },
+    "Cap-M3x16": {
+      "file": "models/Cap-M3x16.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 16.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "823336570abb5653bfa789519dfb64a358bf6509ff383014d17cd91cd209753e",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        19.0
+      ]
+    },
+    "Cap-M3x4": {
+      "file": "models/Cap-M3x4.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 4.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "ac4c1c631e1651bc8818ba0887d62cd31b93eef1a298b0346781e7bdedc0552c",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        7.0
+      ]
+    },
+    "Cap-M3x12": {
+      "file": "models/Cap-M3x12.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 12.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "4cbecae8f524c1bb1610550761a8000b0ce2ef6b3f04d85b8fb3bf62b2ccf0a2",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        15.0
+      ]
+    },
+    "Cap-M4x14": {
+      "file": "models/Cap-M4x14.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 14.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "8813a3c5c48ac11ff942fdc0d6f3af10eff30943dd7348bc5ff66b1ca1db7486",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        18.0
+      ]
+    },
+    "GN913p5-M3x3-KU": {
+      "file": "models/GN913p5-M3x3-KU.step",
+      "dimensions_mm": {
+        "shape": "tip_set",
+        "diameter": 3,
+        "body_length": 3,
+        "tip_diameter": 1.5,
+        "tip_length": 0.8,
+        "tip_length_tolerance": 0.3
+      },
+      "basis": "gn913",
+      "sha256": "d3b5332c0452ada5a30e4a628ac6b0c8319e0e75d8fbdb15778c0c2a93c07131",
+      "solids": 1,
+      "bounds_mm": [
+        -1.5,
+        -1.5,
+        0.0,
+        1.5,
+        1.5,
+        3.8
+      ]
+    },
+    "Dowel-D1p5x10": {
+      "file": "models/Dowel-D1p5x10.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 1.5,
+        "length": 10.0
+      },
+      "basis": "directory",
+      "sha256": "8b53aca82917ca5e8d398461ff36ce498d6cfc171a7e319a038fb009b0035a86",
+      "solids": 1,
+      "bounds_mm": [
+        -0.75,
+        -0.75,
+        0.0,
+        0.75,
+        0.75,
+        10.0
+      ]
+    },
+    "Cap-M4x30": {
+      "file": "models/Cap-M4x30.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 30.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "8585e52981888d5c53665c0658b4374c74fd6040a2a2b190572ee02e47edaa25",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        34.0
+      ]
+    },
+    "Cap-M2x10": {
+      "file": "models/Cap-M2x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.0,
+        "length": 10.0,
+        "head_diameter": 3.8,
+        "head_height": 2,
+        "socket_af": 1.5,
+        "socket_depth": 1
+      },
+      "basis": "iso4762",
+      "sha256": "80049f4a9100d80558bc3a66bfba3b5b5e054fea9e25ed04a10ee6fa57ce9c03",
+      "solids": 1,
+      "bounds_mm": [
+        -1.9,
+        -1.9,
+        0.0,
+        1.9,
+        1.9,
+        12.0
+      ]
+    },
+    "DIN7984-M6x6": {
+      "file": "models/DIN7984-M6x6.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6,
+        "length": 6,
+        "head_diameter": 10,
+        "head_height": 4,
+        "socket_af": 4,
+        "socket_depth": 3
+      },
+      "basis": "din7984",
+      "sha256": "b9e9cc5597ae2fc3b429cda06dc28cd7326cafd7f1c3c3fa6094656b1f1addb3",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        10.0
+      ]
+    },
+    "Dowel-D2x10": {
+      "file": "models/Dowel-D2x10.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 10.0
+      },
+      "basis": "directory",
+      "sha256": "74bf58712eee4592c1192de8c2c9d5bbc8ee7dd659c790cba56409fce1e0447b",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        10.0
+      ]
+    },
+    "Dowel-D2x6": {
+      "file": "models/Dowel-D2x6.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 6.0
+      },
+      "basis": "directory",
+      "sha256": "6e6ebd33476b3535d4d32036efa158a298eb247ad4658afc8cd25e08a47c2f7a",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        6.0
+      ]
+    },
+    "FlatSet-M3x3": {
+      "file": "models/FlatSet-M3x3.step",
+      "dimensions_mm": {
+        "shape": "set",
+        "diameter": 3,
+        "length": 3
+      },
+      "basis": "directory",
+      "sha256": "e2bfb99cd9e18fac12ed3610f040c40f481e39845b81761d4c4251df35ac9fbd",
+      "solids": 1,
+      "bounds_mm": [
+        -1.5,
+        -1.5,
+        0.0,
+        1.5,
+        1.5,
+        3.0
+      ]
+    },
+    "FlatSet-M3x4": {
+      "file": "models/FlatSet-M3x4.step",
+      "dimensions_mm": {
+        "shape": "set",
+        "diameter": 3,
+        "length": 4
+      },
+      "basis": "directory",
+      "sha256": "59857a3741c7a1126493a12b72c6a94e69297821f8c466aa68ee37398ebf5045",
+      "solids": 1,
+      "bounds_mm": [
+        -1.5,
+        -1.5,
+        0.0,
+        1.5,
+        1.5,
+        4.0
+      ]
+    },
+    "FlatSet-M3x6": {
+      "file": "models/FlatSet-M3x6.step",
+      "dimensions_mm": {
+        "shape": "set",
+        "diameter": 3,
+        "length": 6
+      },
+      "basis": "directory",
+      "sha256": "b782b7bc878f09833fbf07903b83a28e67c8c1b61845283f906c111a0c3723a4",
+      "solids": 1,
+      "bounds_mm": [
+        -1.5,
+        -1.5,
+        0.0,
+        1.5,
+        1.5,
+        6.0
+      ]
+    },
+    "H2R3-M2x10": {
+      "file": "models/H2R3-M2x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.0,
+        "length": 10.0,
+        "head_diameter": 3.8,
+        "head_height": 2.0
+      },
+      "basis": "directory",
+      "sha256": "040431428ae4644e7eb2eab935d0af1d7d7a82c0b2e7511e053d52c89898435f",
+      "solids": 1,
+      "bounds_mm": [
+        -1.9,
+        -1.9,
+        0.0,
+        1.9,
+        1.9,
+        12.0
+      ]
+    },
+    "Washer-4p3x9x0p8": {
+      "file": "models/Washer-4p3x9x0p8.step",
+      "dimensions_mm": {
+        "shape": "washer",
+        "bore": 4.3,
+        "outer_diameter": 9,
+        "height": 0.8
+      },
+      "basis": "directory",
+      "sha256": "d8d31a160f1fcaf006b31b8ab122c513b7b61e039b444ab30855af0833726b39",
+      "solids": 1,
+      "bounds_mm": [
+        -4.5,
+        -4.5,
+        0.0,
+        4.5,
+        4.5,
+        0.8
+      ]
+    },
+    "H2R3-M4x20": {
+      "file": "models/H2R3-M4x20.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 20.0,
+        "head_diameter": 7.0,
+        "head_height": 4.0
+      },
+      "basis": "directory",
+      "sha256": "f108ee5653e0a484ab0323ebd4cdd7433ee98a7112ca40a078873f43b4bbdd32",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        24.0
+      ]
+    },
+    "Cap-M2p5x5": {
+      "file": "models/Cap-M2p5x5.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.5,
+        "length": 5.0,
+        "head_diameter": 4.5,
+        "head_height": 2.5,
+        "socket_af": 2,
+        "socket_depth": 1.1
+      },
+      "basis": "iso4762",
+      "sha256": "564d5d8b768d59445b4d23022ab8ebc13c57d54c9dd3d929324cb72704564462",
+      "solids": 1,
+      "bounds_mm": [
+        -2.25,
+        -2.25,
+        0.0,
+        2.25,
+        2.25,
+        7.5
+      ]
+    },
+    "Cap-M2p5x8": {
+      "file": "models/Cap-M2p5x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.5,
+        "length": 8.0,
+        "head_diameter": 4.5,
+        "head_height": 2.5,
+        "socket_af": 2,
+        "socket_depth": 1.1
+      },
+      "basis": "iso4762",
+      "sha256": "49c2aba3311e17c7b6d56e00cb8eb3752d8d604efddce1e29b22e0d1d04f5738",
+      "solids": 1,
+      "bounds_mm": [
+        -2.25,
+        -2.25,
+        0.0,
+        2.25,
+        2.25,
+        10.5
+      ]
+    },
+    "Cap-M2x5": {
+      "file": "models/Cap-M2x5.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.0,
+        "length": 5.0,
+        "head_diameter": 3.8,
+        "head_height": 2,
+        "socket_af": 1.5,
+        "socket_depth": 1
+      },
+      "basis": "iso4762",
+      "sha256": "632f4b29f1cb002c82c0dbfb480b717b8c592ea759841c7c2eac2d12c67599b3",
+      "solids": 1,
+      "bounds_mm": [
+        -1.9,
+        -1.9,
+        0.0,
+        1.9,
+        1.9,
+        7.0
+      ]
+    },
+    "Cap-M2x8": {
+      "file": "models/Cap-M2x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2.0,
+        "length": 8.0,
+        "head_diameter": 3.8,
+        "head_height": 2,
+        "socket_af": 1.5,
+        "socket_depth": 1
+      },
+      "basis": "iso4762",
+      "sha256": "b723b8afcc5c7cb5b6609ce5a3dbf24d80d38f52da5f341d1a14d73a52f75108",
+      "solids": 1,
+      "bounds_mm": [
+        -1.9,
+        -1.9,
+        0.0,
+        1.9,
+        1.9,
+        10.0
+      ]
+    },
+    "Cap-M3x10": {
+      "file": "models/Cap-M3x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 10.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "1fc676993e697755e1de97d29242f158e70f703104cd237c7075a91dfa5ce85b",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        13.0
+      ]
+    },
+    "Cap-M3x5": {
+      "file": "models/Cap-M3x5.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 5.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "d7bc4c16d3034b07f9a8a19c2af3671f44fb2e28ec0ba5ab514972ac06f62f00",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        8.0
+      ]
+    },
+    "Cap-M3x8": {
+      "file": "models/Cap-M3x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 8.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "ac9cb2fa33225d16cc67ceeb0ae19af9b4a0c9c4884e900a443b50dbe2bf88d9",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        11.0
+      ]
+    },
+    "Cap-M6x10": {
+      "file": "models/Cap-M6x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 10.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "5b4d843a40acebb64bc9ddfaca71bdee4aae05e7271276c6f18ded22e4f8f49b",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        16.0
+      ]
+    },
+    "Cap-M6x12": {
+      "file": "models/Cap-M6x12.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 12.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "7755ef518bd4717735fe2024d4b98edffcf8e8eb231b5abd4a6d98243ee4efaf",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        18.0
+      ]
+    },
+    "Cap-M6x16": {
+      "file": "models/Cap-M6x16.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 16.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "b88b1ad200b38c5a4442cbba3c40847c3a83eb9fb43c1702e58dd5eda5506196",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        22.0
+      ]
+    },
+    "Cap-M6x8": {
+      "file": "models/Cap-M6x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 8.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "4968b81b5285b2ae0a5f0e495c6ca01e7db1cb880f75f403bd35a77904d1bb62",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        14.0
+      ]
+    },
+    "NBK-SNSS-M6x10-SD": {
+      "file": "models/NBK-SNSS-M6x10-SD.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6,
+        "length": 10,
+        "head_diameter": 8.5,
+        "head_height": 5.5
+      },
+      "basis": "nbk",
+      "sha256": "706afa7407abd775a44a4f31d0aa0103b404808b14ca3debc02c9650b22a303e",
+      "solids": 1,
+      "bounds_mm": [
+        -4.25,
+        -4.25,
+        0.0,
+        4.25,
+        4.25,
+        15.5
+      ]
+    },
+    "Cap-M4x12": {
+      "file": "models/Cap-M4x12.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 12.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "28ac11208b49fb4a393fbd583c65c6b83fba39b5385b7ae8b6d486afd6171102",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        16.0
+      ]
+    },
+    "Cap-M6x20": {
+      "file": "models/Cap-M6x20.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 20.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "f430520c6c7a9dcea0ffd85b7b007b55c43e08fade12fb237ff2d20dd4cddb85",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        26.0
+      ]
+    },
+    "Cap-M6x25": {
+      "file": "models/Cap-M6x25.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 25.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "24eaa51d11320c2cad413e2a92ccd6498521efe0a8b8d5b2da8023a8bee62daa",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        31.0
+      ]
+    },
+    "MISUMI-CBS2-5": {
+      "file": "models/MISUMI-CBS2-5.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 2,
+        "length": 5,
+        "head_diameter": 3.8,
+        "head_height": 1.3
+      },
+      "basis": "misumi",
+      "sha256": "84a31af7ef4b19e61eef51c29fba11801611e77a7ef3b1e2868e8dff3a793c84",
+      "solids": 1,
+      "bounds_mm": [
+        -1.9,
+        -1.9,
+        0.0,
+        1.9,
+        1.9,
+        6.3
+      ]
+    },
+    "Cap-M3x6": {
+      "file": "models/Cap-M3x6.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 3.0,
+        "length": 6.0,
+        "head_diameter": 5.5,
+        "head_height": 3,
+        "socket_af": 2.5,
+        "socket_depth": 1.3
+      },
+      "basis": "iso4762",
+      "sha256": "dc35d39f92570fb7b15adf29a26708bc5b09d8f160a191bc963ba772dbd5c908",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        9.0
+      ]
+    },
+    "Cap-M4x8": {
+      "file": "models/Cap-M4x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 8.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "31d55042c2c5405964ed5d69d91a20bd3d10d22ce73dba6c184cc2f8198aea76",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        12.0
+      ]
+    },
+    "Dowel-D2x8": {
+      "file": "models/Dowel-D2x8.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 8.0
+      },
+      "basis": "directory",
+      "sha256": "02e52875406a6a550c813b875774300b5710cdc55c2d4817bd29ddb11123ad7d",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        8.0
+      ]
+    },
+    "Cap-M6x30": {
+      "file": "models/Cap-M6x30.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 30.0,
+        "head_diameter": 10,
+        "head_height": 6,
+        "socket_af": 5,
+        "socket_depth": 3
+      },
+      "basis": "iso4762",
+      "sha256": "37a6efde19cce2eecefa23662c02d066eda58a2cd977740546f1fbea2a814061",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        36.0
+      ]
+    },
+    "DIN7984-M6x10": {
+      "file": "models/DIN7984-M6x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 6.0,
+        "length": 10.0,
+        "head_diameter": 10,
+        "head_height": 4,
+        "socket_af": 4,
+        "socket_depth": 3
+      },
+      "basis": "din7984",
+      "sha256": "9346dff2e13ff6d4b070e8720a2444ef847527a701a1b7538e050202f7aac92f",
+      "solids": 1,
+      "bounds_mm": [
+        -5.0,
+        -5.0,
+        0.0,
+        5.0,
+        5.0,
+        14.0
+      ]
+    },
+    "Cap-M4x16": {
+      "file": "models/Cap-M4x16.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 16.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "e090f5a56f9a21f72a753b9fc90abac4677524bea6e18f0e6a5907edc3a47985",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        20.0
+      ]
+    },
+    "Cap-M4x6": {
+      "file": "models/Cap-M4x6.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 6.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "2382dda45a96962a76b753ed2f995a09bdd49d19f1a9444b5ca1105575bdf036",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        10.0
+      ]
+    },
+    "Cap-M4x18": {
+      "file": "models/Cap-M4x18.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 18.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "66599fa0a1d0b6989c0f1276b0f7fd6718bcfc0251a1c530841a16d4a86b7f28",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        22.0
+      ]
+    },
+    "Cap-M4x20": {
+      "file": "models/Cap-M4x20.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 20.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "9f4b179d629ae857000141ac4a08ce03702a732a8fbe2a87bbd5f82465b84bae",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        24.0
+      ]
+    },
+    "Dowel-D2x14": {
+      "file": "models/Dowel-D2x14.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 14.0
+      },
+      "basis": "directory",
+      "sha256": "b605fc24ab990ddf019d08b5bea644f713a44b6d644090610fc5e38f7a951bee",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        14.0
+      ]
+    },
+    "Cap-M4x7": {
+      "file": "models/Cap-M4x7.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 7.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "2e3c6e4fc9054824014c2cc2f838bbb421639f3a895a5f1dc7d944a5deb6e1d1",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        11.0
+      ]
+    },
+    "Cap-M4x10": {
+      "file": "models/Cap-M4x10.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 10.0,
+        "head_diameter": 7,
+        "head_height": 4,
+        "socket_af": 3,
+        "socket_depth": 2
+      },
+      "basis": "iso4762",
+      "sha256": "6d3a2e8847a378516c88d0b9e130f580ff79ccf57b277c6ab0601936805e5650",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        14.0
+      ]
+    },
+    "GN912p3-M4x8-NI": {
+      "file": "models/GN912p3-M4x8-NI.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4,
+        "length": 8,
+        "head_diameter": 5.5,
+        "head_height": 4
+      },
+      "basis": "gn912",
+      "sha256": "b6fdb087e44032efb5fa476deb9813087ed7f970013810d4447dab923e52dfcf",
+      "solids": 1,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        12.0
+      ]
+    },
+    "DIN7984-M4x8": {
+      "file": "models/DIN7984-M4x8.step",
+      "dimensions_mm": {
+        "shape": "cap",
+        "diameter": 4.0,
+        "length": 8.0,
+        "head_diameter": 7,
+        "head_height": 2.8,
+        "socket_af": 2.5,
+        "socket_depth": 2.3
+      },
+      "basis": "din7984",
+      "sha256": "adb7542bc8f6c6fe5ae0bab66ec2a9e794cabcc24851a7705e2077d10f898e34",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        10.8
+      ]
+    },
+    "Dowel-D2x4": {
+      "file": "models/Dowel-D2x4.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 2.0,
+        "length": 4.0
+      },
+      "basis": "directory",
+      "sha256": "0411e0a2d612637fbc75a7e99b700bb4f2f767ad1e1e3039b4f04f8825ebd54f",
+      "solids": 1,
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        4.0
+      ]
+    },
+    "Washer-3p2x7x0p5": {
+      "file": "models/Washer-3p2x7x0p5.step",
+      "dimensions_mm": {
+        "shape": "washer",
+        "bore": 3.2,
+        "outer_diameter": 7,
+        "height": 0.5
+      },
+      "basis": "directory",
+      "sha256": "7dad2a3de08226626c2db75aa1c20cc16b48ffa42328d78dcbf174bbdf1f9310",
+      "solids": 1,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        0.5
+      ]
+    },
+    "Dowel-D1p5x6": {
+      "file": "models/Dowel-D1p5x6.step",
+      "dimensions_mm": {
+        "shape": "dowel",
+        "diameter": 1.5,
+        "length": 6.0
+      },
+      "basis": "directory",
+      "sha256": "02acbe83dd55b42dcf27e2e1e4f81d6fa1c47cbc48a65f261045f06a32220da4",
+      "solids": 1,
+      "bounds_mm": [
+        -0.75,
+        -0.75,
+        0.0,
+        0.75,
+        0.75,
+        6.0
+      ]
+    },
+    "DIN7991-M3x10": {
+      "file": "models/DIN7991-M3x10.step",
+      "dimensions_mm": {
+        "shape": "countersunk",
+        "diameter": 3,
+        "total_length": 10,
+        "head_diameter": 6,
+        "head_height": 1.7,
+        "cone_angle_deg": 90
+      },
+      "basis": "din7991",
+      "sha256": "e62038328d3c4f24ffafb14405e093822580bbc2b0f645fd39c505dca2f9d594",
+      "solids": 1,
+      "bounds_mm": [
+        -3.0,
+        -3.0,
+        0.0,
+        3.0000000000000004,
+        3.0,
+        10.0
+      ]
+    },
+    "Nut-M4-AF7-H3p2": {
+      "file": "models/Nut-M4-AF7-H3p2.step",
+      "dimensions_mm": {
+        "shape": "nut",
+        "bore_envelope": 4,
+        "across_flats": 7,
+        "height": 3.2
+      },
+      "basis": "directory",
+      "sha256": "3941ad38c58f47a7e7e5560257cfecfb401998513b8b172c17f88797d562775e",
+      "solids": 1,
+      "bounds_mm": [
+        -4.041451884328285,
+        -3.500000000000001,
+        0.0,
+        4.041451884328286,
+        3.5000000000000004,
+        3.2
+      ]
+    },
+    "Washer-4p4x14x1p2": {
+      "file": "models/Washer-4p4x14x1p2.step",
+      "dimensions_mm": {
+        "shape": "washer",
+        "bore": 4.4,
+        "outer_diameter": 14,
+        "height": 1.2
+      },
+      "basis": "directory",
+      "sha256": "3b7d5892255cc04c780ac8065f40b45a4ebf63f4b87955a420e791790d373930",
+      "solids": 1,
+      "bounds_mm": [
+        -7.0,
+        -7.0,
+        0.0,
+        7.0,
+        7.0,
+        1.2
+      ]
+    }
+  },
+  "unknown": {
+    "f1xs-reuse-mirror-m4-pin-set-r1": {
+      "name": "复用镜架脚M4螺钉及双D2定位销",
+      "model": "原M4及2×D2销；长度按原件核对",
+      "reason": "销长未定。复用组合还须核对原螺钉。"
+    },
+    "hardware-ls75-board-m6-length-select": {
+      "name": "LS75底座固定M6螺钉 · 长度按母板牙深选定",
+      "model": "M6×1，长度待实配",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "hardware-m4x16-low-head": {
+      "name": "镜架M4×16薄头螺钉",
+      "model": "M4×16 薄头",
+      "reason": "薄头头径与头高不明确，未指定低头标准。"
+    },
+    "hardware-m6-board-length-select": {
+      "name": "面包板固定螺丝 M6 · 按板选长",
+      "model": "M6，长度待实际牙深确认",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "hardware-pbs-mv05-m2x12": {
+      "name": "PBS 半英寸竖直电动版 M2×12 舵机螺钉",
+      "model": "M2×12",
+      "reason": "只有螺纹规格及名义长度，头型和头部尺寸未定。"
+    },
+    "hardware-pcf-base-m6-length-unconfirmed": {
+      "name": "PCF 柱底 M6 安装螺钉（长度待核）",
+      "model": "M6×1（长度按接收板孔深选取）",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "hardware-post-b4-board-m6-select": {
+      "name": "B4柱底固定M6螺钉 · 长度按母板牙深选择",
+      "model": "M6×1（长度待实配）",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "hardware-stainless-gap-shim-select": {
+      "name": "不锈钢薄垫片 · 按间隙选配",
+      "model": "名义0.10mm，按首件选配",
+      "reason": "仅有候选厚度。内外径及实配厚度待核。"
+    },
+    "new-slm-dowel-d2": {
+      "name": "柱端定位销",
+      "model": "Ø2（长度待确认）",
+      "reason": "销长未定。复用组合还须核对原螺钉。"
+    },
+    "precool-m6x20-clamp": {
+      "name": "M6×20 压板螺钉（长度待根板孔深复核）",
+      "model": "M6×20",
+      "reason": "只有螺纹规格及名义长度，头型和头部尺寸未定。"
+    },
+    "precool-m6x25-board": {
+      "name": "P08固定螺钉 M6×25（有效牙深待核）",
+      "model": "M6×25",
+      "reason": "只有螺纹规格及名义长度，头型和头部尺寸未定。"
+    },
+    "servo-pd-board-m6-pending": {
+      "name": "面包板侧 M6 紧固螺钉",
+      "model": "M6；长度按实际面包板选择",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "servo-pd-horn-center-screw-pending": {
+      "name": "舵盘中心固定螺钉",
+      "model": "随舵机/舵盘；规格待实物核对",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "servo-pd-rear-screws-pending": {
+      "name": "舵机后侧螺钉（4颗/套）",
+      "model": "候选M2；牙型与长度待实物确认",
+      "reason": "螺纹规格或长度须按对应安装件及有效牙深核实。"
+    },
+    "v7-source-m2x10": {
+      "name": "V7 M2×10 电机安装螺钉",
+      "reason": "只有螺纹规格及名义长度，头型和头部尺寸未定。"
+    },
+    "v7-source-m4x20-thin": {
+      "name": "V7 M4×20 薄头侧板夹紧螺钉",
+      "reason": "薄头头径与头高不明确，未指定低头标准。"
+    }
+  },
+  "axis": "轴向 +Z。螺钉杆尾在 Z=0，头在上方。沉头总长包含头高。销、螺母、垫圈均取下端面 Z=0。",
+  "counts": {
+    "ids": 110,
+    "files": 54,
+    "unknown": 16,
+    "legacy": 5
+  }
+}

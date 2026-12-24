@@ -1,0 +1,190 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "EO_75_376",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 10
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Edmund Optics",
+        "sku": "75-376",
+        "name": "20X Objective, Nikon CFI S Plan Fluor LWD",
+        "family": "Nikon CFI S Plan Fluor LWD Objectives",
+        "manufacturer": "Nikon",
+        "url": "https://www.edmundoptics.in/p/20x-objective-nikon-cfi-s-plan-fluor-lwd/57206/",
+        "spec_url": "https://www.edmundoptics.in/catalog/partnumber/_GridDetails/?partNumberID=57206&showHeading=true&previewCode=",
+        "family_url": "https://www.edmundoptics.co.uk/f/nikon-cfi-s-plan-fluor-lwd-objectives/40288/",
+        "step_url": null,
+        "drawing_url": null,
+        "mag": 20,
+        "na": {
+          "$q": [
+            7,
+            10
+          ]
+        },
+        "wd_mm": null,
+        "efl_mm": 10,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": {
+          "$q": [
+            1209,
+            20
+          ]
+        },
+        "diameter_mm": 38,
+        "length_mm": {
+          "$q": [
+            5749,
+            100
+          ]
+        },
+        "immersion": "N/A",
+        "conjugate": "Infinity Corrected",
+        "specs": {
+          "Model Number": "MRH08250",
+          "Compatible Tube Lens Focal Length (mm)": "Focal Length: 200mm",
+          "Type": "Microscope Objective",
+          "Style": "Infinity Corrected",
+          "Manufacturer": "Nikon",
+          "Field of View (mm)": "1.25",
+          "Length excluding Threads (mm)": "57.49",
+          "Maximum Diameter (mm)": "38",
+          "Weight (g)": "280",
+          "Compatible Cover Glass Thickness (mm)": "0-1.8",
+          "Horizontal Field of View, 1/2\" Sensor": "0.32",
+          "Horizontal Field of View, 2/3\" Sensor": "0.44",
+          "Magnification": "20X",
+          "Numerical Aperture NA": "0.70",
+          "Working Distance (mm)": "1.3 - 2.3",
+          "Field Number (mm)": "25",
+          "Parfocal Length (mm)": "60.45",
+          "Immersion Liquid": "N/A",
+          "Maximum Sensor Format": "2/3\"",
+          "Mounting Threads": "M25 x 0.75"
+        },
+        "efl_basis": "derived",
+        "geometry_source": null,
+        "cross_reference": null,
+        "dimension_note": null,
+        "mag_range": null,
+        "geometry": "envelope",
+        "cad_method": "spec_envelope",
+        "source_sha256": null,
+        "axis_basis": "nominal envelope",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "geometry_scope": "按单品标注的裸镜身长度与最大径占位，不含螺纹。螺纹长度待核。",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "EO_75_376",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              57491,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              38001,
+              1000
+            ]
+          }
+        ],
+        "height_mm": 19,
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 5653,
+        "sha256": "e6c71391c2c34075e8e3681290b0c16b5aaea082368218305f8c2f0b33706347"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "revision": "ENV-R1",
+  "evidence": "nominal",
+  "source": "Hiwonder",
+  "as_of": "2026-12-24",
+  "manufacturing_released": false,
+  "placementAllowed": false,
+  "scope": "按对应 SKU 的公开尺寸独立建立外形占位。原点为包络底面中心，不代表实际安装基准。未验证实物、公差、净空或安装。",
+  "components": {
+    "hiwonder-hx-30hm": {
+      "model": "HX-30HM",
+      "manufacturerSku": "21100237",
+      "url": "https://www.hiwonder.com/products/hx-30hm",
+      "drawing_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/HX-30HM_120bf750-a1f0-4a0f-85a5-ef3bed342390.jpg?v=1784973642",
+      "basis": "裸机规格 45 × 25 × 35，带舵盘尺寸图标示跨度 39。",
+      "axis": "Z 沿 45 高度，X 沿 25 宽度，Y 沿输出轴方向。",
+      "scope": "无舵盘的外形占位。图示壳体、凸部和轴端有多种跨度，未取得轴心相对端面的完整尺寸。未表示安装孔、轴、紧固件和线束。不可作为电机或驱动杆安装面。",
+      "file": "models/HX-30HM-body.step",
+      "sha256": "61baab386bdc9c2c33f7498fd8461e49218426d873977e91f8018a3908af6e8f",
+      "size_xyz_mm": [
+        25,
+        35,
+        45
+      ],
+      "bounds_mm": [
+        -12.5,
+        -17.5,
+        0.0,
+        12.5,
+        17.5,
+        45.0
+      ],
+      "solids": 1,
+      "with_horns": {
+        "scope": "可选双侧舵盘名义跨度。紧固件凸出和运动扫掠待复核，不代表镜架实际装有舵盘。",
+        "file": "models/HX-30HM-horns.step",
+        "sha256": "af31791d75e1cb5565bf4462a4e7f1391db2cc447c10aa98c0b5e09ddd6da15f",
+        "size_xyz_mm": [
+          25,
+          39,
+          45
+        ],
+        "bounds_mm": [
+          -12.5,
+          -19.5,
+          0.0,
+          12.5,
+          19.5,
+          45.0
+        ],
+        "solids": 1
+      }
+    },
+    "hiwonder-buslinker-v3": {
+      "model": "BusLinker V3.0",
+      "manufacturerSku": "21090270",
+      "url": "https://www.hiwonder.com/products/buslinker",
+      "manual_url": "https://wiki.hiwonder.com/projects/BusLinker/en/latest/docs/1_BusLinker_V3.0_Servo_Debugging_Board_User_Manual.html",
+      "drawing_url": "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/09_0428a827-dd98-4260-ba20-13fd58d97438.jpg?v=1764066690",
+      "basis": "厂家规格及使用手册 1.4，外形 42 × 33 × 15，安装孔距 36 × 28。",
+      "axis": "X、Y 沿 42 和 33 板边，Z 沿总厚度 15。",
+      "hole_count": 4,
+      "hole_pitch_xy_mm": [
+        36,
+        28
+      ],
+      "hole_callout_mm": 3,
+      "scope": "未给出孔阵列相对外轮廓的完整尺寸，模型不切孔。15 为含器件的总厚度，非 PCB 厚度。插拔空间、线束及接头突出量另核。",
+      "file": "models/BusLinker-V3.step",
+      "sha256": "ddc0a2fac92029984eae29f4c41c2b1d0b7ea9482494b5fa8d28962b0c19057a",
+      "size_xyz_mm": [
+        42,
+        33,
+        15
+      ],
+      "bounds_mm": [
+        -21.0,
+        -16.5,
+        0.0,
+        21.0,
+        16.5,
+        15.0
+      ],
+      "solids": 1
+    }
+  }
+}

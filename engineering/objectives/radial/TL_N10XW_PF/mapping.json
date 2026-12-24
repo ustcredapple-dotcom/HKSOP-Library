@@ -1,0 +1,182 @@
+{
+  "document": {
+    "format": "HKSOP/0.7",
+    "id": "TL_N10XW_PF",
+    "root": "Objective",
+    "mode": "candidate",
+    "vectors": {
+      "I": {
+        "v": {
+          "dx": 1,
+          "da": 3,
+          "dh": -2,
+          "db": -5,
+          "qRe": 0,
+          "qIm": 100
+        }
+      },
+      "O": {}
+    },
+    "maps": {
+      "Objective": {
+        "op": "bench_lens",
+        "in": [
+          "I"
+        ],
+        "out": [
+          "O"
+        ],
+        "params": {
+          "fields": [
+            "dx",
+            "da",
+            "dh",
+            "db",
+            "qRe",
+            "qIm"
+          ],
+          "focal": 20
+        },
+        "note": "非零测试光线。仅在等效主面作一阶计算，不包含高 NA 矢量聚焦、浸液界面、遮拦、色差或透过率。"
+      }
+    },
+    "units": {
+      "dx": "um",
+      "da": "urad",
+      "dh": "um",
+      "db": "urad",
+      "qRe": "mm",
+      "qIm": "mm"
+    },
+    "meta": {
+      "objective": {
+        "vendor": "Thorlabs",
+        "sku": "N10XW-PF",
+        "name": "10X Nikon CFI Plan Fluorite Objective, 0.30 NA, 3.5 mm WD",
+        "family": "Microscope Objectives, Water Dipping or Immersion",
+        "manufacturer": null,
+        "url": "https://www.thorlabs.com/item/n10xw-pf",
+        "spec_url": null,
+        "family_url": "https://www.thorlabs.com/microscope-objectives-water-dipping-or-immersion",
+        "step_url": "https://media.thorlabs.com/globalassets/items/n/n1/n10/n10xw-pf/ttn048936-e0w.step?v=0116013341",
+        "drawing_url": "https://media.thorlabs.com/globalassets/items/n/n1/n10/n10xw-pf/ttn048936-e0w.pdf?v=0116013338",
+        "mag": 10,
+        "na": {
+          "$q": [
+            3,
+            10
+          ]
+        },
+        "wd_mm": {
+          "$q": [
+            7,
+            2
+          ]
+        },
+        "efl_mm": 20,
+        "thread": "M25 x 0.75",
+        "parfocal_mm": 60,
+        "diameter_mm": null,
+        "length_mm": null,
+        "immersion": "Water Dipping",
+        "conjugate": "Infinity",
+        "specs": {
+          "Magnification": "10X",
+          "Manufacturer": "Nikon",
+          "Manufacturer Part #": "MRH07120",
+          "Objective Class": "Plan Fluorite",
+          "Numerical Aperture (NA)": "0.30",
+          "Effective Focal Length (EFL)": "20 mm",
+          "Entrance Pupil": "Ø12 mm",
+          "Working Distance": "3.5 mm",
+          "Resolution": "1.1 µm",
+          "Parfocal Length": "60 mm",
+          "Design Tube Lens Focal Length": "200 mm",
+          "Coverslip Correction": "N/A",
+          "Immersion": "Water Dipping",
+          "Wavelength Range": "360 - 1500 nm",
+          "Threading": "M25 x 0.75",
+          "Thread Depth": "5.1 mm",
+          "Temperature Range": "-18 - 60 °C (0 - 140 °F)"
+        },
+        "efl_basis": "catalog",
+        "geometry": "envelope",
+        "cad_method": "radial_envelope",
+        "source_sha256": "a757c2fe090c7535ddf9bdb481e92cebbde4e2459938334acdeb34b9c8a56eb8",
+        "axis_basis": "coaxial barrel faces",
+        "physical_front_back": "unknown",
+        "thread_evidence": null,
+        "reference": "局部 X 为名义镜筒轴线，轴向中点为零。Z=0 为底部切平面。I/O 共用数学参考面，主面和真实工作面位置待核。供本体选件，禁止直接落板。",
+        "placementAllowed": false,
+        "mechanical_mount": "unknown",
+        "optical_validation": "unknown",
+        "aperture_clearance": "unknown",
+        "approval": "pending",
+        "model": "paraxial",
+        "usage": "标称焦距近轴薄透镜 · 双轴光线与 q",
+        "example": "仅供数学回放，输入为测试值。"
+      },
+      "module": {
+        "format": "HKSOP-Module/1",
+        "id": "TL_N10XW_PF",
+        "revision": "R1",
+        "evidence": "nominal"
+      },
+      "layout": {
+        "size_mm": [
+          {
+            "$q": [
+              60961,
+              1000
+            ]
+          },
+          {
+            "$q": [
+              28081,
+              1000
+            ]
+          }
+        ],
+        "height_mm": {
+          "$q": [
+            351,
+            25
+          ]
+        },
+        "ports": {
+          "I": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          },
+          "O": {
+            "direction": [
+              1,
+              0
+            ],
+            "offset_mm": [
+              0,
+              0
+            ]
+          }
+        },
+        "motorized": 0,
+        "holes_mm": []
+      },
+      "manufacturing_released": false,
+      "step": {
+        "file": "module.step",
+        "bytes": 397288,
+        "sha256": "2c46b681a90020f56548d5e08b16911000694652e21cae3aae19430182ff0788"
+      }
+    }
+  },
+  "models": [
+    "bench@1"
+  ]
+}
