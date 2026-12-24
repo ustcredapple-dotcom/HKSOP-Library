@@ -60,6 +60,29 @@ class Fittings(unittest.TestCase):
         with self.assertRaises(ValueError):
             fittings.validate(p, d, p["bom"])
 
+    def test_reviewed_seats(self):
+        plates = screws = reliefs = 0
+        for key, plan in self.plans.items():
+            for req in plan["added"]:
+                if req["category"] == "holder" and "肩距" in req["note"]:
+                    # All 28 frozen pilot axes here point up from the plate.
+                    self.assertGreater(req["axis"][2], 0.99999, key)
+                    plates += 1
+            drive = plan["steps"].get("drive") or {}
+            for motor in drive.get("motors", {}).values():
+                for slot in motor["slots"]:
+                    part = plan["changes"][slot["part"]]["id"]
+                    if part in ("custom-motor-h2d2-b-r4", "custom-lc2m-b-r1"):
+                        self.assertEqual(slot["clamp_mm"], 5.0)
+                        self.assertEqual(slot["local_seat_z_mm"], -0.5)
+                        screws += 1
+                    if "side_relief" in slot:
+                        relief = slot["side_relief"]
+                        self.assertGreater(relief["head_clearance_mm"], 0.55)
+                        self.assertEqual(plan["changes"][relief["part"]]["id"], "custom-lc2m-s-r1")
+                        reliefs += 1
+        self.assertEqual((plates, screws, reliefs), (28, 44, 3))
+
     def test_design_export(self):
         with TemporaryDirectory() as temp:
             folder = Path(temp) / "example"

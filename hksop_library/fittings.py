@@ -354,6 +354,17 @@ def export_selection(root, counts, out=None):
                 "Drawing revision mismatch",
             )
             shutil.copyfile(src, dest / name)
+            if any(
+                row["base_id"] == "custom-lc2m-s-r1" for rows in changes.values() for row in rows
+            ):
+                name = "LC2M-side.pdf"
+                src = folder / name
+                check(
+                    not src.is_symlink()
+                    and digest(src) == kit_files._read(folder / "index.json")["side_sha256"],
+                    "Side plate drawing revision mismatch",
+                )
+                shutil.copyfile(src, dest / name)
             for k, rows in changes.items():
                 (dest / k).mkdir()
                 for row in rows:

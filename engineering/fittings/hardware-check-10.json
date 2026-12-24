@@ -1,7 +1,7 @@
 [
   {
     "id": "uma1-r10-louc1-dr-motor-0",
-    "pairs": 43,
+    "pairs": 42,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -47,8 +47,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.12511041900254,
-          40.12511041900254
+          27.84807316629174,
+          27.848073166291726
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -97,11 +97,13 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 19,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-louc1-dr-motor-45",
-    "pairs": 51,
+    "pairs": 52,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -147,8 +149,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.12511041887945,
-          40.12511041887945
+          27.848073166415375,
+          27.84807316641536
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -197,11 +199,13 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 19,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-louc1-ll-motor-0",
-    "pairs": 39,
+    "pairs": 38,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -247,8 +251,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.125110419002525,
-          40.125110419002525
+          27.84807316629174,
+          27.848073166291748
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -297,11 +301,13 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 19,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-louc1-ll-motor-45",
-    "pairs": 49,
+    "pairs": 50,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -347,8 +353,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.125110419116965,
-          40.12511041911697
+          27.848073166175723,
+          27.848073166175713
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -397,11 +403,13 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 19,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-louc1-ll-motor-front-0",
-    "pairs": 38,
+    "pairs": 37,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -447,8 +455,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.125110419002525,
-          40.125110419002525
+          27.84807316629174,
+          27.848073166291748
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -477,11 +485,13 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 17,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-louc1-ll-motor-front-45",
-    "pairs": 45,
+    "pairs": 46,
     "exceptions": [
       {
         "first": "HW_hardware-h2-r3-m2x10_01",
@@ -527,8 +537,8 @@
         "first": "HW_M4x14_01",
         "second": "0001_custom-uma1-r10_1_0",
         "volumes_mm3": [
-          40.125110419116965,
-          40.12511041911697
+          27.848073166175723,
+          27.848073166175713
         ],
         "outside_shank_mm3": 0.0,
         "reason": "nominal_shank_in_declared_host_thread_not_verified"
@@ -557,7 +567,9 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 17,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-mt-am1s5-h2-0",
@@ -637,7 +649,9 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 20,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-mt-am1s5-h2-45",
@@ -717,7 +731,9 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 20,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-mt-am1s5-h2-flip-0",
@@ -777,7 +793,9 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 18,
+    "relocated": 0
   },
   {
     "id": "uma1-r10-mt-am1s5-h2-flip-45",
@@ -837,6 +855,8 @@
     "overlap": [],
     "unknown": [],
     "manufacturing_released": false,
-    "scope": "All added hardware against assembly"
+    "scope": "All added hardware against assembly",
+    "added": 18,
+    "relocated": 0
   }
 ]

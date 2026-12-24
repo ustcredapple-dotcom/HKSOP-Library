@@ -2,7 +2,7 @@
   "format": "HKSOP-Fittings/1",
   "manufacturing_released": false,
   "bindings": {
-    "library.json": "f947f6270f9a388ad6e0a69a9967cd3fa2ea7f6b46888e5ae1e60d6b65ef2302",
+    "library.json": "d1795f3031e15d0a037d7c1d4ebb62f4cb24593dd9e63310251162f2cd91ce57",
     "assemblies/index.json": "fada1193ee50ed81cdb6d96df4b4c0a0ae22e69927035081593874d9d838438f",
     "fasteners/manifest.json": "467b77bece7b3b7a674d80cd4f95446928c3f0023da8d32431395c1f8794446e",
     "fasteners/fixed-joints.json": "2eaeca61681268fb1d2ab83a48f37c41c5e4cffd511057a27211fdd4f3a927f6"
@@ -361,7 +361,7 @@
       "revised": 0
     },
     "for1-l1-motor-xbk-axial-h75-r2": {
-      "sha256": "f2b9fe553cd5f877b674d4ff0ca1125a2ae1ea7b6dce426ea8fa64a155fd0acc",
+      "sha256": "355ee4e4203c715ee6bd7e024d229f3a8c2c765b2f79a56ed4f8e98595643b42",
       "hardware": 22,
       "existing": 0,
       "added": 13,
@@ -385,7 +385,7 @@
       "revised": 31
     },
     "kungshu-louc1-dr-manual-0-r1": {
-      "sha256": "26925365955a1bb0289d3040d076926b261af9c192a3fbc1376335434cce4ce4",
+      "sha256": "03d386b239049f497e2c6aee1aa79dbbf9cdce6fc4482b7da990381bbd0c2935",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -393,7 +393,7 @@
       "revised": 0
     },
     "kungshu-louc1-dr-manual-45-r1": {
-      "sha256": "e0a3d4f9fad4f48c9698a2abaa5f34b23a624a98bff1b0bb70ce8612830320d0",
+      "sha256": "66666137bf9fafbe26525b0df3c4fbb8a3792bce133772cbdeafd339802b404a",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -401,7 +401,7 @@
       "revised": 0
     },
     "kungshu-louc1-dr-motorized-0-r1": {
-      "sha256": "54157f846d55f3fdc5e9907f10b324a4aa80c36adf5a04468f06640285e320d3",
+      "sha256": "ce1630d5b4eea9e56e044354ba078d3f842b8103e3773ad8b7a7bd013b8e53cf",
       "hardware": 15,
       "existing": 0,
       "added": 15,
@@ -409,7 +409,7 @@
       "revised": 31
     },
     "kungshu-louc1-dr-motorized-45-r1": {
-      "sha256": "52a7586773777f5558849131995fceb74e3a6a000fd99c33426fef6ff0c9d828",
+      "sha256": "906eb3f28f7eb7fbacdcd4966d7f17868501808193af7e53a3fc61152ec990d6",
       "hardware": 15,
       "existing": 0,
       "added": 15,
@@ -417,7 +417,7 @@
       "revised": 31
     },
     "kungshu-louc1-ll-manual-0-r1": {
-      "sha256": "8bf75a6c46fed3ed90a21a9b73c9120aaafc0d549cfd786d138c77dc2dd33403",
+      "sha256": "8ca8164c40e918764b14e68d6c6a3f0634de5dee5e8e63cfe6fbeddc8929b392",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -425,7 +425,7 @@
       "revised": 0
     },
     "kungshu-louc1-ll-manual-45-r1": {
-      "sha256": "163714b1a1039b432a09a1a117fdf8ab7f02d529b97148223b6209afd80c7001",
+      "sha256": "4f4f4b19215138e61275b39b8fae5de455853b1c6a441c22c9d1d9d27387f37a",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -433,7 +433,7 @@
       "revised": 0
     },
     "kungshu-louc1-ll-motorized-0-r1": {
-      "sha256": "d8462d91e9b8b1abd1dd21c37f2415a18f37cbaf71d2912d09b4e51508055480",
+      "sha256": "06eb90fd1376ab05bbbdec3dcb4cc1eff1d60fa7db878915b76e1b081d9d673f",
       "hardware": 15,
       "existing": 0,
       "added": 15,
@@ -441,7 +441,7 @@
       "revised": 31
     },
     "kungshu-louc1-ll-motorized-45-r1": {
-      "sha256": "a98174f1fa74a9d451b38a8e3fd0bace16b73b29430d58f8d4c1946389efb370",
+      "sha256": "8bca50240909fd9efd12963e7d06338903b3e06405829ad221ece1dd9d2a9dec",
       "hardware": 15,
       "existing": 0,
       "added": 15,
@@ -537,7 +537,7 @@
       "revised": 31
     },
     "louc2-dl-lc2a-h62p5-0-r1": {
-      "sha256": "86db860f252d186315c59264d8ffc2d8d82133d917e4dd9c9f6d8aaf941fc664",
+      "sha256": "bda7ffb98ac4c986fdb4da338d2665809dce2a8dd298952dd8f419d20a68442a",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -545,7 +545,7 @@
       "revised": 0
     },
     "louc2-dl-lc2a-h62p5-45-r1": {
-      "sha256": "89aebbe944d768423007e75b4cd8ccefb85fab4633256c4833b281af37044c01",
+      "sha256": "6a4edcd651410bef7829c1d6047fd73f24258b2b61c640920733ecef8527ac72",
       "hardware": 7,
       "existing": 0,
       "added": 7,
@@ -553,7 +553,7 @@
       "revised": 0
     },
     "mirror-hpb1-0deg": {
-      "sha256": "2ff76154518f6e887200b0cd95b1a76356bffebb7ed9c6c93986cfb6e801385a",
+      "sha256": "8ef6657fb0d165f7368713669d04db451e58ca0374540a465e3c2d7acbde3adf",
       "hardware": 6,
       "existing": 0,
       "added": 6,
@@ -561,7 +561,7 @@
       "revised": 0
     },
     "mirror-hpb1-45deg": {
-      "sha256": "f146c69fcc1074d305e00383afd216079c903e97025eed9183e1bcfe981ad629",
+      "sha256": "76d0d8fcccf48c72d48ec159ce09e6e74fa32ab2b1b05891c50d02a4defe736b",
       "hardware": 6,
       "existing": 0,
       "added": 6,
@@ -641,7 +641,7 @@
       "revised": 32
     },
     "motor-2-90-h2-coplanar-r1": {
-      "sha256": "0a97baa4fd246ec489b9c7cb5f653bd43254cf72488e2591cc865a44b95e8111",
+      "sha256": "9bd5bae3d3c5025d3b11ce28c93ce17a82ebc45b89828e2a68bfc6a9eb10fdbf",
       "hardware": 9,
       "existing": 0,
       "added": 9,
@@ -1865,7 +1865,7 @@
       "revised": 0
     },
     "uma1-r10-louc1-dr-manual-0": {
-      "sha256": "2fd4af38a4074ba2c9bd42c6cfdf413e1b84359cafed40b0b1b92b74e634ef49",
+      "sha256": "49e11244aa0c49c59f82206a99d87f5f907b72b72baa028bb7afc500347f1f44",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -1873,7 +1873,7 @@
       "revised": 0
     },
     "uma1-r10-louc1-dr-manual-45": {
-      "sha256": "1783f7160260a2fe3ce052f72115e953a25a6ee0b05256d251c77c886a0f1279",
+      "sha256": "c10d456564255fdd5dca7b3a103ffe6606d079b512e9fd70dad552b7101c9c5d",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -1881,7 +1881,7 @@
       "revised": 0
     },
     "uma1-r10-louc1-dr-motor-0": {
-      "sha256": "06db74524ad85fb5f5d537c9cce67f9abcaacdb9cf516785ba83319fec5caa5b",
+      "sha256": "ea14d2c06d03bda5ff233962c2e15f17c313d1dc6fc129c682513cb1fd8c8f63",
       "hardware": 19,
       "existing": 0,
       "added": 19,
@@ -1889,7 +1889,7 @@
       "revised": 31
     },
     "uma1-r10-louc1-dr-motor-45": {
-      "sha256": "54973611a0e6829b7b802a60fba0fa19288b31fa879a5c62adcae27943e8ff34",
+      "sha256": "58492b31bda984140a494c7938ba430faa4cde49886b6d39944875e3f358b5d3",
       "hardware": 19,
       "existing": 0,
       "added": 19,
@@ -1897,7 +1897,7 @@
       "revised": 31
     },
     "uma1-r10-louc1-ll-manual-0": {
-      "sha256": "5bcbc6dff3c4c06fea24a59502782c27c639ddecc6cbc4f8d6d61fb974200b0d",
+      "sha256": "ae1644ff2aad2d09a6be8f4f99bf129af08752d3d1ff4d6402a52c6cb6050091",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -1905,7 +1905,7 @@
       "revised": 0
     },
     "uma1-r10-louc1-ll-manual-45": {
-      "sha256": "d78dd63302583ed487f47738cfb19a193f8eee7a960e7df32843f00662e5457d",
+      "sha256": "a240f5b8950aec3c0fd33a2cc810f666dda7916bd435bcba53a95c138c1d554e",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -1913,7 +1913,7 @@
       "revised": 0
     },
     "uma1-r10-louc1-ll-motor-0": {
-      "sha256": "4d2ff5244665e13bcb761d428c3fe69ce49775557b663fec7e79454aa3d47426",
+      "sha256": "f14de6c26974f0db4227bb5bedd324fba65f1b3f1e14b1d4111bcc3e66c0083d",
       "hardware": 19,
       "existing": 0,
       "added": 19,
@@ -1921,7 +1921,7 @@
       "revised": 31
     },
     "uma1-r10-louc1-ll-motor-45": {
-      "sha256": "1baa8943837c31059c0dd4ea62e12d484e2ebc9fd597139e9f830d4d68ee6a04",
+      "sha256": "9dc3ae6fb8e38f4511ab632ed06b6faf24b69c690421959f6aa027b48dea536b",
       "hardware": 19,
       "existing": 0,
       "added": 19,
@@ -1929,7 +1929,7 @@
       "revised": 31
     },
     "uma1-r10-louc1-ll-motor-front-0": {
-      "sha256": "83f95a794b28d42acda57141ac9f3a2191f77bd3c33d187ba6211375cd575250",
+      "sha256": "1893b92f1f0232ad9da41f3b914f56591ce2b13302f0fb49aab90d27c46b1261",
       "hardware": 17,
       "existing": 0,
       "added": 17,
@@ -1937,7 +1937,7 @@
       "revised": 31
     },
     "uma1-r10-louc1-ll-motor-front-45": {
-      "sha256": "55f37e0c0a2a897b16be15f2e62d5f1dc8dcafb2384ff55134f05ad1e364dd63",
+      "sha256": "6ba8f5266c42ee8f04a3c4f26f0082dc94b78683da7d2478da65150dd4e26ebc",
       "hardware": 17,
       "existing": 0,
       "added": 17,
@@ -2081,31 +2081,31 @@
       "revised": 0
     },
     "uma2-r3-lc2m-0": {
-      "sha256": "67c5fd94afdd579d9db2e5e47fe4dfb7919904d411098d690b4c6ac382ea1e92",
+      "sha256": "6b6343eacdc4e4074fba8a9b9db152f1ec13a905c9ac08a1165e74fae31fd99d",
       "hardware": 23,
       "existing": 12,
       "added": 11,
       "pending": 0,
-      "revised": 39
+      "revised": 40
     },
     "uma2-r3-lc2m-45": {
-      "sha256": "da98e279cab086a5be9cb031835446275a2177840064c8f1684d4d8d7c457aeb",
+      "sha256": "e1ec33509eb2edbb2d91d79e638c20e127ad89613e8cd963adcb8895c6ec6d88",
       "hardware": 23,
       "existing": 12,
       "added": 11,
       "pending": 0,
-      "revised": 39
+      "revised": 40
     },
     "uma2-r3-lc2m-90": {
-      "sha256": "d90df35a85810d5391ec1f5d03c35c9a436769671d3c841e4c03abe535af80f9",
+      "sha256": "07cf93eeceb886d4e7767a66fb62a1bc086249a562b6c16efd1c5a61fa14071f",
       "hardware": 23,
       "existing": 12,
       "added": 11,
       "pending": 0,
-      "revised": 39
+      "revised": 40
     },
     "uma2-r3-louc2-dl-0": {
-      "sha256": "3c42d7080a8141879865eb114c9acd4ddbec868ed8c609d1b6810c382af7af88",
+      "sha256": "46024b6cd629d90fb972b5c59b2e94a3988ef8eaf8713247c5108fa061e06c07",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -2113,7 +2113,7 @@
       "revised": 0
     },
     "uma2-r3-louc2-dl-45": {
-      "sha256": "2f3dec2962504998ed36b14daa912f5a8f3b56cb343f8ca17cd94550a7334772",
+      "sha256": "0aac571c2b68d70f2383ede2db9858f7c43be8583e62563756302c5a2ee9db29",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -2121,7 +2121,7 @@
       "revised": 0
     },
     "uma2-r3-louc2-dl-90": {
-      "sha256": "15a74311f8e905aeca6a248f6414ac758b52b942b521adec8a56127d62e05efb",
+      "sha256": "734443e12fbf2a416ee4461cadd7c3f2a7fd4bd4bce31e91e8438ec088490720",
       "hardware": 11,
       "existing": 0,
       "added": 11,
@@ -2177,7 +2177,7 @@
       "revised": 0
     },
     "uma2-r3-mt-am2s5-h2-0": {
-      "sha256": "174f54170b2df6a1f810f53a75d06e2936d7d3a35cc2ad8cec62ab14af8d5782",
+      "sha256": "5e1e3d30cf1cd8fffdc4538e5a62f2175eab695555a6941fa3b617e11249ba7d",
       "hardware": 16,
       "existing": 0,
       "added": 16,
@@ -2185,7 +2185,7 @@
       "revised": 31
     },
     "uma2-r3-mt-am2s5-h2-45": {
-      "sha256": "dcaf33ce5fb74ba49a2deae87e11b3654b5b4a3e7cb121caf5bd15550958a339",
+      "sha256": "af09349f4e87b1fe35e7757582d5339a6abaeeb842f028919a794b648bc62338",
       "hardware": 16,
       "existing": 0,
       "added": 16,
@@ -2193,7 +2193,7 @@
       "revised": 31
     },
     "uma2-r3-mt-am2s5-h2-90": {
-      "sha256": "902e97bc4295e38f8d4de4b5fbadbbaa93496731650da3e93b286e26db933532",
+      "sha256": "89192ac6c5ce42fc3bcbbce074feefa7b1f2fc00f64a4a7670cd7f0828fe426a",
       "hardware": 16,
       "existing": 0,
       "added": 16,
@@ -2425,5 +2425,6 @@
       "revised": 0
     }
   },
-  "drawing_sha256": "db717f3d1068f7b2d6f589cf94415bb7354a35ce06e697001fcca659e7aa3650"
+  "drawing_sha256": "db717f3d1068f7b2d6f589cf94415bb7354a35ce06e697001fcca659e7aa3650",
+  "side_sha256": "02c4adc271aa0e1627a0df9e3a059ba2e8ef9e28e7cddd7433002314baf2890e"
 }

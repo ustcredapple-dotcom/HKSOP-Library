@@ -19,7 +19,7 @@
    "base": [
     -16.250000000000014,
     -21.768236571106556,
-    134.08567139000002
+    133.78567139
    ],
    "axis": [
     -2.0679515313825696e-25,
@@ -40,7 +40,7 @@
    "base": [
     -16.500000000000014,
     2.6817634288962395,
-    134.08567139000002
+    133.78567139
    ],
    "axis": [
     -2.0679515313825696e-25,
@@ -61,7 +61,7 @@
    "base": [
     16.249999999999993,
     -21.768236571106556,
-    134.08567139000002
+    133.78567139
    ],
    "axis": [
     -2.0679515313825696e-25,
@@ -82,7 +82,7 @@
    "base": [
     16.499999999999993,
     2.6817634288962395,
-    134.08567139000002
+    133.78567139
    ],
    "axis": [
     -2.0679515313825696e-25,
@@ -562,8 +562,8 @@
     1.0,
     123.78567129
    ],
-   "sha256": "9fcbaa4b9878258609be768b44f084fde49bed9d8f87e984b61e7ddd440126d4",
-   "volume_mm3": 6882.329035189112
+   "sha256": "3311386733ae4dc49951667d915a55f56457f516363505bd0ed1d530dbb8e012",
+   "volume_mm3": 6881.727067979869
   },
   "0020_review_hiwonder-hx-30hm_0": {
    "kind": "move",
@@ -850,13 +850,14 @@
         0.9550606872637816,
         -1.430474556975352e-20
        ],
-       "local_seat_z_mm": -0.2,
-       "clamp_mm": 4.7,
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
        "edge_web_mm": 1.05,
        "previous_slot_web_mm": 1.299999999999993,
        "rebuilt_rim": true,
        "head_seat_area_mm2": 4.961715977387715,
        "head_diameter_mm": 3.8,
+       "counterbore_mm": null,
        "cover_relief_mm": null,
        "tangency_plane_mm": 4.5,
        "old_passage_top_mm": 4.2,
@@ -865,7 +866,7 @@
        "cover_bore_mm": 1.6,
        "fastening": "unverified_M2_pilot",
        "screw": "hardware-h2-r3-m2x10",
-       "projection_mm": 5.300000000000001
+       "projection_mm": 5.0
       },
       {
        "old_xy_mm": [
@@ -884,13 +885,14 @@
         0.9999999999999999,
         -1.497264076164426e-20
        ],
-       "local_seat_z_mm": -0.2,
-       "clamp_mm": 4.7,
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
        "edge_web_mm": 1.05,
        "previous_slot_web_mm": 1.0444775611037642,
        "rebuilt_rim": true,
        "head_seat_area_mm2": 6.204002204938885,
        "head_diameter_mm": 3.8,
+       "counterbore_mm": null,
        "cover_relief_mm": [
         8.5,
         -12.6,
@@ -905,7 +907,7 @@
        "cover_bore_mm": 2.2,
        "fastening": "unverified_clearance_hole",
        "screw": "hardware-h2-r3-m2x10",
-       "projection_mm": 5.300000000000001
+       "projection_mm": 5.0
       }
      ],
      "rod": "0024_custom-motor-h2d2-l-r2_1_0",
@@ -937,6 +939,26 @@
       0.9999999999999999,
       124.28567139
      ],
+     "slot_local_to_world": [
+      8.470329472543003e-22,
+      -1.0000000000000002,
+      2.0679515313825692e-25,
+      -26.500000000000014,
+      0.9999999999999999,
+      -4.235164736271502e-22,
+      2.1522230195045854e-20,
+      -30.07375900999999,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      124.28567139
+     ],
+     "bridge_normal_local": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "datum_offset_mm": 0.0,
      "supplier_to_world": [
       2.680435814404646e-25,
       -0.9999999999970962,
@@ -1059,13 +1081,14 @@
         0.9550606872637816,
         -1.4294815582185836e-20
        ],
-       "local_seat_z_mm": -0.2,
-       "clamp_mm": 4.7,
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
        "edge_web_mm": 1.05,
        "previous_slot_web_mm": 1.3,
        "rebuilt_rim": true,
        "head_seat_area_mm2": 4.961715977387713,
        "head_diameter_mm": 3.8,
+       "counterbore_mm": null,
        "cover_relief_mm": null,
        "tangency_plane_mm": 4.5,
        "old_passage_top_mm": 4.2,
@@ -1074,7 +1097,7 @@
        "cover_bore_mm": 1.6,
        "fastening": "unverified_M2_pilot",
        "screw": "hardware-h2-r3-m2x10",
-       "projection_mm": 5.300000000000001
+       "projection_mm": 5.0
       },
       {
        "old_xy_mm": [
@@ -1093,13 +1116,14 @@
         0.9999999999999999,
         -1.497264076164426e-20
        ],
-       "local_seat_z_mm": -0.2,
-       "clamp_mm": 4.7,
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
        "edge_web_mm": 1.05,
        "previous_slot_web_mm": 1.0444775611037784,
        "rebuilt_rim": true,
        "head_seat_area_mm2": 6.204002204938885,
        "head_diameter_mm": 3.8,
+       "counterbore_mm": null,
        "cover_relief_mm": [
         8.5,
         -12.6,
@@ -1114,7 +1138,7 @@
        "cover_bore_mm": 2.2,
        "fastening": "unverified_clearance_hole",
        "screw": "hardware-h2-r3-m2x10",
-       "projection_mm": 5.300000000000001
+       "projection_mm": 5.0
       }
      ],
      "rod": "0021_motor-adapter-m3_1_0",
@@ -1146,6 +1170,26 @@
       0.9999999999999999,
       124.28567139
      ],
+     "slot_local_to_world": [
+      8.470329472543003e-22,
+      -1.0000000000000002,
+      2.0679515313825692e-25,
+      26.499999999999993,
+      0.9999999999999999,
+      -4.235164736271502e-22,
+      2.1522230195045854e-20,
+      -30.07375900999999,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      124.28567139
+     ],
+     "bridge_normal_local": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "datum_offset_mm": 0.0,
      "supplier_to_world": [
       2.680435814404646e-25,
       -0.9999999999970962,
