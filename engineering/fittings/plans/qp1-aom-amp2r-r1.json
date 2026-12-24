@@ -1,0 +1,370 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "qp1-aom-amp2r-r1",
+ "assembly_sha256": "51122b815c1bfcf2cd01bcd45f6406b1c562a171735b5cf0ae41fa5aa08bf68c",
+ "bom": {
+  "new-hardware-f0579b934c7c": 1,
+  "new-hardware-1d23c1ca342d": 2,
+  "new-r3-hardware-b63ea2222bac": 4,
+  "hardware-iso4762-m3x8": 3,
+  "hardware-dowel-d2x6": 2,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    -5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-qp1b-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-qp1b-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    0.0,
+    6.7
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-qp1b-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 4.2 mm，名义旋入 5.8 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    -18.3,
+    -21.51370845,
+    13.5
+   ],
+   "axis": [
+    1e-11,
+    -6.1e-10,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-qp1b-r1_1_0",
+    "0003_lbtek-amp-2r_1_0"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 12 mm，名义旋入 7.20 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    6.7,
+    -21.51370847,
+    13.5
+   ],
+   "axis": [
+    1e-11,
+    -6.1e-10,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-qp1b-r1_1_0",
+    "0003_lbtek-amp-2r_1_0"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 12 mm，名义旋入 7.20 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-1d23c1ca342d_02",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    -9.8,
+    -10.25,
+    40.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0026_lbtek-amp-2r_1_23",
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.70 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    15.2,
+    -10.25,
+    40.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0026_lbtek-amp-2r_1_23",
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.70 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_02",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    -9.8,
+    19.75,
+    40.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0026_lbtek-amp-2r_1_23",
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.70 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_03",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    15.2,
+    19.75,
+    40.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0026_lbtek-amp-2r_1_23",
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.70 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_04",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -21.3,
+    -20.5,
+    46.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -21.3,
+    20.5,
+    46.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    20.7,
+    0.0,
+    46.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-qp1t-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_03",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 7,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m3x8": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "hardware-iso4762-m3x8": "仅有安装接口，接收原件待核。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

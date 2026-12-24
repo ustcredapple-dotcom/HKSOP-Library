@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "fixed-1-90",
+ "assembly_sha256": "ac2ccc4e320e317fc599ccaebb735ee438575fb9106b8e6a84c2fbf3b46f64ea",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

@@ -1,0 +1,237 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "uma1-r8-pbs05-0",
+ "assembly_sha256": "0494abb0a31040d5dd7208a476d3656107c432b9782fd382b0bb88e6866d65f0",
+ "bom": {
+  "hardware-dowel-d2x6": 2,
+  "metric-m1-post-pin-d2x8": 2,
+  "metric-m1-post-m4x14": 2,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    5.0,
+    0.0,
+    33.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -5.0,
+    0.0,
+    33.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    0.0,
+    -8.5,
+    31.6
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_metric-m1-post-m4x14_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    0.0,
+    0.0,
+    31.6
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-37p5mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_metric-m1-post-m4x14_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    -5.0,
+    -23.96916862,
+    45.1
+   ],
+   "axis": [
+    -1e-11,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma1-r8_1_0",
+    "0004_lbtek-mt-am05-purchased_1_2"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_hardware-dowel-d2x6_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    5.0,
+    -23.96916862,
+    45.1
+   ],
+   "axis": [
+    -1e-11,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma1-r8_1_0",
+    "0004_lbtek-mt-am05-purchased_1_2"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_hardware-dowel-d2x6_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 8,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

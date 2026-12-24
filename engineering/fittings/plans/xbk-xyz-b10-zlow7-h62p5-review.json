@@ -1,0 +1,116 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "xbk-xyz-b10-zlow7-h62p5-review",
+ "assembly_sha256": "9e5edbfb82434aa5a7a11127c48f036932135e5ad79f4a863d7d4ae17eb2a95f",
+ "bom": {
+  "hardware-iso4762-m6x12": 4,
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    -25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_32-XYZ-B_R2_T10_REVIEW_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    25.0,
+    -25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_32-XYZ-B_R2_T10_REVIEW_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_32-XYZ-B_R2_T10_REVIEW_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    25.0,
+    25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_32-XYZ-B_R2_T10_REVIEW_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m3x8": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "hardware-iso4762-m3x10": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4
+ },
+ "unavailable": []
+}

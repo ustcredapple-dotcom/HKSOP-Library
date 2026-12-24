@@ -1,0 +1,17 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "cavity-mirror-127-r3",
+ "assembly_sha256": "e1c31edb4304ceb035f84b3d9aa040b1e4d9fc59c81961d3f0656724741da152",
+ "bom": {
+  "ganter-gn9135-m3-3-ku": 1
+ },
+ "existing": {
+  "0021_ganter-gn9135-m3-3-ku_1_0": "ganter-gn9135-m3-3-ku"
+ },
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

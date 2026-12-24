@@ -1,0 +1,87 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "new-waveplate-single",
+ "assembly_sha256": "bb5133fb0cd7ae1d698d459adcdfad0a0211604ab2d2c795508cd45eb504c819",
+ "bom": {
+  "metric-m1-post-m4x18": 1,
+  "metric-m1-post-pin-d2x8": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-waveplate-single-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-waveplate-single-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x18",
+   "base": [
+    -8.5,
+    0.0,
+    19.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-waveplate-single-adapter-1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 12.5 mm，名义旋入 5.5 mm。",
+   "label": "HW_metric-m1-post-m4x18_01",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

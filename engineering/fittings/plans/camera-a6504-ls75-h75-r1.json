@@ -1,0 +1,208 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "camera-a6504-ls75-h75-r1",
+ "assembly_sha256": "9ec8c67c3cac775dca29cd7a8a2151bf6e965b950d9e75714891b4068b485fb6",
+ "bom": {
+  "hardware-xbk-iso4762-m6x8": 4,
+  "new-hardware-0cc1a2908550": 4,
+  "hardware-ls75-board-m6-length-select": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    -25.0,
+    -62.5,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_lbtek-ls75-50c_1_1",
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    25.0,
+    -62.5,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_lbtek-ls75-50c_1_1",
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    25.0,
+    62.5,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_lbtek-ls75-50c_1_1",
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_03",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    -25.0,
+    62.5,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_lbtek-ls75-50c_1_1",
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_04",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    -20.0,
+    -44.15,
+    38.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-0cc1a2908550_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    -20.0,
+    47.35,
+    38.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-0cc1a2908550_02",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    20.0,
+    -44.15,
+    38.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-0cc1a2908550_03",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    20.0,
+    47.35,
+    38.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0180_custom-36-ls75-a-r1_1_0"
+   ],
+   "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-0cc1a2908550_04",
+   "basis": "head_reference",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "new-hardware-0cc1a2908550": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "hardware-ls75-board-m6-length-select": "无确认的装配尺寸。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "new-hardware-0cc1a2908550": "仅有安装接口，接收原件待核。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-ls75-board-m6-length-select": 4
+ },
+ "unavailable": [
+  "3962ef32a674ba69f119daf253b9f495c21b300d4d6572d99e0e1bcc48bdb6cc"
+ ]
+}

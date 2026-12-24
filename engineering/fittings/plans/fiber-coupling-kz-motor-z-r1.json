@@ -1,0 +1,915 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "fiber-coupling-kz-motor-z-r1",
+ "assembly_sha256": "934999436d16bce15a289ad1473a7c23530ffeb87006257b7fc3ac1a7d5ddb87",
+ "bom": {
+  "mop50-end-m3x8": 8,
+  "new-hardware-f0579b934c7c": 1,
+  "new-hardware-1d23c1ca342d": 1,
+  "new-hardware-ff9fb49c865c": 2,
+  "hardware-iso4762-m2x8": 4,
+  "hardware-flat-set-m3x6-soft-tip": 2,
+  "hardware-flat-set-m3x4": 2
+ },
+ "existing": {
+  "0003_mop-50_1_1": "mop50-end-m3x8",
+  "0007_mop-50_1_2": "mop50-end-m3x8",
+  "0008_mop-50_2_1": "mop50-end-m3x8",
+  "0011_mop-50_2_2": "mop50-end-m3x8",
+  "0004_mop-50_3_1": "mop50-end-m3x8",
+  "0006_mop-50_3_2": "mop50-end-m3x8",
+  "0009_mop-50_4_1": "mop50-end-m3x8",
+  "0012_mop-50_4_2": "mop50-end-m3x8"
+ },
+ "added": [
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    17.694477561106552,
+    93.5,
+    86.25000000000001
+   ],
+   "axis": [
+    2.1522230195045857e-20,
+    -1.0,
+    2.0679515313825696e-25
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0016_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 16 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-iso4762-m2x8_01",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    17.694477561106552,
+    93.5,
+    106.75000000000001
+   ],
+   "axis": [
+    2.1522230195045857e-20,
+    -1.0,
+    2.0679515313825696e-25
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0016_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 16 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-iso4762-m2x8_02",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    -6.755522438896243,
+    93.5,
+    86.50000000000001
+   ],
+   "axis": [
+    2.1522230195045857e-20,
+    -1.0,
+    2.0679515313825696e-25
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0016_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 16 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-iso4762-m2x8_03",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    -6.755522438896243,
+    93.5,
+    106.50000000000001
+   ],
+   "axis": [
+    2.1522230195045857e-20,
+    -1.0,
+    2.0679515313825696e-25
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0016_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 16 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-iso4762-m2x8_04",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    8.0,
+    39.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0000_custom-fc-kz-r3-a_1_0"
+   ],
+   "interface_only": true,
+   "note": "R3 转接板底部 M4×10。夹厚 6 mm，向上旋入 4 mm，接收孔及原件待核。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    -5.0,
+    0.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-fc-kz-r3-a_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    5.0,
+    0.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-fc-kz-r3-a_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    0.0,
+    -8.5,
+    19.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-fc-kz-r3-a_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 6 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "hardware-flat-set-m3x6-soft-tip",
+   "base": [
+    -15.0,
+    47.5,
+    80.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0002_mop-50_3_0"
+   ],
+   "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。",
+   "label": "HW_hardware-flat-set-m3x6-soft-tip_01",
+   "basis": "body_only",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-flat-set-m3x6-soft-tip",
+   "base": [
+    15.0,
+    47.5,
+    80.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0014_custom-fz-kz-br-r1_1_0",
+    "0005_mop-50_1_0"
+   ],
+   "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。",
+   "label": "HW_hardware-flat-set-m3x6-soft-tip_02",
+   "basis": "body_only",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-flat-set-m3x4",
+   "base": [
+    32.5,
+    65.5,
+    96.5
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0017_custom-fz-kz-sl-r1_1_0"
+   ],
+   "note": "KZ电动R1 第1页，仅按接口复核。源旋钮中心X26、Z96.5，Ø13外圆与套筒Ø2.5径向孔定尖端位置。KZ侧为开放曲面。",
+   "interface_only": true,
+   "label": "HW_hardware-flat-set-m3x4_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-flat-set-m3x4",
+   "base": [
+    26.0,
+    65.5,
+    103.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0017_custom-fz-kz-sl-r1_1_0"
+   ],
+   "note": "KZ电动R1 第1页，仅按接口复核。源旋钮中心X26、Z96.5，Ø13外圆与套筒Ø2.5径向孔定尖端位置。KZ侧为开放曲面。",
+   "interface_only": true,
+   "label": "HW_hardware-flat-set-m3x4_02",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {
+  "0016_review_hiwonder-hx-30hm_0": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_1": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_2": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_3": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_4": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_5": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_6": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_7": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_8": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_9": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_10": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_11": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_12": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0016_review_hiwonder-hx-30hm_13": {
+   "kind": "move",
+   "matrix": [
+    0.9999999459727054,
+    -0.0003287165744817848,
+    -7.665192860764961e-18,
+    0.027613596966119758,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.3319212770432643e-14,
+    2.8116357167860713,
+    6.041637070055537e-22,
+    -2.3319214030231565e-14,
+    1.0,
+    1.9610979506978765e-12
+   ]
+  },
+  "0015_custom-fz-kz-h2-r1_1_0": {
+   "kind": "design",
+   "id": "custom-fz-kz-h2-r1",
+   "original": "60a487b0d3deed5d24b6d7988f7c9c738a59e4ec9f76760e21d600165c435f3c",
+   "matrix": [
+    1.0,
+    0.0,
+    0.0,
+    26.0,
+    0.0,
+    1.0,
+    0.0,
+    74.5,
+    0.0,
+    0.0,
+    1.0,
+    96.5
+   ],
+   "sha256": "feaf67672501ef5b3092460219d10a46d603f3d86d4980f43a49a4a9919152fa",
+   "volume_mm3": 103.71218662700048
+  },
+  "0014_custom-fz-kz-br-r1_1_0": {
+   "kind": "design",
+   "id": "custom-fz-kz-br-r1",
+   "original": "044ccf8e498400fdb388d3994c7050d3b42fcae94e35954c138b8886f8a29b9c",
+   "matrix": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "sha256": "e76b4943e9e064f24a8b759ff6f95ea680935c5d55cc5edfd5af255f99f5acf6",
+   "volume_mm3": 7626.577116888015
+  }
+ },
+ "steps": {
+  "drive": {
+   "revision": "HX1",
+   "motors": {
+    "16": {
+     "scope": "candidate_only",
+     "status": "review",
+     "slots": [
+      {
+       "old_xy_mm": [
+        7.5,
+        -10.0
+       ],
+       "new_xy_mm": [
+        8.305522438893433,
+        -10.25
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 3.2434253965590703,
+       "slot_angle_deg": -17.24212620504046,
+       "slot_axis_world": [
+        -0.9550606872637816,
+        -1.430474556975352e-20,
+        -0.29641032985244115
+       ],
+       "local_seat_z_mm": 1.5,
+       "clamp_mm": 3.0,
+       "edge_web_mm": 1.05,
+       "previous_slot_web_mm": 0.10000000000001674,
+       "rebuilt_rim": true,
+       "head_seat_area_mm2": 4.961715977387715,
+       "head_diameter_mm": 3.8,
+       "counterbore_mm": {
+        "width": 4.4,
+        "depth": 2.0,
+        "length": 5.243425396559071
+       },
+       "cover_relief_mm": null,
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0014_custom-fz-kz-br-r1_1_0",
+       "old_bore_diameter_mm": 2.4,
+       "cover_bore_mm": 1.6,
+       "fastening": "unverified_M2_pilot",
+       "screw": "hardware-iso4762-m2x8",
+       "projection_mm": 5.0
+      },
+      {
+       "old_xy_mm": [
+        7.5,
+        10.0
+       ],
+       "new_xy_mm": [
+        8.305522438893433,
+        10.25
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 3.2434253965590703,
+       "slot_angle_deg": 17.24212620504046,
+       "slot_axis_world": [
+        -0.9550606872637816,
+        -1.4294815582185836e-20,
+        0.29641032985244115
+       ],
+       "local_seat_z_mm": 1.5,
+       "clamp_mm": 3.0,
+       "edge_web_mm": 1.05,
+       "previous_slot_web_mm": 0.09999999999996656,
+       "rebuilt_rim": true,
+       "head_seat_area_mm2": 4.9617159773877155,
+       "head_diameter_mm": 3.8,
+       "counterbore_mm": {
+        "width": 4.4,
+        "depth": 2.0,
+        "length": 5.243425396559071
+       },
+       "cover_relief_mm": null,
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0014_custom-fz-kz-br-r1_1_0",
+       "old_bore_diameter_mm": 2.4,
+       "cover_bore_mm": 1.6,
+       "fastening": "unverified_M2_pilot",
+       "screw": "hardware-iso4762-m2x8",
+       "projection_mm": 5.0
+      },
+      {
+       "old_xy_mm": [
+        32.5,
+        -10.0
+       ],
+       "new_xy_mm": [
+        32.755522438896236,
+        -10.0
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 2.6555224388962357,
+       "slot_angle_deg": 0.0,
+       "slot_axis_world": [
+        -0.9999999999999999,
+        -1.497264076164426e-20,
+        -8.470329472543003e-22
+       ],
+       "local_seat_z_mm": 1.5,
+       "clamp_mm": 3.0,
+       "edge_web_mm": 1.05,
+       "previous_slot_web_mm": 1.1000000000000683,
+       "rebuilt_rim": true,
+       "head_seat_area_mm2": 6.204002204938883,
+       "head_diameter_mm": 3.8,
+       "counterbore_mm": {
+        "width": 4.4,
+        "depth": 2.0,
+        "length": 4.655522438896236
+       },
+       "cover_relief_mm": [
+        8.5,
+        -12.6,
+        25.0,
+        1.1,
+        0.1
+       ],
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0014_custom-fz-kz-br-r1_1_0",
+       "old_bore_diameter_mm": 2.4,
+       "cover_bore_mm": 2.2,
+       "fastening": "unverified_clearance_hole",
+       "screw": "hardware-iso4762-m2x8",
+       "projection_mm": 5.0
+      },
+      {
+       "old_xy_mm": [
+        32.5,
+        10.0
+       ],
+       "new_xy_mm": [
+        32.755522438896236,
+        10.0
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 2.6555224388962357,
+       "slot_angle_deg": 0.0,
+       "slot_axis_world": [
+        -0.9999999999999999,
+        -1.497264076164426e-20,
+        -8.470329472543003e-22
+       ],
+       "local_seat_z_mm": 1.5,
+       "clamp_mm": 3.0,
+       "edge_web_mm": 1.05,
+       "previous_slot_web_mm": 1.0999999999998977,
+       "rebuilt_rim": true,
+       "head_seat_area_mm2": 6.204002204938883,
+       "head_diameter_mm": 3.8,
+       "counterbore_mm": {
+        "width": 4.4,
+        "depth": 2.0,
+        "length": 4.655522438896236
+       },
+       "cover_relief_mm": [
+        8.5,
+        -12.6,
+        25.0,
+        1.1,
+        0.1
+       ],
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0014_custom-fz-kz-br-r1_1_0",
+       "old_bore_diameter_mm": 2.4,
+       "cover_bore_mm": 2.2,
+       "fastening": "unverified_clearance_hole",
+       "screw": "hardware-iso4762-m2x8",
+       "projection_mm": 5.0
+      }
+     ],
+     "rod": "0015_custom-fz-kz-h2-r1_1_0",
+     "drive": {
+      "previous_length_mm": 13.500000000000014,
+      "length_mm": 16.32017780943211,
+      "axial_extent_mm": 16.32040819607903,
+      "m3_projection_mm": 4.0,
+      "hex_tip_z_mm": -9.500000000000014,
+      "hex_endpoint_change_mm": 0.0,
+      "shoulder_to_shoulder_extension_mm": 2.8201778094320957,
+      "collar_diameter_mm": 4.0,
+      "collar_length_mm": 3.8201778094320957,
+      "m3_axis_tilt_deg": 0.01883407273392796,
+      "hex_clocking_changed": false
+     },
+     "mount_z_mm": 4.5,
+     "legacy_local_to_world": [
+      -0.9999999999999999,
+      4.235164736271502e-22,
+      -2.1522230195045854e-20,
+      25.999999999999986,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      84.0,
+      -8.470329472543003e-22,
+      1.0000000000000002,
+      -2.0679515313825692e-25,
+      96.50000000000001
+     ],
+     "slot_local_to_world": [
+      -0.9999999999999999,
+      4.235164736271502e-22,
+      -2.1522230195045854e-20,
+      25.999999999999986,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      84.0,
+      -8.470329472543003e-22,
+      1.0000000000000002,
+      -2.0679515313825692e-25,
+      96.50000000000001
+     ],
+     "bridge_normal_local": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "datum_offset_mm": 0.0,
+     "supplier_to_world": [
+      0.0,
+      2.409991921928026e-06,
+      0.999999999997096,
+      -80.40368898593474,
+      1.0,
+      1.675040740419881e-23,
+      5.421010862427522e-20,
+      -191.249991870767,
+      -2.6804546926323716e-25,
+      0.9999999999970962,
+      -2.409991921928026e-06,
+      32.52781666141429
+     ],
+     "contacts": [
+      {
+       "volumes_mm3": [
+        3.5420122914035166,
+        3.542012344783536
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "thread_radius_mm": 1.5,
+       "thread_projection_mm": 4.0,
+       "basis": "identical_m3_profile_in_output_frame",
+       "shaft_bounds_mm": [
+        -8.898350486218026,
+        -8.886426469229539,
+        -1.5446280829387378e-06,
+        8.898350486260119,
+        8.899860648106083,
+        17.10000010014868
+       ],
+       "first": "0016_review_hiwonder-hx-30hm_3",
+       "second": "0015_custom-fz-kz-h2-r1_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.651613307300298,
+       "first": "0016_review_hiwonder-hx-30hm_2",
+       "second": "0015_custom-fz-kz-h2-r1_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 8.881784197001252e-16,
+       "first": "0016_review_hiwonder-hx-30hm_2",
+       "second": "0014_custom-fz-kz-br-r1_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.540554912231966,
+       "first": "0016_review_hiwonder-hx-30hm_3",
+       "second": "0014_custom-fz-kz-br-r1_1_0"
+      },
+      {
+       "outside_thread_mm3": 0.0,
+       "blocked": false,
+       "distance_lower_bound_mm": 1.0000000000000213,
+       "basis": "separated_bounds",
+       "first": "0015_custom-fz-kz-h2-r1_1_0",
+       "second": "0014_custom-fz-kz-br-r1_1_0"
+      }
+     ],
+     "changed": [
+      "0014_custom-fz-kz-br-r1_1_0",
+      "0015_custom-fz-kz-h2-r1_1_0",
+      "0016_review_hiwonder-hx-30hm_0",
+      "0016_review_hiwonder-hx-30hm_1",
+      "0016_review_hiwonder-hx-30hm_10",
+      "0016_review_hiwonder-hx-30hm_11",
+      "0016_review_hiwonder-hx-30hm_12",
+      "0016_review_hiwonder-hx-30hm_13",
+      "0016_review_hiwonder-hx-30hm_2",
+      "0016_review_hiwonder-hx-30hm_3",
+      "0016_review_hiwonder-hx-30hm_4",
+      "0016_review_hiwonder-hx-30hm_5",
+      "0016_review_hiwonder-hx-30hm_6",
+      "0016_review_hiwonder-hx-30hm_7",
+      "0016_review_hiwonder-hx-30hm_8",
+      "0016_review_hiwonder-hx-30hm_9"
+     ]
+    }
+   },
+   "manufacturing_released": false,
+   "placement_allowed": false,
+   "retention": "unknown",
+   "status": "review"
+  },
+  "constraints": {
+   "new-hardware-f0579b934c7c": "CS30-XY1D 为曲面，未核原件接合。",
+   "hardware-flat-set-m3x4": "仅有安装接口，接收原件待核。"
+  },
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-flat-set-m3x6-soft-tip": "没有适用的螺钉或定位销规格。",
+    "hardware-flat-set-m3x4": "没有适用的螺钉或定位销规格。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

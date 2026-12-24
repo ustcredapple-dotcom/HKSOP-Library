@@ -1,0 +1,379 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "qp1-aom-amp1r-forward-r1",
+ "assembly_sha256": "af729fcede7fb343424b9e77706bbf20d44585e0050836c03b8f91a890a91149",
+ "bom": {
+  "new-hardware-f0579b934c7c": 2,
+  "new-hardware-0cc1a2908550": 2,
+  "hardware-iso4762-m3x8": 3,
+  "servo-pd-m3-washer-0p5": 3,
+  "hardware-dowel-d2x6": 2,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    -5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-q1fb-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-q1fb-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    0.0,
+    6.7
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-q1fb-r1_1_0"
+   ],
+   "note": "Q1FB-R1 装配说明第2页。中央沉孔肩高16.7，夹厚4.2，旋入柱顶5.8 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    45.0637085,
+    -3.75,
+    21.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-q1fb-r1_1_0",
+    "0004_amp-1r_1_1"
+   ],
+   "note": "Q1FB-R1 第2页。后凸台Ø3.3与AMP-1R底孔同轴，承压面31.2，旋入5.4 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_02",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    36.7,
+    -6.25,
+    42.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0015_amp-1r_1_12",
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "Q1FT-R1 第2页。后耳从上方穿4 mm薄板，旋入AMP-1R运动台4 mm。",
+   "label": "HW_new-hardware-0cc1a2908550_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    36.7,
+    6.25,
+    42.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0015_amp-1r_1_12",
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "Q1FT-R1 第2页。后耳从上方穿4 mm薄板，旋入AMP-1R运动台4 mm。",
+   "label": "HW_new-hardware-0cc1a2908550_02",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -21.3,
+    -20.5,
+    46.9
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "servo-pd-m3-washer-0p5",
+   "base": [
+    -21.3,
+    -20.5,
+    54.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+   "interface_only": true,
+   "label": "HW_servo-pd-m3-washer-0p5_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -21.3,
+    20.5,
+    46.9
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "servo-pd-m3-washer-0p5",
+   "base": [
+    -21.3,
+    20.5,
+    54.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+   "interface_only": true,
+   "label": "HW_servo-pd-m3-washer-0p5_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    20.7,
+    0.0,
+    46.9
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m3x8_03",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "servo-pd-m3-washer-0p5",
+   "base": [
+    20.7,
+    0.0,
+    54.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_custom-q1ft-r1_1_0"
+   ],
+   "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+   "interface_only": true,
+   "label": "HW_servo-pd-m3-washer-0p5_03",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 6,
+   "unresolved": [
+    {
+     "host": "0000_custom-post-metric-12p5mm-m1_1_0",
+     "reason": "多种 M4 长度均可入孔，未确认柱侧用件。"
+    }
+   ],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "new-hardware-f0579b934c7c": "同一装配位置匹配多项用料，未确认规格。",
+    "new-hardware-0cc1a2908550": "可用孔位 3 多于剩余数量 2，缺少选孔依据。",
+    "hardware-iso4762-m3x8": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "servo-pd-m3-washer-0p5": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "hardware-iso4762-m3x8": "仅有安装接口，接收原件待核。",
+   "servo-pd-m3-washer-0p5": "仅有安装接口，接收原件待核。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

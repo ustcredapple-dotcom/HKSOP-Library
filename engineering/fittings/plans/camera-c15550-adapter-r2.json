@@ -1,0 +1,478 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "camera-c15550-adapter-r2",
+ "assembly_sha256": "d3b17fa3278fadf83aab829d022886f304e68e8a97f66fc2aa6842e8386e1450",
+ "bom": {
+  "hardware-dowel-d2x10": 2,
+  "new-hardware-ff9fb49c865c": 2,
+  "new-hardware-f0579b934c7c": 2,
+  "hardware-stainless-gap-shim-select": 4,
+  "hardware-m6-board-length-select": 8,
+  "hardware-m6x8-camera-trial": 2,
+  "new-hardware-1d23c1ca342d": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-dowel-d2x10",
+   "base": [
+    -5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0",
+    "0398_custom-35-hq-b-r2_1_0",
+    "0399_custom-35-hq-c-r2_1_0"
+   ],
+   "note": "前销入柱4、贯穿底座4、入托板2 mm。",
+   "label": "HW_hardware-dowel-d2x10_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x10",
+   "base": [
+    5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0",
+    "0398_custom-35-hq-b-r2_1_0",
+    "0399_custom-35-hq-c-r2_1_0"
+   ],
+   "note": "前销入柱4、贯穿底座4、入托板2 mm。",
+   "label": "HW_hardware-dowel-d2x10_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    8.5,
+    6.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0",
+    "0398_custom-35-hq-b-r2_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 4 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    5.0,
+    100.0,
+    8.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0",
+    "0398_custom-35-hq-b-r2_1_0"
+   ],
+   "note": "后销入柱4、底座4 mm。",
+   "label": "HW_new-hardware-ff9fb49c865c_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    -5.0,
+    100.0,
+    8.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0",
+    "0398_custom-35-hq-b-r2_1_0"
+   ],
+   "note": "后销入柱4、底座4 mm。",
+   "label": "HW_new-hardware-ff9fb49c865c_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    91.5,
+    6.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0",
+    "0398_custom-35-hq-b-r2_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 4 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    -12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_01",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_02",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_03",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    -12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0400_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_04",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    12.5,
+    87.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_05",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    -12.5,
+    87.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_06",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    -12.5,
+    112.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_07",
+   "basis": "board_trial",
+   "category": "board_trial"
+  },
+  {
+   "id": "hardware-m6-board-length-select",
+   "base": [
+    12.5,
+    112.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0401_custom-post-metric-12p5mm-m1_2_0"
+   ],
+   "candidate": true,
+   "note": "试装 M6×10，板下伸出 6 mm。母板孔和有效牙深未核，不能作为订货长度。",
+   "label": "HW_hardware-m6-board-length-select_08",
+   "basis": "board_trial",
+   "category": "board_trial"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 2,
+   "placements": 6,
+   "unresolved": [
+    {
+     "host": "M6",
+     "reason": "存在未定长度或规格的 M6 紧固件，不能假设板厚或牙深。"
+    },
+    {
+     "host": "0400_custom-post-metric-12p5mm-m1_1_0",
+     "reason": "M6 规格、数量或接收深度不足以唯一核定整组。"
+    },
+    {
+     "host": "0401_custom-post-metric-12p5mm-m1_2_0",
+     "reason": "M6 规格、数量或接收深度不足以唯一核定整组。"
+    }
+   ],
+   "board_candidates": [
+    {
+     "host": "0400_custom-post-metric-12p5mm-m1_1_0",
+     "point": [
+      -12.5,
+      12.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0400_custom-post-metric-12p5mm-m1_1_0",
+     "point": [
+      12.5,
+      12.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0400_custom-post-metric-12p5mm-m1_1_0",
+     "point": [
+      12.5,
+      -12.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0400_custom-post-metric-12p5mm-m1_1_0",
+     "point": [
+      -12.5,
+      -12.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0401_custom-post-metric-12p5mm-m1_2_0",
+     "point": [
+      12.5,
+      87.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0401_custom-post-metric-12p5mm-m1_2_0",
+     "point": [
+      -12.5,
+      87.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0401_custom-post-metric-12p5mm-m1_2_0",
+     "point": [
+      -12.5,
+      112.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    },
+    {
+     "host": "0401_custom-post-metric-12p5mm-m1_2_0",
+     "point": [
+      12.5,
+      112.5,
+      0.0
+     ],
+     "grip_mm": 4.0,
+     "axis": [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "condition": "仅按 6 mm 名义伸入量配试装螺钉，实板待核。"
+    }
+   ]
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-stainless-gap-shim-select": "无确认的装配尺寸。",
+    "hardware-m6-board-length-select": "无确认的装配尺寸。",
+    "hardware-m6x8-camera-trial": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "new-hardware-1d23c1ca342d": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "hardware-m6-board-length-select": "未定长度，按母板复核后替换。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-stainless-gap-shim-select": 4,
+  "hardware-m6x8-camera-trial": 2,
+  "new-hardware-1d23c1ca342d": 4
+ },
+ "unavailable": [
+  "afbd9ea9e0135799cfddd4de3386f2589910055afe016f531aaedd14d49fa75d"
+ ]
+}

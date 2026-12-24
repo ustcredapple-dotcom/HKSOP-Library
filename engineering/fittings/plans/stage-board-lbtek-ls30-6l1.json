@@ -1,0 +1,194 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "stage-board-lbtek-ls30-6l1",
+ "assembly_sha256": "22415c0383966bce1cb95241e8c56601bfca1c3979cc5ec7fb067de30c499443",
+ "bom": {
+  "hardware-iso4762-m3x10": 2,
+  "hardware-iso4762-m3x8": 2,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -6.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0"
+   ],
+   "note": "底面至承压面 5.8 mm，伸出台面 6.2 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -6.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0"
+   ],
+   "note": "底面至承压面 5.8 mm，伸出台面 6.2 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -6.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0"
+   ],
+   "note": "底面至承压面 5.8 mm，伸出台面 6.2 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -6.2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0"
+   ],
+   "note": "底面至承压面 5.8 mm，伸出台面 6.2 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m3x10",
+   "base": [
+    0.0,
+    -5.65,
+    24.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0025_lbtek-ls30-6l1-purchased-stage_1_1",
+    "0026_LS30-T_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 4.50 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x10_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x10",
+   "base": [
+    0.0,
+    5.65,
+    24.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0025_lbtek-ls30-6l1-purchased-stage_1_1",
+    "0026_LS30-T_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 4.50 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x10_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -5.65,
+    -5e-08,
+    8.0000001
+   ],
+   "axis": [
+    5e-11,
+    2e-11,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0",
+    "0000_lbtek-ls30-6l1-purchased-stage_1_0"
+   ],
+   "note": "Ø3.4 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 4.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    5.65,
+    -5e-08,
+    8.0000001
+   ],
+   "axis": [
+    5e-11,
+    2e-11,
+    1.0
+   ],
+   "hosts": [
+    "0027_LS30-B_1_0",
+    "0000_lbtek-ls30-6l1-purchased-stage_1_0"
+   ],
+   "note": "Ø3.4 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 4.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

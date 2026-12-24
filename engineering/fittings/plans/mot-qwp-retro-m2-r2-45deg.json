@@ -1,0 +1,114 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "mot-qwp-retro-m2-r2-45deg",
+ "assembly_sha256": "69d30f0c5a52761b76d560bb5a99b625b0e231e45eea73745af3e64dcbc8d686",
+ "bom": {
+  "metric-m1-post-m4x8": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "hardware-iso4762-m3x5": 4,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {
+  "0045_metric-m1-post-pin-d2x8_1_0": "metric-m1-post-pin-d2x8",
+  "0046_metric-m1-post-pin-d2x8_2_0": "metric-m1-post-pin-d2x8",
+  "0044_nominal": "metric-m1-post-m4x8",
+  "0047_nominal": "hardware-iso4762-m3x5",
+  "0048_nominal": "hardware-iso4762-m3x5",
+  "0049_nominal": "hardware-iso4762-m3x5",
+  "0050_nominal": "hardware-iso4762-m3x5"
+ },
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

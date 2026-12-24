@@ -1,0 +1,263 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "flir-focus-h75-r2",
+ "assembly_sha256": "482da1ce6176d51c54dce1df829328a8216d144c5cab788a80351e8dc38954d6",
+ "bom": {
+  "hardware-iso4762-m6x10": 4,
+  "new-hardware-8bfe2c119c79": 4,
+  "metric-m1-post-m4x12": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "flir-focus-iso4762-m3x4": 3
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    -25.0,
+    -25.0,
+    -7.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-fc75-b-r2_1_0"
+   ],
+   "note": "底面至承压面 3 mm，伸出台面 7 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x10_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    25.0,
+    -25.0,
+    -7.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-fc75-b-r2_1_0"
+   ],
+   "note": "底面至承压面 3 mm，伸出台面 7 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x10_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    -25.0,
+    25.0,
+    -7.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-fc75-b-r2_1_0"
+   ],
+   "note": "底面至承压面 3 mm，伸出台面 7 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x10_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    25.0,
+    25.0,
+    -7.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-fc75-b-r2_1_0"
+   ],
+   "note": "底面至承压面 3 mm，伸出台面 7 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x10_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x12",
+   "base": [
+    -8.5,
+    0.0,
+    44.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0003_custom-fc75-p-r2_1_0",
+    "0004_new-r6-20-camera-cs-adapter_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 12 mm，名义旋入 5.50 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_metric-m1-post-m4x12_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    46.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0003_custom-fc75-p-r2_1_0",
+    "0004_new-r6-20-camera-cs-adapter_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.00 / 4.00 mm，核实销孔配合。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    46.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0003_custom-fc75-p-r2_1_0",
+    "0004_new-r6-20-camera-cs-adapter_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.00 / 4.00 mm，核实销孔配合。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-8bfe2c119c79",
+   "base": [
+    -16.0,
+    -16.0,
+    22.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_flir-focus-single-axis-stage-reference_1_1",
+    "0003_custom-fc75-p-r2_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-8bfe2c119c79_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-8bfe2c119c79",
+   "base": [
+    16.0,
+    -16.0,
+    22.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_flir-focus-single-axis-stage-reference_1_1",
+    "0003_custom-fc75-p-r2_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-8bfe2c119c79_02",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-8bfe2c119c79",
+   "base": [
+    -16.0,
+    16.0,
+    22.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_flir-focus-single-axis-stage-reference_1_1",
+    "0003_custom-fc75-p-r2_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-8bfe2c119c79_03",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-8bfe2c119c79",
+   "base": [
+    16.0,
+    16.0,
+    22.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_flir-focus-single-axis-stage-reference_1_1",
+    "0003_custom-fc75-p-r2_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-8bfe2c119c79_04",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "flir-focus-iso4762-m3x4": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "flir-focus-iso4762-m3x4": 3
+ },
+ "unavailable": []
+}

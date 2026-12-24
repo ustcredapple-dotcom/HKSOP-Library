@@ -1,0 +1,114 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "d-mirror-dm1f-45-r1",
+ "assembly_sha256": "d1ff9695525f94894f8fc0dbb96ee62ef6bb39bac6c6805331878f74b7f6d567",
+ "bom": {
+  "metric-m1-post-pin-d2x8": 2,
+  "metric-m1-post-m4x8": 1,
+  "metric-m1-post-m4x16": 1
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0005_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-dm1f-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0005_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-dm1f-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x8",
+   "base": [
+    8.5,
+    0.0,
+    18.5
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0005_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-dm1f-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 1.5 mm，名义旋入 6.5 mm。",
+   "label": "HW_metric-m1-post-m4x8_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    -4.5254834,
+    0.0,
+    45.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0001_lbtek-dfm1_1_0",
+    "0000_custom-dm1f-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 4.12 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

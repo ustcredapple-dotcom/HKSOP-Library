@@ -1,0 +1,156 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "stage-board-thorlabs-pt1m",
+ "assembly_sha256": "f44af11b61f08b62eefb97e0e2288a627f893c864a73199ea3d490dec24bd696",
+ "bom": {
+  "hardware-iso4762-m6x16": 4,
+  "hardware-nbk-snss-m6x10-sd": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-nbk-snss-m6x10-sd",
+   "base": [
+    -12.5,
+    0.0,
+    -5.428
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-pt1m-purchased-stage_1_0"
+   ],
+   "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。",
+   "label": "HW_hardware-nbk-snss-m6x10-sd_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-nbk-snss-m6x10-sd",
+   "base": [
+    12.5,
+    0.0,
+    -5.428
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-pt1m-purchased-stage_1_0"
+   ],
+   "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。",
+   "label": "HW_hardware-nbk-snss-m6x10-sd_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -37.496997,
+    -24.989629,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-pt1m-purchased-stage_1_1",
+    "0064_PT1-T_1_0"
+   ],
+   "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    37.483803,
+    -24.989629,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-pt1m-purchased-stage_1_1",
+    "0064_PT1-T_1_0"
+   ],
+   "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。",
+   "label": "HW_hardware-iso4762-m6x16_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -37.496997,
+    24.997571,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-pt1m-purchased-stage_1_1",
+    "0064_PT1-T_1_0"
+   ],
+   "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。",
+   "label": "HW_hardware-iso4762-m6x16_03",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    37.483803,
+    24.997571,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-pt1m-purchased-stage_1_1",
+    "0064_PT1-T_1_0"
+   ],
+   "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。",
+   "label": "HW_hardware-iso4762-m6x16_04",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m6x16": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "hardware-nbk-snss-m6x10-sd": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

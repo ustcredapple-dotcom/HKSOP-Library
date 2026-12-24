@@ -1,0 +1,99 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "compact-bd1-pd-free-d25-plan-r1-left",
+ "assembly_sha256": "711d7b662540086798d6dd1a749898f1d60e2f35b55dd5a0ba42a11a907b221f",
+ "bom": {
+  "new-hardware-f0579b934c7c": 1,
+  "precool-m4x20": 1,
+  "precool-m4x16": 1,
+  "precool-m6x20-clamp": 1
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    -39.53145373,
+    -36.81315648,
+    62.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0126_new-pd-vendor-1_1_64",
+    "0000_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.4544 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 3.14 mm。底孔不证明牙型及有效牙深。H3 采用 M4×10 候选，PD 有效牙深未实测。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "precool-m4x16",
+   "base": [
+    22.82839945,
+    21.2586526,
+    68.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0001_opm-12.5bs_1_0",
+    "0000_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 3.10 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_precool-m4x16_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "precool-m4x20",
+   "base": [
+    0.0,
+    -0.0,
+    34.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0130_lbtek-op1b-40b4_1_0",
+    "0131_custom-bdp-s85-r1_1_0",
+    "0000_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "柱顶 M4、8.5 mm 垫块和 H1 长槽端同轴，单颗 M4×20 通过 14.5 mm 夹层。",
+   "label": "HW_precool-m4x20_01",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "precool-m6x20-clamp": "PHC-32S 夹脚为连续长槽，缺母板对应锚孔与有效牙深，不能指定锁紧点。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "precool-m6x20-clamp": 1
+ },
+ "unavailable": []
+}

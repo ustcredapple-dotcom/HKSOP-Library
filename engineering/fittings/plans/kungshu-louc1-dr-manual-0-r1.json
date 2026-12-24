@@ -1,0 +1,176 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "kungshu-louc1-dr-manual-0-r1",
+ "assembly_sha256": "d8cc4ebcd42b812ad61d15b17fd7587622ea862d9f280ebf77ea540914d6b3a3",
+ "bom": {
+  "periscope-m4x14-screw": 3,
+  "new-hardware-d56c7b8035c3": 2,
+  "new-hardware-ff9fb49c865c": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    8.5,
+    0.0,
+    19.1
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_periscope-m4x14-screw_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    0.0,
+    0.0,
+    19.1
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_periscope-m4x14-screw_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    -15.0161,
+    0.0,
+    30.1612
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "镜架沉孔肩距安装面 7.0612 mm。板上 Ø3.3 孔，名义旋入 6.9388 mm，须复核牙深和原架。",
+   "interface_only": true,
+   "label": "HW_periscope-m4x14-screw_03",
+   "basis": "head_reference",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -15.0161,
+    -5.0038,
+    32.7
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -15.0161,
+    5.0038,
+    32.7
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-kungshu-33-dr-r1_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "holder"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {
+   "registered": 3,
+   "closed_holder_verified": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

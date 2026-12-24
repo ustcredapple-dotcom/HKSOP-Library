@@ -1,0 +1,262 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "stage-board-zolix-ls35x-lab-e",
+ "assembly_sha256": "d1a62c3a442f9039bc57b9b4ba2bb5d3858b88a11e5ad434af10cc7f87ea1eaa",
+ "bom": {
+  "hardware-iso4762-m2x5": 4,
+  "hardware-iso4762-m2x8": 4,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    25.0,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    25.0,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    -15.0,
+    -15.0,
+    15.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_LS35E-T_1_0",
+    "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+   ],
+   "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。",
+   "label": "HW_hardware-iso4762-m2x8_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    -15.0,
+    15.0,
+    15.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_LS35E-T_1_0",
+    "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+   ],
+   "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。",
+   "label": "HW_hardware-iso4762-m2x8_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    15.0,
+    -15.0,
+    15.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_LS35E-T_1_0",
+    "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+   ],
+   "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。",
+   "label": "HW_hardware-iso4762-m2x8_03",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x8",
+   "base": [
+    15.0,
+    15.0,
+    15.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_LS35E-T_1_0",
+    "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+   ],
+   "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。",
+   "label": "HW_hardware-iso4762-m2x8_04",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x5",
+   "base": [
+    -15.0,
+    -10.0,
+    3.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0",
+    "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+   ],
+   "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。",
+   "label": "HW_hardware-iso4762-m2x5_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x5",
+   "base": [
+    -15.0,
+    10.0,
+    3.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0",
+    "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+   ],
+   "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。",
+   "label": "HW_hardware-iso4762-m2x5_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m2x5",
+   "base": [
+    15.0,
+    -10.0,
+    3.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_LS35E-B_1_0",
+    "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+   ],
+   "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。",
+   "label": "HW_hardware-iso4762-m2x5_03",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m2x5": "LS35x 的配套底孔须有连续且足径的头部入口，缺沉孔或被遮挡的轴位保留待核。",
+    "hardware-iso4762-m2x8": "可用孔位 7 多于剩余数量 4，缺少选孔依据。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-iso4762-m2x5": 1
+ },
+ "unavailable": []
+}

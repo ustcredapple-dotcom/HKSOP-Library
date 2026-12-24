@@ -1,0 +1,87 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "new-lens-filter",
+ "assembly_sha256": "acdfacb02a0cd6d6af8a9a76ae41af0597c2da9b50e0cd8c920797ee860ba932",
+ "bom": {
+  "metric-m1-post-m4x8": 1,
+  "metric-m1-post-pin-d2x8": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-lens-filter-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-lens-filter-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x8",
+   "base": [
+    -8.5,
+    0.0,
+    19.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_new-lens-filter-adapter-1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 2 mm，名义旋入 6 mm。",
+   "label": "HW_metric-m1-post-m4x8_01",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

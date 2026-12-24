@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "cage-90",
+ "assembly_sha256": "586ee45e4a46de115ccc354b94b81640c45ab033718b9ec3b50854c7bc50a41e",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

@@ -1,0 +1,116 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "suruga-xyz-grid-reference-r1",
+ "assembly_sha256": "9a4a4d76795954c702c55385de5bf74ff8cd9fe8c1562238dfbb28366868fe66",
+ "bom": {
+  "hardware-iso4762-m6x16": 4,
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -25.0,
+    -25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    25.0,
+    -25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -25.0,
+    25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    25.0,
+    25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_04",
+   "basis": "directory",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m3x8": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "hardware-iso4762-m3x10": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4
+ },
+ "unavailable": []
+}

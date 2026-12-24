@@ -1,0 +1,2429 @@
+{
+  "format": "HKSOP-Fittings/1",
+  "manufacturing_released": false,
+  "bindings": {
+    "library.json": "f947f6270f9a388ad6e0a69a9967cd3fa2ea7f6b46888e5ae1e60d6b65ef2302",
+    "assemblies/index.json": "fada1193ee50ed81cdb6d96df4b4c0a0ae22e69927035081593874d9d838438f",
+    "fasteners/manifest.json": "467b77bece7b3b7a674d80cd4f95446928c3f0023da8d32431395c1f8794446e",
+    "fasteners/fixed-joints.json": "2eaeca61681268fb1d2ab83a48f37c41c5e4cffd511057a27211fdd4f3a927f6"
+  },
+  "kits": {
+    "LL-UMA1-LP": {
+      "sha256": "ce62fa3b34e30de756db7a6a832f620a556a4437a4a7a0d5e34ff1d2f155a184",
+      "hardware": 9,
+      "existing": 5,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "LL-UMA1-N13": {
+      "sha256": "295001651da76d17d82af5cee2b33e4915d978ec7be63c7028d99ccae8fbf86d",
+      "hardware": 9,
+      "existing": 5,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "LL-UMA1-N2": {
+      "sha256": "cf89706e59dfa38ce58a007b06ded479dbe73ee60140f82e4a484f40bd952899",
+      "hardware": 9,
+      "existing": 5,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "aa-mt110-amp1r-r1": {
+      "sha256": "2548b61478ac5ad820332363d77e0350f1d8b0e5ae6263b7e06df18a3f8632b9",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 0
+    },
+    "aa-mt80-amp1r-r1": {
+      "sha256": "acf1fe98211a7b3b18e965ca8ad8d0cc6edbad0523640fd629e125a6dd88400b",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 0
+    },
+    "adjustable-05-45": {
+      "sha256": "0c965a28fef8864c78b22a6991d1b3750e02854dceaeea6d85f44dfd86979d6b",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "adjustable-05-90": {
+      "sha256": "f04c4453d0e9399f0ba6cf496bdb4cf2eee9ea4f4d485c4c61fdfd57fefb12aa",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "adjustable-1-45": {
+      "sha256": "e2879eecd8de78f026c983bcd3b805943e47a3419afec9a23554cc066484e021",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "adjustable-1-90": {
+      "sha256": "f9c1db087c893478c196fbd875920199aeafaba6a12156364fb7320af3e0e878",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "amm-1b-0-r3": {
+      "sha256": "e15b89dbcb1f43513c7dbdf88da3ed17ed6a96bf3673e79a3a9da9baf5fcbac7",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "amm-1b-45-r3": {
+      "sha256": "9a637a6622b8ddc251a9cb17a0c7eb5a17f4c4b6daddfad282f06d32945bbdad",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "aom-k4-amp1r-h62p5-r1": {
+      "sha256": "11043a82ff5de5ea0b172e227fc1dabab3148ba58aa7a5a012cb5451419f2f12",
+      "hardware": 7,
+      "existing": 0,
+      "added": 0,
+      "pending": 7,
+      "revised": 0
+    },
+    "cage-45": {
+      "sha256": "98b5cd2d81d560e8251c614ba19d0d05979a6f57c713d3ab13a28861904e5161",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "cage-90": {
+      "sha256": "0deefe8e005629278cb110f1c56a8740e37fa332cab3a5cbc983cd9faf1d4ebc",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "cage-f100-qwp780-r1": {
+      "sha256": "a8760a3c1a6fc017c4ea629382d8f3d6542ac572a16425ae8f5729e80615b9f1",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "camera-a6504-adapter-r2": {
+      "sha256": "7788fd003d0667052bcea79234b380d1a2e4904a4bd078eb69037d4b18ab4438",
+      "hardware": 28,
+      "existing": 0,
+      "added": 14,
+      "pending": 14,
+      "revised": 0
+    },
+    "camera-a6504-ls75-h75-r1": {
+      "sha256": "c3d14ced55c1258af9d74902db781c2e698ca94b7fd1742798c171b074968995",
+      "hardware": 12,
+      "existing": 0,
+      "added": 8,
+      "pending": 4,
+      "revised": 0
+    },
+    "camera-c15550-adapter-r2": {
+      "sha256": "9ea05d7188c3944bb6f7868f884c12e7fb107a0cecd91b3fcd1998c105cb8918",
+      "hardware": 24,
+      "existing": 0,
+      "added": 14,
+      "pending": 10,
+      "revised": 0
+    },
+    "camera-c15550-ls75-h75-r2": {
+      "sha256": "842151652aa3cfd6666e36d7256a472913b88e9f5767ffaf7b8db622aca2d621",
+      "hardware": 11,
+      "existing": 0,
+      "added": 7,
+      "pending": 4,
+      "revised": 0
+    },
+    "cavity-mirror-127-r3": {
+      "sha256": "1cb770504fc1b88306e5ca0e960a49ffa85dd8a30b0bfc79f8a879a39b9ddf18",
+      "hardware": 1,
+      "existing": 1,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "compact-bd1-pd-free-d25-plan-r1-left": {
+      "sha256": "33fc7b129a045d9efdd4537aab04c45f855bd01e94b92bfecf4199911b41ae6a",
+      "hardware": 4,
+      "existing": 0,
+      "added": 3,
+      "pending": 1,
+      "revised": 0
+    },
+    "compact-beam-dump-bd1-r2": {
+      "sha256": "61c264cc926e92ec01768815f0076ed39caf9c78586efd9343a217f5704dd3f9",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "compact-beam-dump-pd-bd1-r4": {
+      "sha256": "aab154af23768d0bf8ec658f41eaeaa6db1b3e3661d7b51079fbba662638f90f",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "d-mirror-dm1f-0-r1": {
+      "sha256": "f72083cf3be82a953c9a0e4327c372ff2d1b7f008b54acf43f3c3e18a5752339",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "d-mirror-dm1f-45-r1": {
+      "sha256": "06c074e5fdfefb005546dc4e31817af04586e2fa26b776fec12757849cd314ed",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "d-mirror-dm1v-0-r1": {
+      "sha256": "0f3f31228a587225fad476bb86181eba1204fb4b6bb4c3730a4c4ddf74dd79ea",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "d-mirror-dm1v-45-r1": {
+      "sha256": "d2cfaf53222c51874ab081b6dfb20f85565e86c616d801d966eceea5165ed2bc",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "dp-module": {
+      "sha256": "ad6f691ac9b85d01bf296277c5a97d33ee241ddad1eaa4a31961bd6e6d713dda",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 64
+    },
+    "fiber-coupling": {
+      "sha256": "3be76b2f421492d67db6188bf5fd2991bed2d503828dbfc895c8edbc3499161d",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fiber-coupling-cs30kz-xy-r1": {
+      "sha256": "730db08042f3870f70d94e79c792fa6ad6ba7515bae0913841bce2ebed55e69f",
+      "hardware": 12,
+      "existing": 8,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "fiber-coupling-double-waveplate-m1": {
+      "sha256": "a6a89ebbd775043c8c380280ede19589b4060a2230d839062929535e4743a738",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fiber-coupling-kz-motor-z-r1": {
+      "sha256": "ee4309e313b1454d9df2accd4587e743958b4fa107fac2980e1aeec54aa054a0",
+      "hardware": 20,
+      "existing": 8,
+      "added": 12,
+      "pending": 0,
+      "revised": 16
+    },
+    "fiber-coupling-mft-motor-z-r1": {
+      "sha256": "0a6e89e700b8f7a9af09400846c2e415f2c10f1c22ccfd9b9145d9cd5c23b19c",
+      "hardware": 18,
+      "existing": 8,
+      "added": 10,
+      "pending": 0,
+      "revised": 16
+    },
+    "fiber-coupling-mft-rear-r3": {
+      "sha256": "7b40ce1e95dc77bfeca79318034cf6ac7eff6333313504d1c72f03a0e45af370",
+      "hardware": 12,
+      "existing": 8,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-05-45": {
+      "sha256": "bdc60ecbab356422c635badc64735e4572f62d2cdb7e9b8bb0673aaab8b7d503",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-05-90": {
+      "sha256": "eff259936bc82b9c2f2a5d6facda7ec6273c33ebc1bdecc9e2f4c2c0c2bb368c",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-1-45": {
+      "sha256": "88ad2e682582e9cbee16299e30b9d4e0a55ab3f52fdf60030572c1b61e1fdbf3",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-1-90": {
+      "sha256": "4245dc55d37f28e169daa3106bdc08ccaa8e7738070c872d67dd16230a9ce493",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-dichroic-1inch-0-r1": {
+      "sha256": "7615b73ef7fa52cc4dfabf020c265ef598921ec34249aae4c4c922cb33e3a235",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-dichroic-1inch-45-r1": {
+      "sha256": "1f53c11955bcd1ee616f3ead07e53ed6832ffd8c82fb485dee788f763a83e36f",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-dichroic-2inch-0-r1": {
+      "sha256": "e8bcb2c14bc1d922585bc1f98b06cae86c196064794d9daeb4e32988f2bc7f1a",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-dichroic-2inch-45-r1": {
+      "sha256": "e0c492a12d4b73ad1eac75e62e70a0463208e1dab70ca7b6b6055d6db0d3a3b5",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "fixed-flft2a-xbk-single-axial-h75-r1": {
+      "sha256": "6015c0b47528b03658d88bafaea24a7a64843e9687ba44dc9d72f6021a1f3b99",
+      "hardware": 13,
+      "existing": 0,
+      "added": 5,
+      "pending": 8,
+      "revised": 0
+    },
+    "flir-focus-h75-r2": {
+      "sha256": "333a0db7c42866067f951dc50fc1a939eae22a8f00dc4c21a3e076eb4bff8d2e",
+      "hardware": 14,
+      "existing": 0,
+      "added": 11,
+      "pending": 3,
+      "revised": 0
+    },
+    "for1-l1-motor-xbk-axial-h75-r2": {
+      "sha256": "f2b9fe553cd5f877b674d4ff0ca1125a2ae1ea7b6dce426ea8fa64a155fd0acc",
+      "hardware": 22,
+      "existing": 0,
+      "added": 13,
+      "pending": 9,
+      "revised": 31
+    },
+    "isolator-i532v3-enclosure-r3": {
+      "sha256": "0ca5288b10a12dbf5aaa453ef746d34698788280929c0c883e538244bf757c7e",
+      "hardware": 26,
+      "existing": 0,
+      "added": 26,
+      "pending": 0,
+      "revised": 0
+    },
+    "it399-motor2-fold-r1": {
+      "sha256": "d72b79fddb692e4039b3651e65b764608f397990795e23c94178d8f15af29956",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "kungshu-louc1-dr-manual-0-r1": {
+      "sha256": "26925365955a1bb0289d3040d076926b261af9c192a3fbc1376335434cce4ce4",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "kungshu-louc1-dr-manual-45-r1": {
+      "sha256": "e0a3d4f9fad4f48c9698a2abaa5f34b23a624a98bff1b0bb70ce8612830320d0",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "kungshu-louc1-dr-motorized-0-r1": {
+      "sha256": "54157f846d55f3fdc5e9907f10b324a4aa80c36adf5a04468f06640285e320d3",
+      "hardware": 15,
+      "existing": 0,
+      "added": 15,
+      "pending": 0,
+      "revised": 31
+    },
+    "kungshu-louc1-dr-motorized-45-r1": {
+      "sha256": "52a7586773777f5558849131995fceb74e3a6a000fd99c33426fef6ff0c9d828",
+      "hardware": 15,
+      "existing": 0,
+      "added": 15,
+      "pending": 0,
+      "revised": 31
+    },
+    "kungshu-louc1-ll-manual-0-r1": {
+      "sha256": "8bf75a6c46fed3ed90a21a9b73c9120aaafc0d549cfd786d138c77dc2dd33403",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "kungshu-louc1-ll-manual-45-r1": {
+      "sha256": "163714b1a1039b432a09a1a117fdf8ab7f02d529b97148223b6209afd80c7001",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "kungshu-louc1-ll-motorized-0-r1": {
+      "sha256": "d8462d91e9b8b1abd1dd21c37f2415a18f37cbaf71d2912d09b4e51508055480",
+      "hardware": 15,
+      "existing": 0,
+      "added": 15,
+      "pending": 0,
+      "revised": 31
+    },
+    "kungshu-louc1-ll-motorized-45-r1": {
+      "sha256": "a98174f1fa74a9d451b38a8e3fd0bace16b73b29430d58f8d4c1946389efb370",
+      "hardware": 15,
+      "existing": 0,
+      "added": 15,
+      "pending": 0,
+      "revised": 31
+    },
+    "l2-c-centered-h75-r5": {
+      "sha256": "fed6af2490702d04305f04fb7f2ad0b69898b3876ddb525180284c71fa33af8a",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "l2-special-b-h25-r1-h75-r4": {
+      "sha256": "ba9084b42a7cd195713af698e75a0da593e5afa9375593bc090d6e63f239a604",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "l532-mt-am1s5-45-h2-uma1-r10": {
+      "sha256": "fed663bf176d4be876c61220bb34bbbeb1aae4beade33375c3f363c8a26390a6",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "laser-616-side-periscope-m1-r1": {
+      "sha256": "6d6d1909e6fbb20f83a1ba691f1a42fb37b278c05b38fc90b8e268557a2d0f4b",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "laser308-offset-turn90-135-to50": {
+      "sha256": "4597cc9c03148fdaa0d67186c922e81ab900112c97c57051530d476623806ceb",
+      "hardware": 24,
+      "existing": 0,
+      "added": 24,
+      "pending": 0,
+      "revised": 0
+    },
+    "laser308-offset-turn90-135-to62p5": {
+      "sha256": "49db9ca8de995b8e9b3a9e6eb61e3c53c30841bccf760adf1bec0c823f9e3d1d",
+      "hardware": 24,
+      "existing": 0,
+      "added": 24,
+      "pending": 0,
+      "revised": 0
+    },
+    "laser308-offset-turn90-135-to75": {
+      "sha256": "6fc79fffa2e0195e78d1b20e1cbe67fa94625d96c7512157d933a82237c74d59",
+      "hardware": 24,
+      "existing": 0,
+      "added": 24,
+      "pending": 0,
+      "revised": 0
+    },
+    "laser308-offset-turn90-135-to87p5": {
+      "sha256": "5f4d623e4866fd7ef03d28212f5710ceff8bcf83d3ee17134678e336a10b0ed0",
+      "hardware": 24,
+      "existing": 0,
+      "added": 24,
+      "pending": 0,
+      "revised": 0
+    },
+    "lbtek-lbc1-h62p5-smallpost50-r1": {
+      "sha256": "b8fffb49d547e648f6d947b368b85d044a038971d82c6ac07c2b7f2cc6fb1d33",
+      "hardware": 1,
+      "existing": 0,
+      "added": 1,
+      "pending": 0,
+      "revised": 0
+    },
+    "lbtek-lbc1-h62p5-smallpost50-r1-h75-r4": {
+      "sha256": "b8c824e08a56d0f19a952623650cedd2eec33af83f15a35039fa2c77d2431c8b",
+      "hardware": 1,
+      "existing": 0,
+      "added": 1,
+      "pending": 0,
+      "revised": 0
+    },
+    "lens-stage-cx10813-hcls60-h75-r1": {
+      "sha256": "6898772854e4e9807907b51a1c110291a560a7cb5f1a0ad48cff2ed7432a264b",
+      "hardware": 24,
+      "existing": 0,
+      "added": 15,
+      "pending": 9,
+      "revised": 31
+    },
+    "louc2-dl-lc2a-h62p5-0-r1": {
+      "sha256": "86db860f252d186315c59264d8ffc2d8d82133d917e4dd9c9f6d8aaf941fc664",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "louc2-dl-lc2a-h62p5-45-r1": {
+      "sha256": "89aebbe944d768423007e75b4cd8ccefb85fab4633256c4833b281af37044c01",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "mirror-hpb1-0deg": {
+      "sha256": "2ff76154518f6e887200b0cd95b1a76356bffebb7ed9c6c93986cfb6e801385a",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "mirror-hpb1-45deg": {
+      "sha256": "f146c69fcc1074d305e00383afd216079c903e97025eed9183e1bcfe981ad629",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "mot-qwp-retro-m2-r2-0deg": {
+      "sha256": "b5ab00a52605cab1ce34dbd71564c648beb5e0070a77baec5ad394712293c642",
+      "hardware": 11,
+      "existing": 7,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "mot-qwp-retro-m2-r2-45deg": {
+      "sha256": "28a25a9f0c9783e8347199c1dcd7c824a081688af53e78a8c4ed6d397f6da196",
+      "hardware": 11,
+      "existing": 7,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "motor-05-45": {
+      "sha256": "1fe05767e376902c955c662939499611202146fcc7bbefcd56bc0a09253fc832",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 32
+    },
+    "motor-1-45": {
+      "sha256": "4a527cc040a3df5189cd994c16f831d16330e58925c9c7e0432625d08a8d49f9",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 32
+    },
+    "motor-1-45-flip-3dp-r1": {
+      "sha256": "d55221253dc3e848d13ad64139ebe13b1ab412ddd80757c31c27690b2a581c6a",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 31
+    },
+    "motor-1-90": {
+      "sha256": "5b03b1c0b9e69d65d06f598b529ba8ba4c79a9a80aaca6036b32285fd33fff98",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 32
+    },
+    "motor-1-90-flip-3dp-r1": {
+      "sha256": "da7b3bda305d5b78510072506a0b975ae8891736ff9d0daddda6d73911a560e2",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 31
+    },
+    "motor-1-90-h2-coplanar-r1": {
+      "sha256": "622822979d6c864ade5ccb3663dcd7b215705d180438437a29928809db4dc39c",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 31
+    },
+    "motor-2-45-slot-split-r2": {
+      "sha256": "7e7de3609aa1612df76fa4161d4c36da663dffaf986882b56b93c84061dba77c",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 32
+    },
+    "motor-2-90-h2-coplanar-r1": {
+      "sha256": "0a97baa4fd246ec489b9c7cb5f653bd43254cf72488e2591cc865a44b95e8111",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 31
+    },
+    "motor-2-90-h2-coplanar-r1--history-d00861ff901a": {
+      "sha256": "2bc21655fe5f4ea9d104a5f8e12d79f552b4ef3891af5612078bbd9ee90574de",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 31
+    },
+    "motor-2-90-slot-split-r2": {
+      "sha256": "5f10f04b3af39a89294ed250e717571a7ff2c2174ac46bfb32f217a9a49be345",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 32
+    },
+    "motor-v7-1in-0": {
+      "sha256": "15c1afe5a8f0c44663a58c4b8f1d897ba6d089f8eb845305edce6be012801637",
+      "hardware": 21,
+      "existing": 11,
+      "added": 10,
+      "pending": 0,
+      "revised": 35
+    },
+    "motor-v7-1in-45": {
+      "sha256": "2c448b5b103effe18010ae0eb7dedaca91c15c74c1b1ef703b130e3383e00b54",
+      "hardware": 21,
+      "existing": 11,
+      "added": 10,
+      "pending": 0,
+      "revised": 35
+    },
+    "motor-v7-2in-0": {
+      "sha256": "87b06764d28472eafaba644e1bc177d29008d4ff7e297bedf6226d21604d59ef",
+      "hardware": 22,
+      "existing": 11,
+      "added": 11,
+      "pending": 0,
+      "revised": 35
+    },
+    "motor-v7-2in-45": {
+      "sha256": "7f214eceefe0c742e0e4ddf4165f6026481122f749e1beab09d73a20bb4e1f16",
+      "hardware": 22,
+      "existing": 11,
+      "added": 11,
+      "pending": 0,
+      "revised": 35
+    },
+    "mt-am1-0-compact-r11": {
+      "sha256": "95ed812d5f2acfb808faa203841c10dc5304104fcf02ba0a413885102057a6b2",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am1-45-compact-r11": {
+      "sha256": "29d99f6dbeddcefc5e27383232cf976d4e6eece8b7328b9bed9d41af40edff14",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am1-h25-dual-m4-45-r4": {
+      "sha256": "bc108fa46cccda3cf97503be81d249eae4a6e5a6c4e9bdedbf6e7abc759766ac",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am1-h25-v7-1a-standard-r2": {
+      "sha256": "6a752b3ffe936cad00be6167ccdb160349fe3f27aa5d25ed1196c495054a00c8",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am1t-h25-32t1-standard-r2": {
+      "sha256": "f7c7bb940de26471a3d5f1bf356a8d93c713a8b7d5588bf2274860e63771e9c6",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am1t-h25-dual-m4-45-r4": {
+      "sha256": "fdcfee3edbaf655fd867f4412bc796fbd0cabf9fb186501a5a34745476ad7ffd",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am2-h62p5-0-r1": {
+      "sha256": "349f5fa6a5765089ef099a578b6e2d88cfa2477314d7bed3377a396acf0a195a",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-am2-h62p5-45-r1": {
+      "sha256": "51508a84780cae3f9ca80b4d976844e904f4bf8c27ece7821678df492b4b8583",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-bs-1inch-m1-r1": {
+      "sha256": "7b3624ac71fbc63f1a179f6500c205c870d35bc19b187f764450ac5a889f8dc5",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-0p5inch-m1-r2": {
+      "sha256": "013d6c2ee120e10ffd133d7df7ea0cd256ffd5c28a40e8964212b11cefd1639a",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-0p5inch-m1-r2-45": {
+      "sha256": "a9f1d85c6940309b97428c00b5d53af55b584e1ce705af81804b358dcd816291",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-0p5inch-motorized-r1": {
+      "sha256": "50fb7b0ae3e955f6744242e90b4caa18d58e2e938e6b63494778bb27d68ac34c",
+      "hardware": 15,
+      "existing": 0,
+      "added": 15,
+      "pending": 0,
+      "revised": 32
+    },
+    "mt-cube-pbs-0p5inch-vertical-r1": {
+      "sha256": "fb277aa2fef16051a73c0aa6aba4f179ea04eca566305db2bd24c8ed9d2731a3",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-1inch-m1-r1": {
+      "sha256": "15f1a032fe0f778ef2fdc86f2e01126d9812b3936be6530899e6223d18dd9757",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-1inch-motorized-r1": {
+      "sha256": "a3da77bc43abc5f113a60c27b1c184d1ecf1219badbb024871e76a7566820538",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 31
+    },
+    "mt-cube-pbs-1inch-vertical-r1": {
+      "sha256": "42056214d9d3c428d1a7b4271436214bd8747028c0fe67a20a719154c652df23",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-2inch-m1-r2": {
+      "sha256": "c199de148bce36d2161db4fcaeaaa3142ee0e592e47d9b9bd9c9d940696a33c0",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "mt-cube-pbs-2inch-motorized-r1": {
+      "sha256": "cb8b68aefe39d84b3a6c7d590ae1b9accfc9a432f87e2e4fd315a739f4f61b13",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 31
+    },
+    "mt-cube-pbs-2inch-vertical-r1": {
+      "sha256": "ff35625138b9eed27b1e276b096330dfa37ff92ca9e89d3c95bf5e32c49f7859",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-aom": {
+      "sha256": "93a019b61ae78fca2244aa733f67b11df2c03560ae5b167bfe27060bac36142c",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-beam-dump": {
+      "sha256": "bf218cdc075bc1b2bcbb1aab4ea7b27ebd38e92908487d25831d52a8ab83626c",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-camera-flir": {
+      "sha256": "0b06ee5eadf66af74b51c746725ec92e389f8c6a1e9bc118177e9e2f7190b5cc",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-camera-flir-45": {
+      "sha256": "26c5c861d9f2550d471a72d72702ac5497f7382345b1799655c68d8f54d90f92",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-iris": {
+      "sha256": "331b66d98d3cf70b257404c8e329e4953eba71a534099f9eae81d45592ca41b4",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-isolator": {
+      "sha256": "faa1394c7ead2fb08e31a5a771db094cc57fe89df88ca93c31c1cb12d0aaadcd",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-lens-filter": {
+      "sha256": "adecefb498afc8b126e8b51cdb95540ac7611f5506c1273e6abca54be2e2473d",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-lens-filter-2inch": {
+      "sha256": "824e709a6beccc0c6f9ad9f6afd67a1c7e75898a4801213a98ac9e028d957ff6",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-lens-filter-2inch-45": {
+      "sha256": "f6b123cfd022d9f899a100973339245d809630dc751ab5d391bf202e0b6d8472",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-mirror-adjustable-2inch": {
+      "sha256": "7f7899d7c09ebf6f2e4af44cad49323df3e3ebd2d3be065e79fc3ee6be2bafd9",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-mirror-adjustable-2inch-45": {
+      "sha256": "6abd42b0b652c558f552a0e03e3c2645da78f814a78451095e42f2e98445ad98",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-mirror-fixed-2inch": {
+      "sha256": "74d028401739e0b4515f1989cd5c89950b59fbe21224d81ef000b07a77cf4d89",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-mirror-fixed-2inch-45": {
+      "sha256": "36ad7d0cd11284080d9e280823ed34d8f53b70b619f085de3a16f2793a87e00e",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-pbs-05": {
+      "sha256": "dfad8257ac33c2660c313f2dd6aad2cc139973a420d6353d305701e9577ee07b",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-pbs-adjustable-05": {
+      "sha256": "291272f16fa8e8f656a98cfc1480ad1535092e343367369655154ee8f3fbb26b",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-pd": {
+      "sha256": "403645821359075ba6453d1037d5cbc151ebdf156d3806050876bcc19e5c1fd2",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-slm-hamamatsu": {
+      "sha256": "4a467f91c87b66f445c0d5fba1cb9f94174a7e1cf71cf56cbc27c9db56de17af",
+      "hardware": 4,
+      "existing": 0,
+      "added": 3,
+      "pending": 1,
+      "revised": 0
+    },
+    "new-slm-hamamatsu-45": {
+      "sha256": "621451b6e8fa1da42a1ea0b63a48d232826c692175af99ad7f74f9a86445e8d1",
+      "hardware": 4,
+      "existing": 0,
+      "added": 3,
+      "pending": 1,
+      "revised": 0
+    },
+    "new-waveplate-single": {
+      "sha256": "2fa233c94f64aa239af5a5aa775d645fc0fe8770e85d2c7bcdaae3ee3dad1fcc",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-waveplate-single-2inch": {
+      "sha256": "5b9754535f99380af0c207c362d2ef04e0e20bfe90d4bdcf8d87de7309fb94f0",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "new-waveplate-single-2inch-45": {
+      "sha256": "1b6113335fb3451a7eda410695db6bfe961ffba750b1431b7049d72ad9ca572a",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-motorized-backmount-ac-r1": {
+      "sha256": "effdedfcb0235a38da76cd30c89cb4388a51036cbeb4cb50ba7b7857e90fb550",
+      "hardware": 20,
+      "existing": 11,
+      "added": 9,
+      "pending": 0,
+      "revised": 35
+    },
+    "objective-post-ls30-6l1-r2": {
+      "sha256": "ca1d6f08d5b0f97956a593f6b5f459b6f41b096a9ad1b0f7297d6ae865aab3bd",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-post-ls30-6l1-r3": {
+      "sha256": "ecfe2e81c0478aaf0b81c74ce21cf1b927461959ebc0334a68ee92fbffaf2070",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-post-ls30-6r1-r2": {
+      "sha256": "d2df8cbd790c47878ba08976349e441499cdf34a2cd724d9b1402f635a646c5c",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-post-ls30-6r1-r3": {
+      "sha256": "c0729b721fd935acdfda77dd0e5ba7621d69ffea153b1f8bcdd2d57ca4ed53ef",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-post-mt1m-r2": {
+      "sha256": "4edf085061ae03c1a3313637aae79922b451c8631c3be705dd250e33038b1f39",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "objective-post-pt1m-r2": {
+      "sha256": "be484fa9918dee890a3605b918b280e61db68bf48f04af450684ab10703612a8",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "one-to-three": {
+      "sha256": "3a5103577ad89108e77332e9f483d3fdef43bc02289dd82bdd0ad6e96eb3add2",
+      "hardware": 24,
+      "existing": 0,
+      "added": 24,
+      "pending": 0,
+      "revised": 192
+    },
+    "p08-mt-am1-h75-r11": {
+      "sha256": "d7425385abf5e7709eba1780c80a21015d9babd1096012d82b08583403652d4b",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "pbs-adjustable": {
+      "sha256": "853972a40476f81522fb482f38292043cd172a3bbc8566f9c89ec0f4c794d151",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "pbs-fixed": {
+      "sha256": "bc255e36c37e3045b7c8a0ba7868a8a187026c94dd3c2b89900271b5b141ddcf",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "pbs20-amp1r-h62p5-r1": {
+      "sha256": "a9bb4f7d5163983662106296b31e12ae4fbb06c4fa28f0f50c718722c40da489",
+      "hardware": 5,
+      "existing": 0,
+      "added": 5,
+      "pending": 0,
+      "revised": 0
+    },
+    "pc-aod-2d-amp1r-r1": {
+      "sha256": "08eab0801cc3aa095879e547f523ccd1b47bcb8809b865fe8dbe84c11f2d4475",
+      "hardware": 20,
+      "existing": 2,
+      "added": 18,
+      "pending": 0,
+      "revised": 0
+    },
+    "pcf-fixed-base-h62p5-r1": {
+      "sha256": "53a074fffc338de2baa67704dd7f1af76a70460e5f03d97c0b0cef1faf780c5f",
+      "hardware": 18,
+      "existing": 0,
+      "added": 14,
+      "pending": 4,
+      "revised": 0
+    },
+    "periscope-fixed-25s4-h62p5-to312p5-r1": {
+      "sha256": "f5db6b45c094dd8cae584b2125b09890823899af8dfa6c28e9434bce5a286ab2",
+      "hardware": 26,
+      "existing": 0,
+      "added": 26,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h100-to50-r3": {
+      "sha256": "f780a214ecfc971162dec4c4fe5e116461099fff1f532b6087b3778c1ebf7c4b",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h100-to62p5-r3": {
+      "sha256": "f4a949ce36051238bda27ac3ebf6737d23bcdaf7a409a6d35179d58b235ddace",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h112p5-to50-r3": {
+      "sha256": "1b01fce50ac617fdaf6b5b53b83e11f82e00b998f148c75e1c329ef05465ea18",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h112p5-to62p5-r3": {
+      "sha256": "9a13c04a54d8e82b456bc56e4818ea60afb401b3c1b7f27d090db7ad62659cc6",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h112p5-to75-r3": {
+      "sha256": "93b051e2459303919854cf8baa8b7eb03ab2d9993f57152b9487fb124c7852ad",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h125-to50-r3": {
+      "sha256": "d2f9368bc8aef9480fb343681ce5239b91710d46b9f4c311733aab23e79f8181",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h125-to62p5-r3": {
+      "sha256": "dc41f8e073a05233afd320cb040cf46f6e5475635f93c4e0e114a16d168227e9",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h125-to75-r3": {
+      "sha256": "37072fdb028157630bd52e9f96019920bcd0c0f7996738596d983bbba244d937",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h125-to87p5-r3": {
+      "sha256": "73f19aa0452aa3182649eda8cedbff45d4a6325bb88708a06a9f794808a1fb75",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h137p5-to50-r3": {
+      "sha256": "325bdb11f686d0f96a299fd65e506d2aa15f014442a7ffca41ec5afabcf49302",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h137p5-to62p5-r3": {
+      "sha256": "b280b2ad6efb2bf837a0d05549dc4535ad57ca8e441577797a120f7a56049b1d",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h137p5-to75-r3": {
+      "sha256": "47821fdcc904faf03447b308cddfc232b425603a4f0380f0adec049b175c13fe",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h137p5-to87p5-r3": {
+      "sha256": "f4f2fc5489a060b0b8c7a43ad64d61bf3d130b6611dfd3ddf1a2978ebac2f1de",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h150-to50-r3": {
+      "sha256": "b70d4fb24354a4c0ef6f5cd52943cd9aed42ed8d589b97df65cbf06a324d592b",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h150-to62p5-r3": {
+      "sha256": "ca74d364f62bc80fc98135bc217b6af03009742556b91a55b36c0523e0d094ed",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h150-to75-r3": {
+      "sha256": "e5ae6c4e03237cd4da8839d33e3257067a7e16e8a4b85f0fb2c171651dcb6b5f",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h150-to87p5-r3": {
+      "sha256": "20cd92ed62ca56c46a2544259ceea24c93d1705458e7a5127ddc6257ec382ad7",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h162p5-to50-r3": {
+      "sha256": "4fa26544fa32d367a22b0a06ec26ea6550984417c8720e8f24e5f3d702414422",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h162p5-to62p5-r3": {
+      "sha256": "1f1c497a15565e023d78c0f21bd4ac07840e3f183cc4d5845c68067a76f04044",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h162p5-to75-r3": {
+      "sha256": "4e7fe5bf2c022146cba40599e5fcf78cdb810e02bbf243b6bb32d513e6560a40",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h162p5-to87p5-r3": {
+      "sha256": "41455d872e29c024dc2b2ec81a374643bf7a729981341ef6e41b39797d7f4845",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h175-to50-r3": {
+      "sha256": "92bd1c75aeecd59490b89b1b015df6aa5784c6dcce3a2f43cbd086a0a770b21d",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h175-to62p5-r3": {
+      "sha256": "adeab8b01afdc1c86ced802ffa3e25cd59fb29d20ca566e1e4c9e9984270625a",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h175-to75-r3": {
+      "sha256": "0d23a2a40b628d50b228b62526be73c3df340380be2e6a0da12b99418611386a",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h175-to87p5-r3": {
+      "sha256": "414aa4076f48f97ddcfb61e26643cb1428a35d8bcc8d7cce6ee313895c1eb636",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h187p5-to50-r3": {
+      "sha256": "dbd4745f89f2cd3cced5583b0d2877470a97c762da79a373014af23a9c5a67c0",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h187p5-to62p5-r3": {
+      "sha256": "8018ba2571b7110c29fca91465d2a85ba117f5f248c86dc3b65278ab56656680",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h187p5-to75-r3": {
+      "sha256": "41817006aa1a357192d62e1c7283e7cf219592e64d8add85fc35916ee94772d0",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h187p5-to87p5-r3": {
+      "sha256": "0544994743703c7c943da2982ba5e5e0b70e74a8a4b26b1c1390e065efd31da0",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h200-to50-r3": {
+      "sha256": "677e9bc460a93b97d00a19a42d381d14f730e82537467f2faace2f10aa4d8351",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h200-to62p5-r3": {
+      "sha256": "820934626cc80740e6bf5ee0123ade75fd2e6d29f86a768cb70a36e72f7adf45",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h200-to75-r3": {
+      "sha256": "b77d3d6c2df735e893ef21bb71da0210d40b5a0abbe058cd37db72be89c46f98",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-straight-h200-to87p5-r3": {
+      "sha256": "cfccec2c3aa959931d68914f13fe74ab476e6073b5933710778a90cd54aa3171",
+      "hardware": 23,
+      "existing": 0,
+      "added": 23,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h100-to50-r3": {
+      "sha256": "a93e70d4021d85b5ccadb5d96f54071222693530db16edc6972f05a5a9d67cec",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h100-to62p5-r3": {
+      "sha256": "fd9bcd24859f49f97104848debf009cb7674f2d0361bd4a39d55083cb1255c4d",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h112p5-to50-r3": {
+      "sha256": "61393ae1cd2ecc5b655f0313ffbb89b30a8a525d3b07a5b9df4005f961ec4de6",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h112p5-to62p5-r3": {
+      "sha256": "f0697c004c7f01d9d4aa9989b3d776d466da4f5cc7c50896eac8451c205aced1",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h125-to50-r3": {
+      "sha256": "66e14845c50ac9fc0cc844d0561fa29f17485e6f615389ddbbb3fa121b3b9f6f",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h125-to62p5-r3": {
+      "sha256": "9d5fc0bdb7a9b59cfad52fb12c8a0c99b56554c08f3d4a5a87aa59e0173b81d5",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h125-to75-r3": {
+      "sha256": "dc5d01eb52a36aefc717622f565983e680d11626d750d6a1e9a04aa7d0665017",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h125-to87p5-r3": {
+      "sha256": "0f79f411bd70d28e11470aa8d7c55aeb610037e9d8d2567bfee3853663526772",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h137p5-to50-r3": {
+      "sha256": "d534cd17afc97e92ea58da3749af4aa904ad6c661f41697a0ebbd4fc9e8b78da",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h137p5-to62p5-r3": {
+      "sha256": "20fd85339adc0e662d0b99bb0003cfaa1c13beb4ccfaf9ff2ac64f210d79979c",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h137p5-to75-r3": {
+      "sha256": "ccfce87f84b93bd0b27867e37519c86b53ffb15db776700835a36fccadb0a96f",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h137p5-to87p5-r3": {
+      "sha256": "7a959c3bb144b6856a910721856b43e095ffc30161275c8357858069d5179953",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h150-to50-r3": {
+      "sha256": "3b699c23d8760665a0e787f423354f5db4d08f90a0b3fa6480ee34be69cca352",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h150-to62p5-r3": {
+      "sha256": "2efe2bd17b54b4642a19ebd706372b1827fca9924233134d1e37aa2febc9526e",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h150-to75-r3": {
+      "sha256": "f51beb396fcd0a73a499b7658433cd513fddac8c7699b3f31547a6bb9a77c33c",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h150-to87p5-r3": {
+      "sha256": "d7da130a6e5ccdf41f3b26536d754bcb965ea9e460da76d0a2c8159d0b815660",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h162p5-to50-r3": {
+      "sha256": "6d03e6f3b73cca9c3c3d90999ae2b20635cbaf6ec0f148b449505364ca76e9bf",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h162p5-to62p5-r3": {
+      "sha256": "ce8a61ca4622d1ab45fb634c85b910be93bc625d295edfd30b061b3724f952ad",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h162p5-to75-r3": {
+      "sha256": "6123015e52c3dac5774b39fe176bc3477d36eec3f7b80ae373d80da25397215d",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h162p5-to87p5-r3": {
+      "sha256": "6963e818826b0f3427d0b1a862ab81e989223e91cb2d6b3f9522ce555bcf6014",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h175-to50-r3": {
+      "sha256": "7d7f528ba35fa6fd007c889d7a42de01b0ff431f61c02da7c8df7b3c0933de08",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h175-to62p5-r3": {
+      "sha256": "cbd7e06dc9edda3a74a918eb268efdb3b294657c885f9662f744f4b751af0881",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h175-to75-r3": {
+      "sha256": "abc861aed4b692e88a5c640fb74a7ec6926b31ca27252b7747f7134485fb31ab",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h175-to87p5-r3": {
+      "sha256": "7848c2648d076dec53993d0a867c0134fd290725968126418db150fcc64ac8ac",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h187p5-to50-r3": {
+      "sha256": "4fd54ce62947a033365d02ecddf3bccf7d0664a0a77e60c2c11a3a0576144246",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h187p5-to62p5-r3": {
+      "sha256": "e5898692d89f98de59d34cbfe7995f3bf3dc9e3441b95d9a28dd2de45df664c7",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h187p5-to75-r3": {
+      "sha256": "e5087868760ad50df34cfedbb28ff9afb4047179f47490b39828529897d6e292",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h187p5-to87p5-r3": {
+      "sha256": "59dd56fc220453c31323bacd86c742bbf2ba688e20e6b3904cd809f3242c865a",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h200-to50-r3": {
+      "sha256": "b832aafbe3d888387a3a7390dee8f8acdbafe2f83135bb1a4f7542ecd019de93",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h200-to62p5-r3": {
+      "sha256": "7ffb3dca202fb3cc08df7cd4ede039f683eac591c2263ce5478cd74e0cd7fbc3",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h200-to75-r3": {
+      "sha256": "0306e5e1e214560246e3400ad50efff84e31d8b76dcebd17b80c7bc3d5820cb5",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "periscope-turn90-h200-to87p5-r3": {
+      "sha256": "d2b94bc0e3e17618ec8645ed53671040ca04b9f58f23145f915d647cc77de1bc",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 0
+    },
+    "precool-bd1-pd-terminal-r3": {
+      "sha256": "d83244063d9dea83ac0fbe9ae27f502102eef5703058f8d96ea3f18ea4709129",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "precool-flir-focus-h75-r2": {
+      "sha256": "4f96f80054677fd5e9bc91b04664d81c9ffa17332e18a5f84771fa6356014a0e",
+      "hardware": 14,
+      "existing": 0,
+      "added": 11,
+      "pending": 3,
+      "revised": 0
+    },
+    "precool-manual-imaging-fold-h75-r10": {
+      "sha256": "ba453b0ad15817814b3984523cb6d72b6c4cb052b854ffe25ddaf05b26063437",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "precool-manual-l2-a-h75-r10": {
+      "sha256": "22a1401d735ff740afee879a0417f4dc0a5010c8076cc23d3a5dc43f48758425",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "precool-txy-cx20612uv-short-front-r9": {
+      "sha256": "4b8c547075bc0d1bf7eb3f0d73ebb29e164544b4b0cad06c84895427b2e40f7d",
+      "hardware": 11,
+      "existing": 0,
+      "added": 9,
+      "pending": 2,
+      "revised": 0
+    },
+    "qp1-aom-amp1r-forward-r1": {
+      "sha256": "d91b72f87cd376d3aac356df52353496ff003820076644223cad941617237264",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 0
+    },
+    "qp1-aom-amp2r-r1": {
+      "sha256": "97c970587e0ffa88970dbfa81d64af5138c87f9634ed8c1533bcf2b96382a9e8",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 0
+    },
+    "rotated-motor-1-90-h2-coplanar-r1-2034055730": {
+      "sha256": "de40c0781042064ca99a0de589262f656f5aab43635b20ef3a4a967df97905f0",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 31
+    },
+    "rotated-motor-2-90-h2-coplanar-r1-08b83c3853": {
+      "sha256": "dab6d542cf064cd327d8b9029a1443965c6ddefbe80a5364cbe4240cee346135",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 31
+    },
+    "servo-detector-gate-r2": {
+      "sha256": "00f34ea8f71e108a301e19852378d8864f50ecfb808e63b8058a04dbbf04c493",
+      "hardware": 3,
+      "existing": 0,
+      "added": 3,
+      "pending": 0,
+      "revised": 0
+    },
+    "servo-pd-bilateral-25-r3": {
+      "sha256": "61684eaba01b0750a3889172d5f53a373eaa1f07c3d2faad7b412367a207ca22",
+      "hardware": 24,
+      "existing": 0,
+      "added": 19,
+      "pending": 5,
+      "revised": 0
+    },
+    "servo-pd-bilateral-37p5-r3": {
+      "sha256": "3947c34f7787df11291d6d5349eecb41943a217f5c1f95a538a43ab5711517db",
+      "hardware": 24,
+      "existing": 0,
+      "added": 19,
+      "pending": 5,
+      "revised": 0
+    },
+    "servo-pd-bilateral-50-r3": {
+      "sha256": "96ea0a3853b0a9802253825628073c1a6cac1e26d6d249c4e8499b0af8465524",
+      "hardware": 24,
+      "existing": 0,
+      "added": 19,
+      "pending": 5,
+      "revised": 0
+    },
+    "stage-board-lbtek-ls30-6l1": {
+      "sha256": "f1c19b9260ce197057042bad5c7640c885c33f41637d4c4861a62c982495418b",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-lbtek-ls30-6l1-r3": {
+      "sha256": "3987783af4f8081cd513ae76a4d7d35b3fc02eeb935e22fe7b756a317c311634",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-lbtek-ls30-6r1": {
+      "sha256": "26eb51cacc3e2eee0213d41df9f34a91138bc7acce1f2379c762f1a1664be558",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-lbtek-ls30-6r1-r3": {
+      "sha256": "fe30926be443e0e6389ac67ffbc9ed830b9921a36da8cbd4b4a623130c94f6a0",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-thorlabs-mt1m": {
+      "sha256": "4ce0ecee33519b0bbb850c9c8390b01565c0f47c12991bb8deea528f55159d54",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-thorlabs-pt1m": {
+      "sha256": "847d3c1e806d3e5dd163da806a19d52b2d6d7c3761a285d6fe407e9ff5e9b31c",
+      "hardware": 6,
+      "existing": 0,
+      "added": 6,
+      "pending": 0,
+      "revised": 0
+    },
+    "stage-board-zolix-ls35x-lab-e": {
+      "sha256": "af561ce565fc1f737284b676624e028ae4ae259ae1ef0b64bdcb8f07378b68a2",
+      "hardware": 12,
+      "existing": 0,
+      "added": 11,
+      "pending": 1,
+      "revised": 0
+    },
+    "suruga-xyz-grid-reference-r1": {
+      "sha256": "d10011ff1d10f9c0b769b5a8920941dc31b5902346de50eaf4b60a361b67d962",
+      "hardware": 12,
+      "existing": 0,
+      "added": 4,
+      "pending": 8,
+      "revised": 0
+    },
+    "suruga-xyz-motor-2in-left-r2": {
+      "sha256": "a5835c5989dab803df988c5cce3adb2787a905e31545570330395f6158e64038",
+      "hardware": 34,
+      "existing": 11,
+      "added": 15,
+      "pending": 8,
+      "revised": 35
+    },
+    "suruga-xyz-post25-left-r2": {
+      "sha256": "7c52c924c73c5f2afd907b4730d900327f2e8d299901a443001de8c52b0d9e43",
+      "hardware": 16,
+      "existing": 0,
+      "added": 8,
+      "pending": 8,
+      "revised": 0
+    },
+    "thin-mirror-05-r3": {
+      "sha256": "9960b5a2680ace012001cdeb35fd69ea8acabf943eaa2a6bf1cef9e4f39f2799",
+      "hardware": 4,
+      "existing": 4,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "txy1s-fixed-sm1-h75-r5": {
+      "sha256": "2418f9e7bb697a18b1a07668378b4a567046c9e7de28ba696b5660c40d100cd9",
+      "hardware": 11,
+      "existing": 0,
+      "added": 9,
+      "pending": 2,
+      "revised": 0
+    },
+    "txy2-single-m6-h62p5-r1": {
+      "sha256": "f3100efcaab68081b7bbd77e5ab35c3e3f8c42f2a9215584b5e5d4834238f3b7",
+      "hardware": 8,
+      "existing": 0,
+      "added": 8,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-louc1-dr-manual-0": {
+      "sha256": "2fd4af38a4074ba2c9bd42c6cfdf413e1b84359cafed40b0b1b92b74e634ef49",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-louc1-dr-manual-45": {
+      "sha256": "1783f7160260a2fe3ce052f72115e953a25a6ee0b05256d251c77c886a0f1279",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-louc1-dr-motor-0": {
+      "sha256": "06db74524ad85fb5f5d537c9cce67f9abcaacdb9cf516785ba83319fec5caa5b",
+      "hardware": 19,
+      "existing": 0,
+      "added": 19,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-louc1-dr-motor-45": {
+      "sha256": "54973611a0e6829b7b802a60fba0fa19288b31fa879a5c62adcae27943e8ff34",
+      "hardware": 19,
+      "existing": 0,
+      "added": 19,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-louc1-ll-manual-0": {
+      "sha256": "5bcbc6dff3c4c06fea24a59502782c27c639ddecc6cbc4f8d6d61fb974200b0d",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-louc1-ll-manual-45": {
+      "sha256": "d78dd63302583ed487f47738cfb19a193f8eee7a960e7df32843f00662e5457d",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-louc1-ll-motor-0": {
+      "sha256": "4d2ff5244665e13bcb761d428c3fe69ce49775557b663fec7e79454aa3d47426",
+      "hardware": 19,
+      "existing": 0,
+      "added": 19,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-louc1-ll-motor-45": {
+      "sha256": "1baa8943837c31059c0dd4ea62e12d484e2ebc9fd597139e9f830d4d68ee6a04",
+      "hardware": 19,
+      "existing": 0,
+      "added": 19,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-louc1-ll-motor-front-0": {
+      "sha256": "83f95a794b28d42acda57141ac9f3a2191f77bd3c33d187ba6211375cd575250",
+      "hardware": 17,
+      "existing": 0,
+      "added": 17,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-louc1-ll-motor-front-45": {
+      "sha256": "55f37e0c0a2a897b16be15f2e62d5f1dc8dcafb2384ff55134f05ad1e364dd63",
+      "hardware": 17,
+      "existing": 0,
+      "added": 17,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-mt-am1s5-0": {
+      "sha256": "1f7c08c261899d5acbce0a88388a97fb8d4008e897ce9956a5416c74e3928217",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-mt-am1s5-45": {
+      "sha256": "397d755209584994586486b7322b79863693e3175e40d633ea3cafc4798073c0",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r10-mt-am1s5-h2-0": {
+      "sha256": "b306c650a2a183e5d384e0dfa3082a6900a8191c1011af1cb3d636783cecf684",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-mt-am1s5-h2-45": {
+      "sha256": "552cbf931469925a197835ba200601785b13ba7663a9a9b762b0a216e4f0fde4",
+      "hardware": 20,
+      "existing": 0,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-mt-am1s5-h2-flip-0": {
+      "sha256": "14b8f06f0a16cf9a0b7257fad773dc5054ff468af45d0f6188f63c1779c68c81",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r10-mt-am1s5-h2-flip-45": {
+      "sha256": "200289321dfb0161bdb167d7551d6a734705ab48adb8d276fa728aead8cbb849",
+      "hardware": 18,
+      "existing": 0,
+      "added": 18,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma1-r8-mt-am1-0": {
+      "sha256": "8617ae811d3baebc653ec4764a775b038efce6c495de4577d348daad4b6e85c3",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-am1-45": {
+      "sha256": "d15fc8f3e7fb2db2dea875b111877c052597c583dd703c1023ff4409f09062d4",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-am1s5-0": {
+      "sha256": "36e05a8bdb235b8851ecb5371c03ae1efb20c36c2684ae6b5b96a36aef29e84c",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-am1s5-45": {
+      "sha256": "8834b217ef617f0975bcd20f45b4446684a7eee86103b386f20b2a2ff8b55ec9",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-0": {
+      "sha256": "da8093eed324778ee09d4fa0e9d58c92057b1f1ddd6af7bf6063d523c63bf940",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-45": {
+      "sha256": "31c66008e8ec409514a6fbb69525f3f70346053bb09833ce9ac60515d7adec97",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-0": {
+      "sha256": "c7f3d274d472a33617704f11106c897943a675fba862bb36abf07662f6794e4a",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-dm10-h625-45": {
+      "sha256": "b7659e0fee71863a3a22797cbec0d7eea0a6810ea662eb93e2480a45cb2e0712",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-h625-0": {
+      "sha256": "e0bd68b6ef0c1be4633b73b3717b5cc777c7545c32fa4aefa8d56176254b9b35",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-mt-flf1s-h625-45": {
+      "sha256": "68818b67d0da4de81041c977321f852e00d9c2506c83f65de314a9909c9dbb0b",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma1-r8-pbs05-0": {
+      "sha256": "5ed4ef759f340363c98e03fb845038066a1a53b9c348a4091bc67d0acc52af6c",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-lc2m-0": {
+      "sha256": "67c5fd94afdd579d9db2e5e47fe4dfb7919904d411098d690b4c6ac382ea1e92",
+      "hardware": 23,
+      "existing": 12,
+      "added": 11,
+      "pending": 0,
+      "revised": 39
+    },
+    "uma2-r3-lc2m-45": {
+      "sha256": "da98e279cab086a5be9cb031835446275a2177840064c8f1684d4d8d7c457aeb",
+      "hardware": 23,
+      "existing": 12,
+      "added": 11,
+      "pending": 0,
+      "revised": 39
+    },
+    "uma2-r3-lc2m-90": {
+      "sha256": "d90df35a85810d5391ec1f5d03c35c9a436769671d3c841e4c03abe535af80f9",
+      "hardware": 23,
+      "existing": 12,
+      "added": 11,
+      "pending": 0,
+      "revised": 39
+    },
+    "uma2-r3-louc2-dl-0": {
+      "sha256": "3c42d7080a8141879865eb114c9acd4ddbec868ed8c609d1b6810c382af7af88",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-louc2-dl-45": {
+      "sha256": "2f3dec2962504998ed36b14daa912f5a8f3b56cb343f8ca17cd94550a7334772",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-louc2-dl-90": {
+      "sha256": "15a74311f8e905aeca6a248f6414ac758b52b942b521adec8a56127d62e05efb",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2-0": {
+      "sha256": "4fd584906b2f377e707fbd9cf03d91b282b004872990af1cc7b870d4ce6c3bbe",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2-45": {
+      "sha256": "f24b78baee2a688a000fc49c8c676126ed7c24a95bbf5544a406819d5fe40b81",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2-90": {
+      "sha256": "e5bc2d13a55c5d7e92d0254ead2b1a7805851fdfdaacad4c89341d5e0c968003",
+      "hardware": 9,
+      "existing": 0,
+      "added": 9,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2s5-0": {
+      "sha256": "e3cd1d72656cb7af23e35b4b1052013f653f9c4a595c4b595a45cb2030ee33ab",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2s5-45": {
+      "sha256": "8566809ea9bc394a16f7c21dffb44717c44703dbc6cc3b8a9e80c8f0c9fb1f55",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2s5-90": {
+      "sha256": "cc620c4371b082b42783cd03417cb4104a16f4f6b36f07c7e1f8e76bc31aa0ba",
+      "hardware": 7,
+      "existing": 0,
+      "added": 7,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-am2s5-h2-0": {
+      "sha256": "174f54170b2df6a1f810f53a75d06e2936d7d3a35cc2ad8cec62ab14af8d5782",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma2-r3-mt-am2s5-h2-45": {
+      "sha256": "dcaf33ce5fb74ba49a2deae87e11b3654b5b4a3e7cb121caf5bd15550958a339",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma2-r3-mt-am2s5-h2-90": {
+      "sha256": "902e97bc4295e38f8d4de4b5fbadbbaa93496731650da3e93b286e26db933532",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "uma2-r3-mt-flf2s-0": {
+      "sha256": "827be993a9e902ec09bd0aea2f7e8c466ae653265e95214c28e330a9f1714089",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-flf2s-45": {
+      "sha256": "2a08098a232adec01140e4e4548d3a68c36e8577d9db9c275e93c3804b7dc9f2",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-flf2s-90": {
+      "sha256": "149aebee26854388ce9d9fce83fc56889c7c2285117bf8c348c1335c24a61019",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-flf2s-dm20-0": {
+      "sha256": "eac6cf9124684a7cd686e7c3709374cd5e058fac5bdc5a8677994ed01bb9a5c3",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-flf2s-dm20-45": {
+      "sha256": "502eaaa946c531b545cdcf0c095be4285c070eb00122103e3d91a2d695e2ddf3",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uma2-r3-mt-flf2s-dm20-90": {
+      "sha256": "395791fba2338cd53acb4e186dee7bcfc6d73275f5e2ffb13bf2e5c7e0d343cb",
+      "hardware": 10,
+      "existing": 0,
+      "added": 10,
+      "pending": 0,
+      "revised": 0
+    },
+    "uvfc46-uma1-r1": {
+      "sha256": "192e5b6c085bb1ec6f23b485e28ada59f63008196674eaa26a023c693bde8f3b",
+      "hardware": 11,
+      "existing": 0,
+      "added": 11,
+      "pending": 0,
+      "revised": 0
+    },
+    "waveplate": {
+      "sha256": "d8e2c4e606eb3d239692947f8dd9f5c0415f1fa21f0e766dceb91958dac5ffce",
+      "hardware": 0,
+      "existing": 0,
+      "added": 0,
+      "pending": 0,
+      "revised": 0
+    },
+    "waveplate-centered-dual-1-wpc2-r1": {
+      "sha256": "1d71f2f4445fea046a9147f090dc64c2eaec69c51aae613649ace98336a1f8be",
+      "hardware": 5,
+      "existing": 0,
+      "added": 3,
+      "pending": 2,
+      "revised": 0
+    },
+    "waveplate-double-05-m1": {
+      "sha256": "ce760280e3119c1b90b4b0f6e3df384ea173fccaf894f74970f4729d41733955",
+      "hardware": 5,
+      "existing": 0,
+      "added": 5,
+      "pending": 0,
+      "revised": 0
+    },
+    "waveplate-mixed-051-r1": {
+      "sha256": "a2da86fdf5aed12cce7cbff82565a0c867e201d8ce96f68d93f235515ac3c1ba",
+      "hardware": 5,
+      "existing": 0,
+      "added": 3,
+      "pending": 2,
+      "revised": 0
+    },
+    "waveplate-motorized-yxra40-r1": {
+      "sha256": "def7a95a90dea9f08c425f3311652beb67b0a8271043edddf1ad4f50cad773da",
+      "hardware": 6,
+      "existing": 0,
+      "added": 4,
+      "pending": 2,
+      "revised": 0
+    },
+    "waveplate-single-05-m1": {
+      "sha256": "02edea630fd1f6c673c38b2354d887ea22100c37a2e7a3b4c9e52eb3c6d1ae34",
+      "hardware": 4,
+      "existing": 0,
+      "added": 4,
+      "pending": 0,
+      "revised": 0
+    },
+    "xbk-cavity-front25-c0-h62p5-r4": {
+      "sha256": "7b5b14d92b7f7c1d046377cbe7dae1512619877451c43ea2325ae92a75dc651a",
+      "hardware": 22,
+      "existing": 1,
+      "added": 21,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front25-h62p5-r3": {
+      "sha256": "2b9d808cc06a0d8514c19609e6f5a3a961912e352ee012c57219d1796f8d3a67",
+      "hardware": 22,
+      "existing": 1,
+      "added": 21,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front25-l12p5-h62p5-r4": {
+      "sha256": "b4460d9813cd5d30537189051a22ad9cf303d4659ee2c83499a185d6aa268dc7",
+      "hardware": 21,
+      "existing": 1,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front25-r12p5-h62p5-r4": {
+      "sha256": "2d51877bd08836d103575627c1bdf740710ea998cf3943aeb5bca6fc999d6ad1",
+      "hardware": 21,
+      "existing": 1,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front37p5-c0-h62p5-r4": {
+      "sha256": "db71c12ee146644d6c2c308e68ba7d22335a3a2e807138fdabbd4d819d80362f",
+      "hardware": 22,
+      "existing": 1,
+      "added": 21,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front37p5-h62p5-r3": {
+      "sha256": "3d4d8b2606a6c91ef0fd381727be170666b3d79dc8727b43a870d801656c9ccb",
+      "hardware": 22,
+      "existing": 1,
+      "added": 21,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front37p5-l12p5-h62p5-r4": {
+      "sha256": "7fbfdf6ed3e4a5d8b1903c51de4ebaae79f0a9dcad81dbc37d56a41240efb539",
+      "hardware": 21,
+      "existing": 1,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-front37p5-r12p5-h62p5-r4": {
+      "sha256": "55c165d7e04a3b7ef307a55895e141cdd4d6bfd8e7886a796e9653c622579a1a",
+      "hardware": 21,
+      "existing": 1,
+      "added": 20,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-cavity-piezo-h62p5-r1": {
+      "sha256": "2c5d638fa86137bbce8b32fa7047635b2fb7a1814bb6c7fcb13ba08861d31915",
+      "hardware": 19,
+      "existing": 1,
+      "added": 18,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-objective-mt1m-ac-r3": {
+      "sha256": "da170d7d3fdaae333bcbdc06a3b743d13a89b5448d73e510c9e2c2b1ac0bfcd6",
+      "hardware": 17,
+      "existing": 11,
+      "added": 6,
+      "pending": 0,
+      "revised": 35
+    },
+    "xbk-objective-mt1m-ac-right12p5-h62p5-r3": {
+      "sha256": "297adc145ad7dc68a5bc9e285adff21fb4bac1c92afe85775aae655e580faaba",
+      "hardware": 17,
+      "existing": 11,
+      "added": 6,
+      "pending": 0,
+      "revised": 35
+    },
+    "xbk-objective-pt1m-ac-r3": {
+      "sha256": "328906191b4dd9baaefc81fbb69c98d063cd3a009b7ee0e7daa5838e4115df9a",
+      "hardware": 17,
+      "existing": 11,
+      "added": 6,
+      "pending": 0,
+      "revised": 35
+    },
+    "xbk-objective-pt1m-ac-right12p5-h62p5-r3": {
+      "sha256": "55512f20ab0f40d3aca5f7e3e93eef7be8143605e3fc783230cac2ee6947d208",
+      "hardware": 17,
+      "existing": 11,
+      "added": 6,
+      "pending": 0,
+      "revised": 35
+    },
+    "xbk-r6-h2-vertical-45-standard12p5": {
+      "sha256": "07d36bd6092857a6dbf471005543d1868f38113df3bea09bcf81730f026a91e3",
+      "hardware": 16,
+      "existing": 0,
+      "added": 16,
+      "pending": 0,
+      "revised": 31
+    },
+    "xbk-xyz-b10-zlow7-h62p5-review": {
+      "sha256": "e6c771b9a0226f37d729631079d7d9647ae1eba07ff32951b9554cc4ca09b8e4",
+      "hardware": 12,
+      "existing": 0,
+      "added": 4,
+      "pending": 8,
+      "revised": 0
+    }
+  },
+  "drawing_sha256": "db717f3d1068f7b2d6f589cf94415bb7354a35ce06e697001fcca659e7aa3650"
+}

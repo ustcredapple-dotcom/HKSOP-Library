@@ -1,0 +1,43 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "lbtek-lbc1-h62p5-smallpost50-r1",
+ "assembly_sha256": "468c8517896a3fee5f8371825fd17872d60768c9beedd5a839b8db96618968d3",
+ "bom": {
+  "hardware-iso4762-m6x16": 1
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    12.5,
+    0.0,
+    -12.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0185_custom-small-post-50mm-r1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 12 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 1,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

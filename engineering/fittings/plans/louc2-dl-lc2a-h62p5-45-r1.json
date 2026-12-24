@@ -1,0 +1,177 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "louc2-dl-lc2a-h62p5-45-r1",
+ "assembly_sha256": "06002a80035dc42e01bff410d3acc714ea78b843dfc3329fe4e1d389a9bca6b6",
+ "bom": {
+  "metric-m1-post-m4x16": 2,
+  "new-hardware-1d23c1ca342d": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "new-hardware-d56c7b8035c3": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    3.535533906,
+    3.535533906,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -3.535533906,
+    -3.535533906,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    0.0,
+    0.0,
+    6.94
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 10.44 mm，名义旋入 5.56 mm。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    6.01040764,
+    -6.01040764,
+    6.94
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 10.44 mm，名义旋入 5.56 mm。",
+   "label": "HW_metric-m1-post-m4x16_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    -15.292039741358991,
+    15.292039741358991,
+    19.512
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "镜架沉孔肩距安装面 4.572 mm。板上 Ø3.3 孔，名义旋入 7.428 mm，须复核牙深和原架。",
+   "interface_only": true,
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -18.830260653077513,
+    11.753818829640469,
+    22.54
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -11.753818829640469,
+    18.830260653077513,
+    22.54
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-lc2-a-r1_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "holder"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {
+   "registered": 3,
+   "closed_holder_verified": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

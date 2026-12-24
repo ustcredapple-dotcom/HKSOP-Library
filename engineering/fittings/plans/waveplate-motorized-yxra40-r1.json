@@ -1,0 +1,118 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "waveplate-motorized-yxra40-r1",
+ "assembly_sha256": "767434395a36bdd2948a106a21b90b40fe40faef300019fbbc6515aba8c07f6c",
+ "bom": {
+  "new-hardware-f0579b934c7c": 2,
+  "hardware-dowel-d2x6": 2,
+  "new-hardware-87563e9f7b30": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-yxra40-a1-r1_1_0"
+   ],
+   "note": "柱孔深4.2，板孔深2.5，按柱入4、板入2 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-yxra40-a1-r1_1_0"
+   ],
+   "note": "柱孔深4.2，板孔深2.5，按柱入4、板入2 mm 复核。",
+   "label": "HW_hardware-dowel-d2x6_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    0.0,
+    0.0,
+    18.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-yxra40-a1-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 3 mm，名义旋入 7 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    8.5,
+    0.0,
+    18.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-yxra40-a1-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 3 mm，名义旋入 7 mm。",
+   "label": "HW_new-hardware-f0579b934c7c_02",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "new-hardware-87563e9f7b30": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "new-hardware-87563e9f7b30": 2
+ },
+ "unavailable": []
+}

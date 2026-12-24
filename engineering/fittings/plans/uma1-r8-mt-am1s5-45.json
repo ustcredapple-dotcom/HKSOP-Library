@@ -1,0 +1,259 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "uma1-r8-mt-am1s5-45",
+ "assembly_sha256": "82dd5078b45f33d654b2d57f4fa4697da5333dba53f7dc7ec6e413c4682c9886",
+ "bom": {
+  "hardware-dowel-d2x6": 2,
+  "metric-m1-post-pin-d2x8": 2,
+  "metric-m1-post-m4x14": 2,
+  "hardware-iso4762-m6x12": 4,
+  "hardware-m4x16-low-head": 1
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -6.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 6 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    3.535533906,
+    3.535533906,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -3.535533906,
+    -3.535533906,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    0.0,
+    0.0,
+    19.1
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_metric-m1-post-m4x14_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    6.01040764,
+    -6.01040764,
+    19.1
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-uma1-r8_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_metric-m1-post-m4x14_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "hardware-m4x16-low-head",
+   "base": [
+    14.2043949,
+    -14.20342906,
+    30.10011317
+   ],
+   "axis": [
+    -1.086437000004837e-05,
+    -1.2371790000055083e-05,
+    0.9999999998644522
+   ],
+   "hosts": [
+    "0000_custom-uma1-r8_1_0",
+    "0014_mt-am1s5_1_4"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 7.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-m4x16-low-head_01",
+   "basis": "head_candidate",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    10.66837662,
+    -17.73944443,
+    32.6
+   ],
+   "axis": [
+    -1e-11,
+    -1e-11,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma1-r8_1_0",
+    "0014_mt-am1s5_1_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_hardware-dowel-d2x6_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-dowel-d2x6",
+   "base": [
+    17.73944443,
+    -10.66837662,
+    32.6
+   ],
+   "axis": [
+    -1e-11,
+    -1e-11,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma1-r8_1_0",
+    "0014_mt-am1s5_1_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_hardware-dowel-d2x6_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 8,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

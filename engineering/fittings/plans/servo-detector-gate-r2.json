@@ -1,0 +1,87 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "servo-detector-gate-r2",
+ "assembly_sha256": "edfa8ef7ffa975c5d17e8cefd86cc2e12f7e0ce08a6bbb4eb02f3ddbf1dd3db1",
+ "bom": {
+  "metric-m1-post-m4x8": 1,
+  "metric-m1-post-pin-d2x8": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0015_custom-post-metric-12p5mm-m1_1_0",
+    "0014_servo-detector-sg01-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0015_custom-post-metric-12p5mm-m1_1_0",
+    "0014_servo-detector-sg01-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x8",
+   "base": [
+    0.0,
+    8.5,
+    6.140449592
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0015_custom-post-metric-12p5mm-m1_1_0",
+    "0014_servo-detector-sg01-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 1.64045 mm，名义旋入 6.35955 mm。",
+   "label": "HW_metric-m1-post-m4x8_01",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "uma1-r10-louc1-dr-motor-0",
+    "pairs": 43,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600893,
+          5.545942630600894
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600581,
+          5.545942630600581
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270205,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270184,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.12511041900254,
+          40.12511041900254
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.95906969605947,
+          12.959069696059471
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.95906969605947,
+          12.959069696059471
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_03",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.58927806079135,
+          12.589278060791345
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_04",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278060791344,
+          12.58927806079135
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-louc1-dr-motor-45",
+    "pairs": 51,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847167,
+          5.545944922847164
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847196,
+          5.545944922847198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827019,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270198,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.12511041887945,
+          40.12511041887945
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.959069698530772,
+          12.959069698530762
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.95906969887633,
+          12.95906969887633
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_03",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278062121284,
+          12.589278062121284
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_04",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278077210498,
+          12.58927807721049
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-louc1-ll-motor-0",
+    "pairs": 39,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.54594263060055,
+          5.5459426306005435
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600927,
+          5.545942630600925
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270205,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270184,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.125110419002525,
+          40.125110419002525
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.959069697091397,
+          12.959069697091394
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.959069696918544,
+          12.959069696918547
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_03",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278061047345,
+          12.589278061047345
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_04",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.58927806078918,
+          12.58927806078919
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-louc1-ll-motor-45",
+    "pairs": 49,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847362,
+          5.545944922847358
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847401,
+          5.545944922847397
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827019,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270198,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.125110419116965,
+          40.12511041911697
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.959069696900265,
+          12.959069696900263
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0006_ks1-m02-uma1-r1_1_0",
+        "volumes_mm3": [
+          12.959069696900265,
+          12.959069696900269
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_03",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278061726546,
+          12.589278061726553
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_04",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278061543414,
+          12.589278061543414
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-louc1-ll-motor-front-0",
+    "pairs": 38,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600866,
+          5.545942630600862
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600555,
+          5.545942630600558
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270205,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270184,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.125110419002525,
+          40.125110419002525
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x10_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.58927806096542,
+          12.58927806096542
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x10_02",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278060706416,
+          12.58927806070641
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-louc1-ll-motor-front-45",
+    "pairs": 45,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0002_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.5459449228475535,
+          5.545944922847554
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0003_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847296,
+          5.545944922847294
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827019,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270198,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_M4x14_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          40.125110419116965,
+          40.12511041911697
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x10_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.589278061611157,
+          12.589278061611163
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x10_02",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          12.58927806142798,
+          12.589278061427965
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-mt-am1s5-h2-0",
+    "pairs": 40,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0030_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600573,
+          5.545942630600573
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0031_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.54594263060092,
+          5.545942630600922
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270205,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270184,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-m4x16-low-head_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          28.093405211550838,
+          28.093405211550838
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0034_custom-motor-h2d1-s-r3_1_0",
+        "volumes_mm3": [
+          12.959069697267719,
+          12.959069697267722
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0034_custom-motor-h2d1-s-r3_1_0",
+        "volumes_mm3": [
+          12.959069697267712,
+          12.959069697267712
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-mt-am1s5-h2-45",
+    "pairs": 58,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0030_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847395,
+          5.545944922847395
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0031_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847395,
+          5.545944922847399
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827019,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270198,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-m4x16-low-head_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          28.093405209338307,
+          28.093405209338314
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_01",
+        "second": "0034_custom-motor-h2d1-s-r3_1_0",
+        "volumes_mm3": [
+          12.959069697267704,
+          12.959069697267704
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-iso4762-m3x8_02",
+        "second": "0034_custom-motor-h2d1-s-r3_1_0",
+        "volumes_mm3": [
+          12.959069697267704,
+          12.959069697267715
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-mt-am1s5-h2-flip-0",
+    "pairs": 34,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0030_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600901,
+          5.5459426306009
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0031_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545942630600559,
+          5.5459426306005595
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270205,
+          23.678969228270198
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.678969228270184,
+          23.678969228270194
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-m4x16-low-head_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          28.093405211551072,
+          28.093405211551065
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  },
+  {
+    "id": "uma1-r10-mt-am1s5-h2-flip-45",
+    "pairs": 50,
+    "exceptions": [
+      {
+        "first": "HW_hardware-h2-r3-m2x10_01",
+        "second": "0030_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.545944922847391,
+          5.54594492284739
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-h2-r3-m2x10_03",
+        "second": "0031_review_hiwonder-hx-30hm_2",
+        "volumes_mm3": [
+          5.5459449228472035,
+          5.5459449228472
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_01",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827017,
+          23.67896922827017
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_metric-m1-post-m4x14_02",
+        "second": "0000_custom-post-metric-25mm-m1_1_0",
+        "volumes_mm3": [
+          23.67896922827019,
+          23.67896922827019
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      },
+      {
+        "first": "HW_hardware-m4x16-low-head_01",
+        "second": "0001_custom-uma1-r10_1_0",
+        "volumes_mm3": [
+          28.093405217155926,
+          28.093405217155908
+        ],
+        "outside_shank_mm3": 0.0,
+        "reason": "nominal_shank_in_declared_host_thread_not_verified"
+      }
+    ],
+    "overlap": [],
+    "unknown": [],
+    "manufacturing_released": false,
+    "scope": "All added hardware against assembly"
+  }
+]

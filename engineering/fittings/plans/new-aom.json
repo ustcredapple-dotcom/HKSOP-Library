@@ -1,0 +1,87 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "new-aom",
+ "assembly_sha256": "8291b27552567249c13ac3e57c9500921b5d8b7c6e79177eb72c6ce80c07662b",
+ "bom": {
+  "metric-m1-post-m4x16": 1,
+  "metric-m1-post-pin-d2x8": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    0.0,
+    8.5,
+    5.7
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 9.2 mm，名义旋入 6.8 mm。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

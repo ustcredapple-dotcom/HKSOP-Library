@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "pbs-fixed",
+ "assembly_sha256": "ba4f6c1360a775a8fd4f7e03ae5b33555cb00b20aeba4aa3b5ef0caf44c45886",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

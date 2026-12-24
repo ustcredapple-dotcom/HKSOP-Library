@@ -1,0 +1,1786 @@
+{
+  "isolator-i532v3-enclosure-r3": [
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -56,
+        -25,
+        43
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "hosts": [
+        "0007_custom-i53-e3-r3_2_0",
+        "0004_custom-i53-s3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -56,
+        -25,
+        77
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "hosts": [
+        "0007_custom-i53-e3-r3_2_0",
+        "0004_custom-i53-s3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        56,
+        -25,
+        43
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "hosts": [
+        "0006_custom-i53-e3-r3_1_0",
+        "0004_custom-i53-s3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        56,
+        -25,
+        77
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "hosts": [
+        "0006_custom-i53-e3-r3_1_0",
+        "0004_custom-i53-s3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -40,
+        -32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0004_custom-i53-s3-r3_1_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        0,
+        -32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0004_custom-i53-s3-r3_1_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        40,
+        -32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0004_custom-i53-s3-r3_1_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -56,
+        25,
+        43
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "hosts": [
+        "0007_custom-i53-e3-r3_2_0",
+        "0005_custom-i53-s3-r3_2_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -56,
+        25,
+        77
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "hosts": [
+        "0007_custom-i53-e3-r3_2_0",
+        "0005_custom-i53-s3-r3_2_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        56,
+        25,
+        43
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "hosts": [
+        "0006_custom-i53-e3-r3_1_0",
+        "0005_custom-i53-s3-r3_2_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        56,
+        25,
+        77
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "hosts": [
+        "0006_custom-i53-e3-r3_1_0",
+        "0005_custom-i53-s3-r3_2_0"
+      ],
+      "note": "I53-R3 图4、5、13。侧板台阶夹厚3，端板两侧M3底孔深9，旋入7 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        -40,
+        32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0005_custom-i53-s3-r3_2_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        0,
+        32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0005_custom-i53-s3-r3_2_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x10",
+      "base": [
+        40,
+        32.5,
+        84
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0005_custom-i53-s3-r3_2_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图4、6、13。顶板Ø3.2通孔夹厚4，旋入侧板顶边6 mm。原图标头部外伸0.25 mm。"
+    },
+    {
+      "id": "i532v3-m3x6",
+      "base": [
+        -31,
+        -24.5,
+        85
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0010_custom-i53-l3-r3_2_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图6、7、13。顶板沉孔肩高91，余厚1，铜内衬旋入5 mm，螺尾齐平，需复核实物。"
+    },
+    {
+      "id": "i532v3-m3x6",
+      "base": [
+        -31,
+        -12.5,
+        85
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0010_custom-i53-l3-r3_2_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图6、7、13。顶板沉孔肩高91，余厚1，铜内衬旋入5 mm，螺尾齐平，需复核实物。"
+    },
+    {
+      "id": "i532v3-m3x6",
+      "base": [
+        31,
+        -6,
+        85
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0009_custom-i53-l3-r3_1_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图6、7、13。顶板沉孔肩高91，余厚1，铜内衬旋入5 mm，螺尾齐平，需复核实物。"
+    },
+    {
+      "id": "i532v3-m3x6",
+      "base": [
+        31,
+        6,
+        85
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0009_custom-i53-l3-r3_1_0",
+        "0008_custom-i53-t3-r3_1_0"
+      ],
+      "note": "I53-R3 图6、7、13。顶板沉孔肩高91，余厚1，铜内衬旋入5 mm，螺尾齐平，需复核实物。"
+    },
+    {
+      "id": "i532v3-m4x8",
+      "base": [
+        -6,
+        0,
+        44.402
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0001_thorlabs-sm1rc-m_1_0",
+        "0000_custom-i53-a3-r3_1_0"
+      ],
+      "note": "I53-R3 图2、3、13。底部沉孔肩高36.402，向上穿板4并旋入原夹具4 mm，实际牙深未验。"
+    },
+    {
+      "id": "i532v3-m4x8",
+      "base": [
+        8.5,
+        0,
+        19
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0003_custom-post-metric-25mm-m1_1_0",
+        "0000_custom-i53-a3-r3_1_0"
+      ],
+      "note": "I53-R3 图2、3、13。上部沉孔肩高27，夹厚2，向下旋入H25柱6 mm，孔底余2。"
+    }
+  ],
+  "qp1-aom-amp1r-forward-r1": [
+    {
+      "id": "new-hardware-f0579b934c7c",
+      "base": [
+        0,
+        0,
+        6.7
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_custom-post-metric-12p5mm-m1_1_0",
+        "0001_custom-q1fb-r1_1_0"
+      ],
+      "note": "Q1FB-R1 装配说明第2页。中央沉孔肩高16.7，夹厚4.2，旋入柱顶5.8 mm。"
+    },
+    {
+      "id": "new-hardware-f0579b934c7c",
+      "base": [
+        45.0637085,
+        -3.75,
+        21.2
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_custom-q1fb-r1_1_0",
+        "0004_amp-1r_1_1"
+      ],
+      "note": "Q1FB-R1 第2页。后凸台Ø3.3与AMP-1R底孔同轴，承压面31.2，旋入5.4 mm。"
+    },
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        36.7,
+        -6.25,
+        42.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0015_amp-1r_1_12",
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "Q1FT-R1 第2页。后耳从上方穿4 mm薄板，旋入AMP-1R运动台4 mm。"
+    },
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        36.7,
+        6.25,
+        42.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0015_amp-1r_1_12",
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "Q1FT-R1 第2页。后耳从上方穿4 mm薄板，旋入AMP-1R运动台4 mm。"
+    },
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        -21.3,
+        -20.5,
+        46.9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+      "interface_only": true
+    },
+    {
+      "id": "servo-pd-m3-washer-0p5",
+      "base": [
+        -21.3,
+        -20.5,
+        54.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        -21.3,
+        20.5,
+        46.9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+      "interface_only": true
+    },
+    {
+      "id": "servo-pd-m3-washer-0p5",
+      "base": [
+        -21.3,
+        20.5,
+        54.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        20.7,
+        0,
+        46.9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，加0.5平垫旋入3.5 mm。未随库提供AOM本体。",
+      "interface_only": true
+    },
+    {
+      "id": "servo-pd-m3-washer-0p5",
+      "base": [
+        20.7,
+        0,
+        54.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-q1ft-r1_1_0"
+      ],
+      "note": "Q1FT-R1 仅按接口复核。源装配孔距和耳厚确定垫圈底面54.4 mm。AOM本体待装。",
+      "interface_only": true
+    }
+  ],
+  "qp1-aom-amp2r-r1": [
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        -21.3,
+        -20.5,
+        46.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-qp1t-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        -21.3,
+        20.5,
+        46.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-qp1t-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m3x8",
+      "base": [
+        20.7,
+        0,
+        46.4
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_custom-qp1t-r1_1_0"
+      ],
+      "note": "QP1-R1 仅按接口复核。源装配三处Ø3.5安装耳厚4，直接旋入4 mm。未随库提供AOM本体。",
+      "interface_only": true
+    }
+  ],
+  "pc-aod-2d-amp1r-r1": [
+    {
+      "id": "right532-pcaod-r1-5",
+      "base": [
+        -5,
+        0,
+        9.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_right532-pcaod-r1-1_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原件底座和支柱同轴Ø2.01孔，底座深3，名义各插3 mm，缺柱实体。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-5",
+      "base": [
+        5,
+        0,
+        9.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_right532-pcaod-r1-1_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原件底座和支柱同轴Ø2.01孔，底座深3，名义各插3 mm，缺柱实体。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-7",
+      "base": [
+        0,
+        8.5,
+        6.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_right532-pcaod-r1-1_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。沉孔肩高14.5，夹厚2，原支柱偏置孔旋入6 mm，底余2。缺柱实体。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-8",
+      "base": [
+        49.8637085,
+        0,
+        13.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_right532-pcaod-r1-1_1_0",
+        "0004_right532-pcaod-r1-3_1_1"
+      ],
+      "note": "PCAOD-R1。原AMP固定框沉孔肩高23.1，旋入底座5.4 mm，底孔深6。"
+    },
+    {
+      "id": "right532-pcaod-r1-9",
+      "base": [
+        40,
+        -11,
+        25.9
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0003_right532-pcaod-r1-3_1_0",
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1。承压面X32，向正X穿过托架3.5，旋入AMP运动框4.5 mm，有效牙深待核。"
+    },
+    {
+      "id": "right532-pcaod-r1-9",
+      "base": [
+        40,
+        11,
+        25.9
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0003_right532-pcaod-r1-3_1_0",
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1。承压面X32，向正X穿过托架3.5，旋入AMP运动框4.5 mm，有效牙深待核。"
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        -18.8,
+        -34.15,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        -18.8,
+        -34.15,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        -18.8,
+        16.05,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        -18.8,
+        16.05,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        -4.8,
+        -34.15,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        -4.8,
+        -34.15,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        -4.8,
+        16.05,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        -4.8,
+        16.05,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        26.2,
+        -34.15,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        26.2,
+        -34.15,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-10",
+      "base": [
+        26.2,
+        16.05,
+        30.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+      "interface_only": true
+    },
+    {
+      "id": "right532-pcaod-r1-11",
+      "base": [
+        26.2,
+        16.05,
+        40
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0002_right532-pcaod-r1-2_1_0"
+      ],
+      "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+      "interface_only": true
+    }
+  ],
+  "fiber-coupling-kz-motor-z-r1": [
+    {
+      "id": "hardware-flat-set-m3x6-soft-tip",
+      "base": [
+        -15,
+        47.5,
+        80.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0014_custom-fz-kz-br-r1_1_0",
+        "0002_mop-50_3_0"
+      ],
+      "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。"
+    },
+    {
+      "id": "hardware-flat-set-m3x6-soft-tip",
+      "base": [
+        15,
+        47.5,
+        80.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0014_custom-fz-kz-br-r1_1_0",
+        "0005_mop-50_1_0"
+      ],
+      "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。"
+    },
+    {
+      "id": "hardware-flat-set-m3x4",
+      "base": [
+        32.5,
+        65.5,
+        96.5
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0017_custom-fz-kz-sl-r1_1_0"
+      ],
+      "note": "KZ电动R1 第1页，仅按接口复核。源旋钮中心X26、Z96.5，Ø13外圆与套筒Ø2.5径向孔定尖端位置。KZ侧为开放曲面。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-flat-set-m3x4",
+      "base": [
+        26,
+        65.5,
+        103
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0017_custom-fz-kz-sl-r1_1_0"
+      ],
+      "note": "KZ电动R1 第1页，仅按接口复核。源旋钮中心X26、Z96.5，Ø13外圆与套筒Ø2.5径向孔定尖端位置。KZ侧为开放曲面。",
+      "interface_only": true
+    }
+  ],
+  "fiber-coupling-mft-motor-z-r1": [
+    {
+      "id": "hardware-flat-set-m3x6-soft-tip",
+      "base": [
+        -15,
+        47.5,
+        80.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0050_custom-fz-mft-br-r1_1_0",
+        "0002_mop-50_3_0"
+      ],
+      "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。"
+    },
+    {
+      "id": "hardware-flat-set-m3x6-soft-tip",
+      "base": [
+        15,
+        47.5,
+        80.5
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0050_custom-fz-mft-br-r1_1_0",
+        "0005_mop-50_1_0"
+      ],
+      "note": "上笼杆中心高77.5，Ø6外圆顶高80.5。支架实测Ø2.5孔同轴，软平端名义贴杆，端头变形待核。"
+    }
+  ],
+  "xbk-cavity-piezo-h62p5-r1": [
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        -25,
+        0,
+        -6
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_custom-xbk-b01-h62p5-r1_1_0"
+      ],
+      "note": "XBK-B01 两长槽中位，承压肩高 2，母板孔距 50，伸出 6 mm。母板有效牙深待核。"
+    },
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        25,
+        0,
+        -6
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_custom-xbk-b01-h62p5-r1_1_0"
+      ],
+      "note": "XBK-B01 两长槽中位，承压肩高 2，母板孔距 50，伸出 6 mm。母板有效牙深待核。"
+    }
+  ],
+  "xbk-objective-mt1m-ac-r3": [
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        -12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    }
+  ],
+  "xbk-objective-mt1m-ac-right12p5-h62p5-r3": [
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        -12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    }
+  ],
+  "xbk-objective-pt1m-ac-r3": [
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        -12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        -12.4968,
+        -24.9936,
+        15.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_custom-obj-pt1m-ac-r3_1_0"
+      ],
+      "note": "R3 默认选 A、D 两孔，原脚孔轴距 49.9872 mm，径向残差不超过 0.00716 mm。名义入台 5.22 mm。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        -12.4968,
+        24.9936,
+        15.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_custom-obj-pt1m-ac-r3_1_0"
+      ],
+      "note": "R3 默认选 A、D 两孔，原脚孔轴距 49.9872 mm，径向残差不超过 0.00716 mm。名义入台 5.22 mm。"
+    }
+  ],
+  "xbk-objective-pt1m-ac-right12p5-h62p5-r3": [
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        -12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        0.0,
+        -12.4968,
+        15.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_custom-obj-pt1m-ac-r3_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        -12.4968,
+        24.9936,
+        15.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_custom-obj-pt1m-ac-r3_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    }
+  ],
+  "camera-c15550-ls75-h75-r2": [
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        -25,
+        -62.5,
+        20
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0",
+        "0001_lbtek-ls75-50c_1_1"
+      ],
+      "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。"
+    },
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        -25,
+        62.5,
+        20
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0",
+        "0001_lbtek-ls75-50c_1_1"
+      ],
+      "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。"
+    },
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        25,
+        -62.5,
+        20
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0",
+        "0001_lbtek-ls75-50c_1_1"
+      ],
+      "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。"
+    },
+    {
+      "id": "hardware-xbk-iso4762-m6x8",
+      "base": [
+        25,
+        62.5,
+        20
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0",
+        "0001_lbtek-ls75-50c_1_1"
+      ],
+      "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。"
+    },
+    {
+      "id": "hardware-iso4762-m6x10",
+      "base": [
+        38,
+        0,
+        50
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0"
+      ],
+      "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m6x10",
+      "base": [
+        38,
+        0,
+        75
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0"
+      ],
+      "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+      "interface_only": true
+    },
+    {
+      "id": "hardware-iso4762-m6x10",
+      "base": [
+        38,
+        0,
+        100
+      ],
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "hosts": [
+        "0454_custom-35-ls75-h-r2_1_0"
+      ],
+      "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+      "interface_only": true
+    }
+  ],
+  "stage-board-thorlabs-mt1m": [
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        -12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x12",
+      "base": [
+        12.5,
+        0,
+        -5.142
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-mt1m-purchased-stage_1_1"
+      ],
+      "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。"
+    }
+  ],
+  "stage-board-thorlabs-pt1m": [
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        -12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-nbk-snss-m6x10-sd",
+      "base": [
+        12.5,
+        0,
+        -5.428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_thorlabs-pt1m-purchased-stage_1_0"
+      ],
+      "note": "PT1/M 底座用小头 M6 偏心直锁，原孔距 25.4，母板孔距 25，承压面高 4.572。先锁裸台，实测归中及有效牙深待核。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        -37.496997,
+        -24.989629,
+        15.3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_PT1-T_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        37.483803,
+        -24.989629,
+        15.3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_PT1-T_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        -37.496997,
+        24.997571,
+        15.3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_PT1-T_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    },
+    {
+      "id": "hardware-iso4762-m6x16",
+      "base": [
+        37.483803,
+        24.997571,
+        15.3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_thorlabs-pt1m-purchased-stage_1_1",
+        "0064_PT1-T_1_0"
+      ],
+      "note": "PT1/M 上台 M6 轴与上板 Ø6.4 通孔、Ø11.25 沉孔配对，按台体牙轴定位，台面有效深度待实测。"
+    }
+  ],
+  "stage-board-zolix-ls35x-lab-e": [
+    {
+      "id": "hardware-iso4762-m2x8",
+      "base": [
+        -15,
+        -15,
+        15
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_LS35E-T_1_0",
+        "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+      ],
+      "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。"
+    },
+    {
+      "id": "hardware-iso4762-m2x8",
+      "base": [
+        -15,
+        15,
+        15
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_LS35E-T_1_0",
+        "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+      ],
+      "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。"
+    },
+    {
+      "id": "hardware-iso4762-m2x8",
+      "base": [
+        15,
+        -15,
+        15
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_LS35E-T_1_0",
+        "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+      ],
+      "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。"
+    },
+    {
+      "id": "hardware-iso4762-m2x8",
+      "base": [
+        15,
+        15,
+        15
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0001_LS35E-T_1_0",
+        "0006_zolix-ls35x-lab-e-purchased-stage_1_4"
+      ],
+      "note": "LS35x.Lab 共享台体，顶板 M2×8 夹持 5，名义旋入 3 mm。E 版实物待核。"
+    },
+    {
+      "id": "hardware-iso4762-m2x5",
+      "base": [
+        -15,
+        -10,
+        3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_LS35E-B_1_0",
+        "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+      ],
+      "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。"
+    },
+    {
+      "id": "hardware-iso4762-m2x5",
+      "base": [
+        -15,
+        10,
+        3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_LS35E-B_1_0",
+        "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+      ],
+      "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。"
+    },
+    {
+      "id": "hardware-iso4762-m2x5",
+      "base": [
+        15,
+        -10,
+        3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "hosts": [
+        "0000_LS35E-B_1_0",
+        "0023_zolix-ls35x-lab-e-purchased-stage_1_21"
+      ],
+      "note": "LS35 底脚承压肩高 8，向下旋入 3 mm。按端位让开工具；第四孔受阻单独保留。"
+    }
+  ],
+  "txy2-single-m6-h62p5-r1": [
+    {
+      "id": "hardware-din7984-m6x6-a4",
+      "base": [
+        0,
+        -6.1,
+        22.7
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0000_custom-txy2-a1-r1_1_0",
+        "0002_lbtek-txy2-single-m6_1_0"
+      ],
+      "note": "从转接板底部预装，Ø11.25 沉孔深 4.2，夹持 1.8，向上旋入 4.2 mm。牙深及头型待核。"
+    }
+  ],
+  "camera-a6504-ls75-h75-r1": [
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        -20,
+        -44.15,
+        38
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0180_custom-36-ls75-a-r1_1_0"
+      ],
+      "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+      "interface_only": true
+    },
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        -20,
+        47.35,
+        38
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0180_custom-36-ls75-a-r1_1_0"
+      ],
+      "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+      "interface_only": true
+    },
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        20,
+        -44.15,
+        38
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0180_custom-36-ls75-a-r1_1_0"
+      ],
+      "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+      "interface_only": true
+    },
+    {
+      "id": "new-hardware-0cc1a2908550",
+      "base": [
+        20,
+        47.35,
+        38
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "hosts": [
+        "0180_custom-36-ls75-a-r1_1_0"
+      ],
+      "note": "36-LS75-A 底面 M4×8，夹持 5，名义旋入 3 mm。原厂相机未装回，接收孔需另核。",
+      "interface_only": true
+    }
+  ]
+}

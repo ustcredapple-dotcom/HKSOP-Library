@@ -1,0 +1,220 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "objective-post-ls30-6r1-r3",
+ "assembly_sha256": "09fc483c50f2b11a377969726eab31f581811b342d60c750c31c13e083de1263",
+ "bom": {
+  "new-hardware-0cc1a2908550": 1,
+  "hardware-iso4762-m6x12": 4,
+  "new-hardware-d56c7b8035c3": 2,
+  "new-r3-hardware-b7a3ea97ce89": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    31.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0057_LS30-T-R3-doc_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    31.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0057_LS30-T-R3-doc_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    31.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0057_LS30-T-R3-doc_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    31.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0057_LS30-T-R3-doc_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    0.0,
+    5.0,
+    59.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-30-obj-m-r2_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    0.0,
+    -5.0,
+    59.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-30-obj-m-r2_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 3 mm 复核。",
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-0cc1a2908550",
+   "base": [
+    -8.5,
+    0.0,
+    56.6
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-25mm-m1_1_0",
+    "0000_custom-30-obj-m-r2_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 2.1 mm，名义旋入 5.9 mm。",
+   "label": "HW_new-hardware-0cc1a2908550_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-r3-hardware-b7a3ea97ce89",
+   "base": [
+    18.2873629,
+    -5.0,
+    71.45
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-30-obj-m-r2_1_0",
+    "0008_lbtek-mt-am1t-purchased_1_6"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.16 / 1.84 mm，核实销孔配合。",
+   "label": "HW_new-r3-hardware-b7a3ea97ce89_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b7a3ea97ce89",
+   "base": [
+    18.2873629,
+    5.0,
+    71.45
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-30-obj-m-r2_1_0",
+    "0008_lbtek-mt-am1t-purchased_1_6"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.15 / 1.85 mm，核实销孔配合。",
+   "label": "HW_new-r3-hardware-b7a3ea97ce89_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 7,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

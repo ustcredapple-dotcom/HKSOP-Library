@@ -2523,5 +2523,77 @@
       "kind": "supplied",
       "model": "OEM_clamp"
     }
+  ],
+  "AI21C-M3x8-FLAT": [
+    {
+      "sha256": "9a7a1038cecef5bac84e9157702accff0d78c2723937729e82b049233a9d30c8",
+      "bytes": 35095,
+      "source_sha256": "315af2754545178a8fc08fb945e0234de962bd465fc1643b50e72cd33ca0b7f1",
+      "source_index0": 3,
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "随 LL-UMA1-R1 交接的名义阶梯紧固件外形。安装孔配合及拧紧行程待实测。",
+      "revision": "M3x8-FLAT"
+    }
+  ],
+  "AI21C-M4x14-SLOT": [
+    {
+      "sha256": "302c9571b98af4ee6b8eb442fcc79e5eb13fe2a9f25eb216a393e583ad768862",
+      "bytes": 40630,
+      "source_sha256": "315af2754545178a8fc08fb945e0234de962bd465fc1643b50e72cd33ca0b7f1",
+      "source_index0": 4,
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "随 LL-UMA1-R1 交接的名义阶梯紧固件外形。安装孔配合及拧紧行程待实测。",
+      "revision": "M4x14-SLOT"
+    }
+  ],
+  "M4x30": [
+    {
+      "sha256": "421be2b31769fc7fc23ca6c629599c4df95e3ad5ac7266dcf90881caa370a8ed",
+      "bytes": 40657,
+      "source_sha256": "315af2754545178a8fc08fb945e0234de962bd465fc1643b50e72cd33ca0b7f1",
+      "source_index0": 8,
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "随 LL-UMA1-R1 交接的名义阶梯紧固件外形。安装孔配合及拧紧行程待实测。",
+      "revision": "M4x30-CENTER"
+    }
+  ],
+  "M4x14": [
+    {
+      "sha256": "164088d29c4642af89ee3e18c182ca5400fb9afa6620e8bc0204eb713f047607",
+      "bytes": 41831,
+      "source_sha256": "315af2754545178a8fc08fb945e0234de962bd465fc1643b50e72cd33ca0b7f1",
+      "source_index0": 9,
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "随 LL-UMA1-R1 交接的名义阶梯紧固件外形。安装孔配合及拧紧行程待实测。",
+      "revision": "M4x14-UMA1"
+    },
+    {
+      "sha256": "5ad1d11a2039f7426181c1bda8a2cfc1a40dee286d7c9cc191e83edb5e19be60",
+      "bytes": 36767,
+      "source_sha256": "315af2754545178a8fc08fb945e0234de962bd465fc1643b50e72cd33ca0b7f1",
+      "source_index0": 14,
+      "kind": "design",
+      "basis": "nominal",
+      "scope": "随 LL-UMA1-R1 交接的名义阶梯紧固件外形。安装孔配合及拧紧行程待实测。",
+      "revision": "LL_mount_M4x14_reference"
+    }
+  ],
+  "custom-ai21c-l-r0": [
+    {
+      "kind": "part",
+      "sha256": "6c5dc970034335f75261707c8f18a6d764574bf321ed7951fdb3863f97d10097",
+      "revision": "R0"
+    }
+  ],
+  "custom-ai21c-u-r0": [
+    {
+      "kind": "part",
+      "sha256": "3a09867d5fe2c487ed660326c974579a705aa92ccf529ee886ed95db3e4d8007",
+      "revision": "R0"
+    }
   ]
 }

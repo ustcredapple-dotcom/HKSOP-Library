@@ -1,0 +1,168 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "precool-manual-imaging-fold-h75-r10",
+ "assembly_sha256": "e22aa3360bb1a3fb5b28ecba4ec6915c56514d9ef3c5cb0cf38ae87a32a4e46f",
+ "bom": {
+  "hardware-iso4762-m6x16": 4,
+  "new-hardware-f1da242532cf": 1,
+  "new-hardware-ff9fb49c865c": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    14.61265898,
+    -9.948376628,
+    -10.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 10 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    9.948376628,
+    14.61265898,
+    -10.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 10 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -9.948376628,
+    -14.61265898,
+    -10.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 10 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -14.61265898,
+    9.948376628,
+    -10.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0"
+   ],
+   "note": "底面至承压面 6 mm，伸出台面 10 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    4.133084102,
+    -2.81382583,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0",
+    "0019_custom-motor-adapter-18-s2-r2_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    -4.133084102,
+    2.81382583,
+    21.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0",
+    "0019_custom-motor-adapter-18-s2-r2_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f1da242532cf",
+   "base": [
+    -4.783503911,
+    -7.026242974,
+    19.4
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0020_it399-motor2-post-r1-h75-r4_1_0",
+    "0019_custom-motor-adapter-18-s2-r2_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 10.4 mm，名义旋入 5.6 mm。",
+   "label": "HW_new-hardware-f1da242532cf_01",
+   "basis": "head_reference",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 7,
+   "unresolved": [],
+   "board_candidates": []
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

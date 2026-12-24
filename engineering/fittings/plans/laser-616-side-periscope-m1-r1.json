@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "laser-616-side-periscope-m1-r1",
+ "assembly_sha256": "4c16a1e434593cf9f756c13ce24e98a247a44e696c075a31dcb6a59e2771b239",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

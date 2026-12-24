@@ -1,0 +1,135 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "waveplate-double-05-m1",
+ "assembly_sha256": "ad4b5d8299a228c9d97dd24977cb00701bdc5809178c7264f79522db16204db5",
+ "bom": {
+  "new-hardware-1d23c1ca342d": 1,
+  "new-hardware-f0579b934c7c": 2,
+  "new-hardware-ff9fb49c865c": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    5.0,
+    0.0,
+    33.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-37p5mm-m1_1_0",
+    "0001_custom-waveplate-double-05-m1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-ff9fb49c865c",
+   "base": [
+    -5.0,
+    0.0,
+    33.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-37p5mm-m1_1_0",
+    "0001_custom-waveplate-double-05-m1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_new-hardware-ff9fb49c865c_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    0.0,
+    8.5,
+    31.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-37p5mm-m1_1_0",
+    "0001_custom-waveplate-double-05-m1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 6 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    -11.5,
+    0.0,
+    51.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0002_cmrm05s_1_0",
+    "0001_custom-waveplate-double-05-m1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    11.5,
+    0.0,
+    51.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0009_cmrm05s_2_0",
+    "0001_custom-waveplate-double-05-m1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_02",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

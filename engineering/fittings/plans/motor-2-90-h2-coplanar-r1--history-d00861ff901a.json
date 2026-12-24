@@ -1,0 +1,1182 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "motor-2-90-h2-coplanar-r1--history-d00861ff901a",
+ "assembly_sha256": "e98789cf0aa861ed0fe46d9bd568987869a89fbd8760c0ef5a7bb25de557ec01",
+ "bom": {
+  "hardware-h2-r3-m2x10--history-421cacc16a93": 4,
+  "hardware-iso4762-m3x8--history-853a3d4b164d": 2,
+  "hardware-h2-r3-m4x20--history-597cdbd4361c": 1,
+  "hardware-h2-r3-m4-washer--history-7a162c26ddc0": 1,
+  "v7-source-m4-nut--history-7c2e89ce38d9": 1
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-h2-r3-m2x10--history-421cacc16a93",
+   "base": [
+    -16.249999999999993,
+    -38.37928144889344,
+    121.28567139
+   ],
+   "axis": [
+    2.0679515313825696e-25,
+    2.1522230195045857e-20,
+    -1.0
+   ],
+   "hosts": [
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+    "0021_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 21 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-h2-r3-m2x10--history-421cacc16a93_01",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-h2-r3-m2x10--history-421cacc16a93",
+   "base": [
+    -16.499999999999993,
+    -62.82928144889623,
+    121.28567139
+   ],
+   "axis": [
+    2.0679515313825696e-25,
+    2.1522230195045857e-20,
+    -1.0
+   ],
+   "hosts": [
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+    "0021_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 21 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-h2-r3-m2x10--history-421cacc16a93_02",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-h2-r3-m2x10--history-421cacc16a93",
+   "base": [
+    16.250000000000014,
+    -38.37928144889344,
+    121.28567139
+   ],
+   "axis": [
+    2.0679515313825696e-25,
+    2.1522230195045857e-20,
+    -1.0
+   ],
+   "hosts": [
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+    "0022_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 22 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-h2-r3-m2x10--history-421cacc16a93_03",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-h2-r3-m2x10--history-421cacc16a93",
+   "base": [
+    16.500000000000014,
+    -62.82928144889623,
+    121.28567139
+   ],
+   "axis": [
+    2.0679515313825696e-25,
+    2.1522230195045857e-20,
+    -1.0
+   ],
+   "hosts": [
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+    "0022_review_hiwonder-hx-30hm_2"
+   ],
+   "note": "HX1 22 M2. Rear through-hole retention unconfirmed.",
+   "label": "HW_hardware-h2-r3-m2x10--history-421cacc16a93_04",
+   "basis": "directory",
+   "category": "drive"
+  },
+  {
+   "id": "hardware-h2-r3-m4x20--history-597cdbd4361c",
+   "base": [
+    48.600000002823805,
+    -26.873759009137444,
+    62.500000002010914
+   ],
+   "axis": [
+    -1.0,
+    6.999999999790012e-11,
+    -2.999838630864328e-11
+   ],
+   "hosts": [
+    "0025_custom-motor-h2d2-s-r3--history-2e788ac1dc6b_1_0",
+    "0004_new-r3-vendor-mt-am2s5--history-80822311eda5_1_4"
+   ],
+   "note": "镜架内沉孔向外穿过侧板长槽，外侧垫圈与螺母夹紧。",
+   "label": "HW_hardware-h2-r3-m4x20--history-597cdbd4361c_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-h2-r3-m4-washer--history-7a162c26ddc0",
+   "base": [
+    40.60000000034271,
+    -26.873759008577444,
+    62.50000000177093
+   ],
+   "axis": [
+    1.0,
+    -6.999999999790012e-11,
+    2.999838630864328e-11
+   ],
+   "hosts": [
+    "0025_custom-motor-h2d2-s-r3--history-2e788ac1dc6b_1_0",
+    "0004_new-r3-vendor-mt-am2s5--history-80822311eda5_1_4"
+   ],
+   "note": "垫圈与螺杆同轴，按侧板实测外平面和垫圈外缘确定初始接触位置。",
+   "label": "HW_hardware-h2-r3-m4-washer--history-7a162c26ddc0_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "v7-source-m4-nut--history-7c2e89ce38d9",
+   "base": [
+    41.40000000034271,
+    -26.873759008633446,
+    62.50000000179492
+   ],
+   "axis": [
+    1.0,
+    -6.999999999790012e-11,
+    2.999838630864328e-11
+   ],
+   "hosts": [
+    "0025_custom-motor-h2d2-s-r3--history-2e788ac1dc6b_1_0",
+    "0004_new-r3-vendor-mt-am2s5--history-80822311eda5_1_4"
+   ],
+   "note": "螺母与螺杆同轴并贴合垫圈外侧，六角扳手空间待核。",
+   "label": "HW_v7-source-m4-nut--history-7c2e89ce38d9_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8--history-853a3d4b164d",
+   "base": [
+    38.1,
+    -60.57375901,
+    105.28567129
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0025_custom-motor-h2d2-s-r3--history-2e788ac1dc6b_1_0",
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 6.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8--history-853a3d4b164d_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8--history-853a3d4b164d",
+   "base": [
+    38.1,
+    -53.57375901,
+    105.28567129
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0025_custom-motor-h2d2-s-r3--history-2e788ac1dc6b_1_0",
+    "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，沉孔肩至旋入端 8 mm，名义旋入 6.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8--history-853a3d4b164d_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {
+  "0021_review_hiwonder-hx-30hm_0": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_1": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_2": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_3": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_4": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_5": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_6": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_7": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_8": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_9": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_10": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_11": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_12": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0021_review_hiwonder-hx-30hm_13": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6432189770275727e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817163089,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591953645
+   ]
+  },
+  "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0": {
+   "kind": "design",
+   "id": "custom-motor-h2d2-l-r2--history-bd9876e78be4",
+   "original": "1b6c45eade5707698ce0ee76ec550abc8d10634f599193d3c76d16beffe7b09e",
+   "matrix": [
+    1.0,
+    9.939e-08,
+    0.0,
+    -28.50000038526,
+    -9.939e-08,
+    1.0,
+    0.0,
+    -32.07375892207,
+    -0.0,
+    -0.0,
+    1.0,
+    51.78567119011
+   ],
+   "sha256": "31178af477e8a1099398033f43fc9ff02b9d36e358537630346404d27cfeedee",
+   "volume_mm3": 275.15289251317984
+  },
+  "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0": {
+   "kind": "design",
+   "id": "custom-motor-h2d2-b-r3--history-50b6a3fb03a3",
+   "original": "099c77085915ca158084abb22ebbfda18203f398608075d0111005cfc959103c",
+   "matrix": [
+    1.0,
+    -0.0,
+    0.0,
+    -19.00000010025,
+    0.0,
+    1.0,
+    0.0,
+    -65.07375911025,
+    -0.0,
+    -0.0,
+    1.0,
+    111.28567129
+   ],
+   "sha256": "b2336cc54a8b9817eaacc8a31b0bbc82eff6c70137e829e88cda13d9a351b192",
+   "volume_mm3": 6866.365459660021
+  },
+  "0022_review_hiwonder-hx-30hm_0": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_1": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_2": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_3": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_4": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_5": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_6": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_7": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_8": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_9": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_10": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_11": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_12": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0022_review_hiwonder-hx-30hm_13": {
+   "kind": "move",
+   "matrix": [
+    1.0,
+    1.8064727914376196e-22,
+    -2.331921404649674e-14,
+    2.6219026949547697e-12,
+    -7.66519286076496e-18,
+    0.9999999459727054,
+    -0.00032871657448178474,
+    0.03674417817160247,
+    2.3319212786692593e-14,
+    0.00032871657448178484,
+    0.9999999459727054,
+    2.830069591952423
+   ]
+  },
+  "0023_motor-adapter-m3--history-d4191b3691c5_1_0": {
+   "kind": "design",
+   "id": "motor-adapter-m3--history-d4191b3691c5",
+   "original": "87960d0af1526a2b8210c56b2f5d030200d03dd233a805bce82bcf2fc0bbaf64",
+   "matrix": [
+    0.30614055771,
+    -6.1e-10,
+    0.95198632287,
+    26.50000000281,
+    -0.95198632287,
+    -5.1e-10,
+    0.30614055771,
+    -30.0737590059,
+    3e-10,
+    -1.0,
+    -7.4e-10,
+    111.78567129001
+   ],
+   "sha256": "87637ab44d894be5cfc3ad0cc35423033146b7c490c8216383fbfe129f8036ed",
+   "volume_mm3": 95.22427291333369
+  }
+ },
+ "steps": {
+  "drive": {
+   "revision": "HX1",
+   "motors": {
+    "21": {
+     "scope": "candidate_only",
+     "status": "review",
+     "slots": [
+      {
+       "old_xy_mm": [
+        7.5,
+        10.0
+       ],
+       "new_xy_mm": [
+        8.305522438893433,
+        10.25
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 3.2434253965590703,
+       "slot_angle_deg": 17.24212620504046,
+       "slot_axis_world": [
+        0.29641032985244115,
+        -0.9550606872637816,
+        -1.4294815582185836e-20
+       ],
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
+       "edge_web_mm": 1.3000000002500116,
+       "previous_slot_web_mm": 1.3000000002500116,
+       "rebuilt_rim": false,
+       "head_seat_area_mm2": 4.961715977387713,
+       "head_diameter_mm": 3.8,
+       "cover_relief_mm": null,
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+       "old_bore_diameter_mm": 2.2,
+       "cover_bore_mm": 1.6,
+       "fastening": "unverified_M2_pilot",
+       "screw": "hardware-h2-r3-m2x10--history-421cacc16a93",
+       "projection_mm": 5.0
+      },
+      {
+       "old_xy_mm": [
+        32.5,
+        10.0
+       ],
+       "new_xy_mm": [
+        32.755522438896236,
+        10.0
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 2.6555224388962357,
+       "slot_angle_deg": 0.0,
+       "slot_axis_world": [
+        -8.470329472543003e-22,
+        -0.9999999999999999,
+        -1.497264076164426e-20
+       ],
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
+       "edge_web_mm": 1.0444775613537474,
+       "previous_slot_web_mm": 1.0444775613537474,
+       "rebuilt_rim": false,
+       "head_seat_area_mm2": 6.204002204938885,
+       "head_diameter_mm": 3.8,
+       "cover_relief_mm": null,
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+       "old_bore_diameter_mm": 2.2,
+       "cover_bore_mm": 2.2,
+       "fastening": "unverified_clearance_hole",
+       "screw": "hardware-h2-r3-m2x10--history-421cacc16a93",
+       "projection_mm": 5.0
+      }
+     ],
+     "rod": "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0",
+     "drive": {
+      "previous_length_mm": 64.00000020480303,
+      "length_mm": 66.82017801423513,
+      "axial_extent_mm": 66.82040840088206,
+      "m3_projection_mm": 4.0,
+      "hex_tip_z_mm": -60.00000020480304,
+      "hex_endpoint_change_mm": 0.0,
+      "shoulder_to_shoulder_extension_mm": 2.8201778094320957,
+      "collar_diameter_mm": 4.0,
+      "collar_length_mm": 3.8201778094320957,
+      "m3_axis_tilt_deg": 0.01883407273392796,
+      "hex_clocking_changed": false
+     },
+     "mount_z_mm": 4.5,
+     "legacy_local_to_world": [
+      -8.470329472543003e-22,
+      1.0000000000000002,
+      -2.0679515313825692e-25,
+      -26.499999999999993,
+      -0.9999999999999999,
+      4.235164736271502e-22,
+      -2.1522230195045854e-20,
+      -30.073759010000003,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      111.78567139
+     ],
+     "supplier_to_world": [
+      -2.680435814404646e-25,
+      0.9999999999970962,
+      -2.409991921928026e-06,
+      -90.47218333858571,
+      0.0,
+      2.409991921928026e-06,
+      0.999999999997096,
+      -136.47744799593474,
+      1.0,
+      1.675040740419881e-23,
+      5.421010862427522e-20,
+      -163.464320480767
+     ],
+     "contacts": [
+      {
+       "volumes_mm3": [
+        3.542012291347818,
+        3.5420123447278384
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "thread_radius_mm": 1.5,
+       "thread_projection_mm": 4.0,
+       "basis": "identical_m3_profile_in_output_frame",
+       "shaft_bounds_mm": [
+        -8.89835048621804,
+        -8.886426469229532,
+        -1.5446280829387378e-06,
+        8.898350486260105,
+        8.89986064810609,
+        17.10000010014868
+       ],
+       "first": "0021_review_hiwonder-hx-30hm_3",
+       "second": "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.6516133073002992,
+       "first": "0021_review_hiwonder-hx-30hm_2",
+       "second": "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.7404671430534633e-14,
+       "first": "0021_review_hiwonder-hx-30hm_2",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 5.550915376399207,
+       "first": "0021_review_hiwonder-hx-30hm_3",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      },
+      {
+       "outside_thread_mm3": 0.0,
+       "blocked": false,
+       "distance_lower_bound_mm": 5.852349776237717,
+       "basis": "separated_bounds",
+       "first": "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      }
+     ],
+     "changed": [
+      "0021_review_hiwonder-hx-30hm_0",
+      "0021_review_hiwonder-hx-30hm_1",
+      "0021_review_hiwonder-hx-30hm_10",
+      "0021_review_hiwonder-hx-30hm_11",
+      "0021_review_hiwonder-hx-30hm_12",
+      "0021_review_hiwonder-hx-30hm_13",
+      "0021_review_hiwonder-hx-30hm_2",
+      "0021_review_hiwonder-hx-30hm_3",
+      "0021_review_hiwonder-hx-30hm_4",
+      "0021_review_hiwonder-hx-30hm_5",
+      "0021_review_hiwonder-hx-30hm_6",
+      "0021_review_hiwonder-hx-30hm_7",
+      "0021_review_hiwonder-hx-30hm_8",
+      "0021_review_hiwonder-hx-30hm_9",
+      "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+      "0026_custom-motor-h2d2-l-r2--history-bd9876e78be4_1_0"
+     ]
+    },
+    "22": {
+     "scope": "candidate_only",
+     "status": "review",
+     "slots": [
+      {
+       "old_xy_mm": [
+        7.5,
+        -10.0
+       ],
+       "new_xy_mm": [
+        8.305522438893433,
+        -10.25
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 3.2434253965590703,
+       "slot_angle_deg": -17.24212620504046,
+       "slot_axis_world": [
+        -0.29641032985244115,
+        -0.9550606872637816,
+        -1.430474556975352e-20
+       ],
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
+       "edge_web_mm": 1.2999999997499814,
+       "previous_slot_web_mm": 1.2999999997499814,
+       "rebuilt_rim": false,
+       "head_seat_area_mm2": 4.961715977387715,
+       "head_diameter_mm": 3.8,
+       "cover_relief_mm": null,
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+       "old_bore_diameter_mm": 2.2,
+       "cover_bore_mm": 1.6,
+       "fastening": "unverified_M2_pilot",
+       "screw": "hardware-h2-r3-m2x10--history-421cacc16a93",
+       "projection_mm": 5.0
+      },
+      {
+       "old_xy_mm": [
+        32.5,
+        -10.0
+       ],
+       "new_xy_mm": [
+        32.755522438896236,
+        -10.0
+       ],
+       "slot_width_mm": 2.4,
+       "slot_length_mm": 2.6555224388962357,
+       "slot_angle_deg": 0.0,
+       "slot_axis_world": [
+        -8.470329472543003e-22,
+        -0.9999999999999999,
+        -1.497264076164426e-20
+       ],
+       "local_seat_z_mm": -0.5,
+       "clamp_mm": 5.0,
+       "edge_web_mm": 1.0444775613537332,
+       "previous_slot_web_mm": 1.0444775613537332,
+       "rebuilt_rim": false,
+       "head_seat_area_mm2": 6.204002204938885,
+       "head_diameter_mm": 3.8,
+       "cover_relief_mm": [
+        8.5,
+        -12.6,
+        25.0,
+        1.1,
+        0.1
+       ],
+       "tangency_plane_mm": 4.5,
+       "old_passage_top_mm": 4.5,
+       "part": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0",
+       "old_bore_diameter_mm": 2.2,
+       "cover_bore_mm": 2.2,
+       "fastening": "unverified_clearance_hole",
+       "screw": "hardware-h2-r3-m2x10--history-421cacc16a93",
+       "projection_mm": 5.0
+      }
+     ],
+     "rod": "0023_motor-adapter-m3--history-d4191b3691c5_1_0",
+     "drive": {
+      "previous_length_mm": 11.000000100806673,
+      "length_mm": 13.820177910238769,
+      "axial_extent_mm": 13.820408296885692,
+      "m3_projection_mm": 4.0,
+      "hex_tip_z_mm": -7.000000100806674,
+      "hex_endpoint_change_mm": 0.0,
+      "shoulder_to_shoulder_extension_mm": 2.8201778094320957,
+      "collar_diameter_mm": 4.0,
+      "collar_length_mm": 3.8201778094320957,
+      "m3_axis_tilt_deg": 0.01883407273392796,
+      "hex_clocking_changed": false
+     },
+     "mount_z_mm": 4.5,
+     "legacy_local_to_world": [
+      -8.470329472543003e-22,
+      1.0000000000000002,
+      -2.0679515313825692e-25,
+      26.500000000000014,
+      -0.9999999999999999,
+      4.235164736271502e-22,
+      -2.1522230195045854e-20,
+      -30.073759010000003,
+      -1.497264076164426e-20,
+      1.675040740419881e-23,
+      0.9999999999999999,
+      111.78567139
+     ],
+     "supplier_to_world": [
+      -2.680435814404646e-25,
+      0.9999999999970962,
+      -2.409991921928026e-06,
+      -37.4721833385857,
+      0.0,
+      2.409991921928026e-06,
+      0.999999999997096,
+      -136.47744799593474,
+      1.0,
+      1.675040740419881e-23,
+      5.421010862427522e-20,
+      -163.464320480767
+     ],
+     "contacts": [
+      {
+       "volumes_mm3": [
+        3.542012291347818,
+        3.5420123447278384
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "thread_radius_mm": 1.5,
+       "thread_projection_mm": 4.0,
+       "basis": "identical_m3_profile_in_output_frame",
+       "shaft_bounds_mm": [
+        -8.89835048621804,
+        -8.886426469229532,
+        -1.5446280829387378e-06,
+        8.898350486260105,
+        8.89986064810609,
+        17.10000010014868
+       ],
+       "first": "0022_review_hiwonder-hx-30hm_3",
+       "second": "0023_motor-adapter-m3--history-d4191b3691c5_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.6516133073002992,
+       "first": "0022_review_hiwonder-hx-30hm_2",
+       "second": "0023_motor-adapter-m3--history-d4191b3691c5_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 1.5888218580782548e-14,
+       "first": "0022_review_hiwonder-hx-30hm_2",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      },
+      {
+       "volumes_mm3": [
+        0,
+        0
+       ],
+       "outside_thread_mm3": 0,
+       "order_sensitive": false,
+       "blocked": false,
+       "distance_mm": 5.539740060693603,
+       "first": "0022_review_hiwonder-hx-30hm_3",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      },
+      {
+       "outside_thread_mm3": 0.0,
+       "blocked": false,
+       "distance_lower_bound_mm": 1.999999803834442,
+       "basis": "separated_bounds",
+       "first": "0023_motor-adapter-m3--history-d4191b3691c5_1_0",
+       "second": "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+      }
+     ],
+     "changed": [
+      "0022_review_hiwonder-hx-30hm_0",
+      "0022_review_hiwonder-hx-30hm_1",
+      "0022_review_hiwonder-hx-30hm_10",
+      "0022_review_hiwonder-hx-30hm_11",
+      "0022_review_hiwonder-hx-30hm_12",
+      "0022_review_hiwonder-hx-30hm_13",
+      "0022_review_hiwonder-hx-30hm_2",
+      "0022_review_hiwonder-hx-30hm_3",
+      "0022_review_hiwonder-hx-30hm_4",
+      "0022_review_hiwonder-hx-30hm_5",
+      "0022_review_hiwonder-hx-30hm_6",
+      "0022_review_hiwonder-hx-30hm_7",
+      "0022_review_hiwonder-hx-30hm_8",
+      "0022_review_hiwonder-hx-30hm_9",
+      "0023_motor-adapter-m3--history-d4191b3691c5_1_0",
+      "0024_custom-motor-h2d2-b-r3--history-50b6a3fb03a3_1_0"
+     ]
+    }
+   },
+   "manufacturing_released": false,
+   "placement_allowed": false,
+   "retention": "unknown",
+   "status": "review"
+  },
+  "post": {
+   "posts": 1,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

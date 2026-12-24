@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "fiber-coupling-double-waveplate-m1",
+ "assembly_sha256": "9e48f277ea622f326318fe033b92a0247b604b395c4765b9cfa314460ff1bde9",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

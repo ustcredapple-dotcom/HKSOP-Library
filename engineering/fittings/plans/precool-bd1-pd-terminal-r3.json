@@ -1,0 +1,157 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "precool-bd1-pd-terminal-r3",
+ "assembly_sha256": "d8e1dc25aa25114f64a057dad2413b55f5cbf93e34fd87c86b91a6f0e3a8f248",
+ "bom": {
+  "new-hardware-1d23c1ca342d": 2,
+  "metric-m1-post-m4x16": 1,
+  "new-hardware-f0579b934c7c": 1,
+  "metric-m1-post-pin-d2x8": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    -8.5,
+    0.0,
+    19.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 6 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    0.0,
+    0.0,
+    19.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 6 mm，名义旋入 6 mm。",
+   "label": "HW_new-hardware-1d23c1ca342d_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    -31.19400795,
+    0.0,
+    45.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0002_opm-12.5bs_1_0",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 3.10 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    54.018,
+    0.0,
+    39.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0127_new-pd-vendor-1_1_64",
+    "0001_custom-bdp-a1-r4_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.4544 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 3.14 mm。底孔不证明牙型及有效牙深。H3 采用 M4×10 候选，PD 有效牙深未实测。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 4,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

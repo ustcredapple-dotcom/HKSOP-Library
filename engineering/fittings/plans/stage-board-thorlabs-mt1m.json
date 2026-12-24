@@ -1,0 +1,155 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "stage-board-thorlabs-mt1m",
+ "assembly_sha256": "a3a945b8fc89e87df827ed0fee44d54a4c6e6f5b5285dc915fb267d0b303fab9",
+ "bom": {
+  "hardware-iso4762-m6x12": 2,
+  "hardware-iso4762-m6x16": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    12.5,
+    12.5,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-mt1m-purchased-stage_1_0",
+    "0064_MT1-T_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 5.27 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    12.5,
+    -12.5,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-mt1m-purchased-stage_1_0",
+    "0064_MT1-T_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 5.27 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m6x16_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -12.5,
+    12.5,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-mt1m-purchased-stage_1_0",
+    "0064_MT1-T_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 5.27 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m6x16_03",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -12.5,
+    -12.5,
+    15.3
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_thorlabs-mt1m-purchased-stage_1_0",
+    "0064_MT1-T_1_0"
+   ],
+   "note": "Ø6.4 通孔与 Ø5 底孔同轴，沉孔肩至旋入端 16 mm，名义旋入 5.27 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m6x16_04",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    0.0,
+    -5.142
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-mt1m-purchased-stage_1_1"
+   ],
+   "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    0.0,
+    -5.142
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_thorlabs-mt1m-purchased-stage_1_1"
+   ],
+   "note": "MT1/M 原厂底孔间距 25，头下承压面高 6.858，伸出 5.142 mm。先锁裸台，母板有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m6x12": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

@@ -1,6 +1,6 @@
 {
   "format": "HKSOP-Library/1",
-  "revision": "public-1.8.0",
+  "revision": "public-1.9.0",
   "records": [
     {
       "id": "32-XYZ-B_R2_T10_REVIEW",
@@ -46957,7 +46957,12 @@
       },
       "status": "reference",
       "physics": {},
-      "interfaces": {},
+      "interfaces": {
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 4,
+          "hx1-motor-m2x12": 4
+        }
+      },
       "geometry": {
         "baseBoundsMm": {
           "xMin": -150.0,
@@ -47109,6 +47114,14 @@
         {
           "id": "mft",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 4
+        },
+        {
+          "id": "hx1-motor-m2x12",
+          "quantity": 4
         }
       ],
       "assets": [
@@ -47120,7 +47133,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -48229,7 +48243,7 @@
           "quantity": 4
         },
         {
-          "id": "new-hardware-2675b0c6a8c3",
+          "id": "mop50-end-m3x8",
           "quantity": 8
         },
         {
@@ -48254,7 +48268,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "MOP-50 两端各随附一件 M3 紧定螺钉。8 颗随杆供应，不能重复采购旧清单的 M3×8 圆柱头螺钉。"
       ],
       "manufacturing_released": false
     },
@@ -48474,7 +48489,7 @@
           "quantity": 4
         },
         {
-          "id": "new-hardware-2675b0c6a8c3",
+          "id": "mop50-end-m3x8",
           "quantity": 8
         },
         {
@@ -48527,7 +48542,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "MOP-50 两端各随附一件 M3 紧定螺钉。8 颗随杆供应，不能重复采购旧清单的 M3×8 圆柱头螺钉。"
       ],
       "manufacturing_released": false
     },
@@ -48635,7 +48651,7 @@
           "quantity": 4
         },
         {
-          "id": "new-hardware-2675b0c6a8c3",
+          "id": "mop50-end-m3x8",
           "quantity": 8
         },
         {
@@ -48680,7 +48696,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "MOP-50 两端各随附一件 M3 紧定螺钉。8 颗随杆供应，不能重复采购旧清单的 M3×8 圆柱头螺钉。"
       ],
       "manufacturing_released": false
     },
@@ -48792,7 +48809,7 @@
           "quantity": 4
         },
         {
-          "id": "new-hardware-2675b0c6a8c3",
+          "id": "mop50-end-m3x8",
           "quantity": 8
         },
         {
@@ -48818,7 +48835,8 @@
       ],
       "limitations": [
         "本版为 CS30-XY1D 与 MFT。镜片、尾纤和光学面待核，底部螺钉按板厚选用。",
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "MOP-50 两端各随附一件 M3 紧定螺钉。8 颗随杆供应，不能重复采购旧清单的 M3×8 圆柱头螺钉。"
       ],
       "manufacturing_released": false
     },
@@ -54273,7 +54291,11 @@
         ],
         "opticalBackfaceBlocking": true,
         "opticalFrontNormalDeg": -45.0,
-        "opticalSurfaceAngleDeg": 45
+        "opticalSurfaceAngleDeg": 45,
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 2,
+          "hx1-motor-m2x12": 2
+        }
       },
       "geometry": {
         "baseBoundsMm": {
@@ -54342,6 +54364,14 @@
         {
           "id": "motor-adapter-28",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 2
+        },
+        {
+          "id": "hx1-motor-m2x12",
+          "quantity": 2
         }
       ],
       "assets": [
@@ -54353,7 +54383,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -54530,7 +54561,10 @@
         ],
         "opticalBackfaceBlocking": true,
         "opticalFrontNormalDeg": -45,
-        "opticalSurfaceAngleDeg": 45.0
+        "opticalSurfaceAngleDeg": 45.0,
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 4
+        }
       },
       "geometry": {
         "baseBoundsMm": {
@@ -54603,6 +54637,10 @@
         {
           "id": "custom-motor-ms2-s-r2",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 4
         }
       ],
       "assets": [
@@ -54617,7 +54655,8 @@
         "原ID保持。旧bracket/custom-10仅留库及历史，不计入当前BOM。单M4竖槽靠摩擦锁紧，未验证带电行程、舵机标定、载荷、抗滑移或加工放行。 B6 R1：万能柱底座6 mm，原标称总高和光学基准保持；当前完整STEP已实际换柱，未实物试装。 MS2-A采用R3-THRU，两孔改贯通螺纹，底部不再开方槽。原6颗DIN7991 M3×10不变；J1/J2名义旋入5.1 mm。 云端已冻结并完成静态复核，严格几何比较仍有差异，仅供装配参考；加工以本库原审核 STEP 和图纸为准。 已检查整组移动与撤销恢复，内部运动未验。",
         "仅供旧图追溯。新设计采用 uma1-r10-mt-am1s5-h2-45，需重核光面、落孔与包络，不作原位替换。",
         "保留历史版。按新姿态和接口重新复核。",
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -54830,7 +54869,10 @@
         ],
         "opticalBackfaceBlocking": true,
         "opticalFrontNormalDeg": 90,
-        "opticalSurfaceAngleDeg": 0.0
+        "opticalSurfaceAngleDeg": 0.0,
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 4
+        }
       },
       "geometry": {
         "baseBoundsMm": {
@@ -54903,6 +54945,10 @@
         {
           "id": "custom-motor-ms2-s-r2",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 4
         }
       ],
       "assets": [
@@ -54915,7 +54961,8 @@
       ],
       "limitations": [
         "保留历史版。按新姿态和接口重新复核。",
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -55286,7 +55333,10 @@
         ],
         "opticalBackfaceBlocking": true,
         "opticalFrontNormalDeg": 135,
-        "opticalSurfaceAngleDeg": 45.0
+        "opticalSurfaceAngleDeg": 45.0,
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 4
+        }
       },
       "geometry": {
         "baseBoundsMm": {
@@ -55359,6 +55409,10 @@
         {
           "id": "custom-motor-m2s-s-r2",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 4
         }
       ],
       "assets": [
@@ -55371,7 +55425,8 @@
       ],
       "limitations": [
         "保留历史版。按新姿态和接口重新复核。",
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -55690,7 +55745,10 @@
         ],
         "opticalBackfaceBlocking": true,
         "opticalFrontNormalDeg": 90,
-        "opticalSurfaceAngleDeg": 0.0
+        "opticalSurfaceAngleDeg": 0.0,
+        "hx1_added_for_trial": {
+          "hardware-h2-r3-m2x10": 4
+        }
       },
       "geometry": {
         "baseBoundsMm": {
@@ -55763,6 +55821,10 @@
         {
           "id": "custom-motor-m2s-s-r2",
           "quantity": 1
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 4
         }
       ],
       "assets": [
@@ -55775,7 +55837,8 @@
       ],
       "limitations": [
         "保留历史版。按新姿态和接口重新复核。",
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -62680,7 +62743,12 @@
       },
       "status": "reference",
       "physics": {},
-      "interfaces": {},
+      "interfaces": {
+        "hx1_added_for_trial": {
+          "hx1-motor-m2x12": 12,
+          "hardware-h2-r3-m2x10": 12
+        }
+      },
       "geometry": {
         "baseBoundsMm": {
           "xMin": -112.5,
@@ -62808,6 +62876,14 @@
         {
           "id": "mt-flf1s",
           "quantity": 1
+        },
+        {
+          "id": "hx1-motor-m2x12",
+          "quantity": 12
+        },
+        {
+          "id": "hardware-h2-r3-m2x10",
+          "quantity": 12
         }
       ],
       "assets": [
@@ -62819,7 +62895,8 @@
         }
       ],
       "limitations": [
-        "仅含自建占位模型，不能据此判断配合、遮挡或运动。"
+        "仅含自建占位模型，不能据此判断配合、遮挡或运动。",
+        "HX1 根据实有孔列补入试配 M2。原清单未单列，长度和固定方式须用实物复核。"
       ],
       "manufacturing_released": false
     },
@@ -89400,6 +89477,72 @@
       "limitations": [
         "按该版孔表及尺寸复核边界、进刀面和孔型。板面实测与生产验收待做。",
         "未附对应板件 STEP。"
+      ],
+      "manufacturing_released": false
+    },
+    {
+      "id": "mop50-end-m3x8",
+      "type": "part",
+      "kind": "supplied_fastener",
+      "model": "M3×0.5×8",
+      "brand": "LBTEK",
+      "name": "MOP-50 随附端部紧定螺钉",
+      "revision": "REV C",
+      "source": {
+        "id": "mop-50",
+        "supplier": {
+          "kind": "product",
+          "url": "https://en.lbtek.com/product/118#MOP-50",
+          "drawing_url": "https://images.lbtek.com/mall/product/MOP-50-Folm4vMUn9ipKcv5G8aJ1V_sVahY.PDF",
+          "evidence": "厂家 MOP-50 图纸和 STEP 的两个安装端件"
+        }
+      },
+      "status": "reference",
+      "physics": {},
+      "interfaces": {
+        "pitch_mm": 0.5,
+        "length_mm": 8
+      },
+      "geometry": {
+        "parent": "mop-50",
+        "solid_indices": [
+          1,
+          2
+        ]
+      },
+      "manufacturing": {},
+      "bom": [],
+      "assets": [],
+      "limitations": [
+        "随杆供应，不单独采购。请核实端部牙深。"
+      ],
+      "manufacturing_released": false
+    },
+    {
+      "id": "hx1-motor-m2x12",
+      "type": "part",
+      "name": "HX1 · 7 mm 夹持面试装 M2×12",
+      "model": "M2×12",
+      "kind": "standard",
+      "brand": "Unknown",
+      "revision": "HX1",
+      "source": {
+        "id": "hx1-motor-m2x12",
+        "supplier": {
+          "evidence": "M2 电机螺钉采购候选。实际头型、头高和长度待核，不等同已确认配件。",
+          "kind": "family",
+          "url": "https://www.bossard.com/global-en/eshop/screws-and-bolts-with-internal-drive/hex-socket-head-cap-screws-fully-threaded/p/3/"
+        }
+      },
+      "status": "reference",
+      "physics": {},
+      "interfaces": {},
+      "geometry": {},
+      "manufacturing": {},
+      "bom": [],
+      "assets": [],
+      "limitations": [
+        "头型及有效牙深待核。按 5 mm 名义伸入量复核，未核实固定强度。"
       ],
       "manufacturing_released": false
     }

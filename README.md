@@ -1,5 +1,7 @@
 # HKSOP Library
 
+[HX-30HM 短腰槽和驱动杆](engineering/fittings/README.md) · [改件 STEP](engineering/fittings/parts.md) · [五金覆盖](engineering/fittings/hardware.md)
+
 [按装配关系重建 302 套 STEP](engineering/assemblies/README.md) · [厂家和零件来源](engineering/assemblies/sources.json)
 
 **[工程资料与按光路导出](engineering/README.md)** · [自制件 STEP 和图纸](engineering/parts.md) · [商购件](engineering/buy.md) · [套件和数量](engineering/kits.md) · [物镜](engineering/objectives.md) · [缺项](engineering/gaps.md)

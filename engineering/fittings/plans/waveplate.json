@@ -1,0 +1,13 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "waveplate",
+ "assembly_sha256": "0b11eb51dccc22d296f376bf5208259876778daa9307dd0080bcf49909aed4f6",
+ "bom": {},
+ "existing": {},
+ "added": [],
+ "changes": {},
+ "steps": {},
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

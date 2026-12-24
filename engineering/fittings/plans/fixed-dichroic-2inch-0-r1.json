@@ -1,0 +1,157 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "fixed-dichroic-2inch-0-r1",
+ "assembly_sha256": "f0056858f19928706f6b5618c8f444e90f2b334ac1da5458010fa05b9b6152e9",
+ "bom": {
+  "metric-m1-post-m4x12": 1,
+  "new-hardware-f0579b934c7c": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "new-hardware-d56c7b8035c3": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    -5.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-dc2-f-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    0.0,
+    5.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-dc2-f-r1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x12",
+   "base": [
+    -8.5,
+    0.0,
+    8.4
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-dc2-f-r1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 7.9 mm，名义旋入 4.1 mm。",
+   "label": "HW_metric-m1-post-m4x12_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    10.00000001,
+    0.0,
+    18.9
+   ],
+   "axis": [
+    -4e-11,
+    1e-11,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-dc2-f-r1_1_0",
+    "0002_new-r3-vendor-mt-flf2s_1_0"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 5.50 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    10.0,
+    -5.0,
+    20.7
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-dc2-f-r1_1_0",
+    "0002_new-r3-vendor-mt-flf2s_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.70 / 2.30 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    10.0,
+    5.0,
+    20.7
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-dc2-f-r1_1_0",
+    "0002_new-r3-vendor-mt-flf2s_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.70 / 2.30 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

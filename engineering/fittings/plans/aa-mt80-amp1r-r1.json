@@ -1,0 +1,408 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "aa-mt80-amp1r-r1",
+ "assembly_sha256": "ba898601920d172e8db2e18f17ad7311ec4408aa5ad996f26d60b2e79a377a7d",
+ "bom": {
+  "new-r3-hardware-b63ea2222bac": 4,
+  "hardware-iso4762-m2p5x5": 2,
+  "hardware-iso4762-m3x8": 4,
+  "metric-m1-post-m4x16": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "new-hardware-f0579b934c7c": 1,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    0.0,
+    8.5,
+    5.7
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-12p5mm-m1_1_0",
+    "0030_new-aom-adapter-1_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 9.2 mm，名义旋入 6.8 mm。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    18.36370848,
+    -16.95,
+    20.3
+   ],
+   "axis": [
+    -2e-11,
+    3e-11,
+    1.0
+   ],
+   "hosts": [
+    "0030_new-aom-adapter-1_1_0",
+    "0002_amp-1r_1_1"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 5.40 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m2p5x5",
+   "base": [
+    0.0,
+    -11.5,
+    56.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0033_aa-mt80-b30a1-ir_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø2.7 通孔与 Ø2.05 底孔同轴，承压面至旋入端 5 mm，名义旋入 2.00 mm。底孔不证明牙型及有效牙深。计入 0.05 mm 导热界面层，待核压实厚度和散热。",
+   "label": "HW_hardware-iso4762-m2p5x5_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m2p5x5",
+   "base": [
+    0.0,
+    26.5,
+    56.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0033_aa-mt80-b30a1-ir_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø2.7 通孔与 Ø2.05 底孔同轴，承压面至旋入端 5 mm，名义旋入 2.00 mm。底孔不证明牙型及有效牙深。计入 0.05 mm 导热界面层，待核压实厚度和散热。",
+   "label": "HW_hardware-iso4762-m2p5x5_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -15.0,
+    -14.0,
+    46.45
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0031_custom-aa4b-r1_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，承压面至旋入端 8 mm，名义旋入 5.05 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    15.0,
+    -14.0,
+    46.45
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0031_custom-aa4b-r1_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，承压面至旋入端 8 mm，名义旋入 5.05 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    -15.0,
+    28.0,
+    46.45
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0031_custom-aa4b-r1_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，承压面至旋入端 8 mm，名义旋入 5.05 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_03",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "hardware-iso4762-m3x8",
+   "base": [
+    15.0,
+    28.0,
+    46.45
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0031_custom-aa4b-r1_1_0",
+    "0032_custom-aa4s-r1_1_0"
+   ],
+   "note": "Ø3.2 通孔与 Ø2.5 底孔同轴，承压面至旋入端 8 mm，名义旋入 5.05 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_hardware-iso4762-m3x8_04",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    -10.0,
+    -6.95,
+    41.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0013_amp-1r_1_12",
+    "0031_custom-aa4b-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    -10.0,
+    -19.45,
+    41.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0013_amp-1r_1_12",
+    "0031_custom-aa4b-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_02",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    10.0,
+    -19.45,
+    41.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0013_amp-1r_1_12",
+    "0031_custom-aa4b-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_03",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-r3-hardware-b63ea2222bac",
+   "base": [
+    10.0,
+    -6.95,
+    41.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0013_amp-1r_1_12",
+    "0031_custom-aa4b-r1_1_0"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 6 mm，名义旋入 3.60 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-r3-hardware-b63ea2222bac_04",
+   "basis": "head_reference",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 7,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

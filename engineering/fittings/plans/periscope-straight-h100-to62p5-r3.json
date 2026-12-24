@@ -1,0 +1,511 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "periscope-straight-h100-to62p5-r3",
+ "assembly_sha256": "94beea94a2f131ede5de2b6c22895cd14de67729242594d5a006709e4989a85a",
+ "bom": {
+  "periscope-m6x12-screw": 11,
+  "periscope-m4x14-screw": 4,
+  "periscope-d2x8-pin": 4,
+  "new-hardware-d56c7b8035c3": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    12.5,
+    50.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    -12.5,
+    50.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    -12.5,
+    75.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_03",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    12.5,
+    75.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_04",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -42.1,
+    -3.535533906,
+    66.035533906
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -42.1,
+    3.535533906,
+    58.964466094
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    -43.4,
+    6.01040764,
+    68.51040764
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.7 mm，名义旋入 5.3 mm。",
+   "label": "HW_periscope-m4x14-screw_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    -12.5,
+    112.5
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_05",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    12.5,
+    112.5
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_06",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    12.5,
+    87.5
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_07",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -58.6,
+    -12.5,
+    87.5
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_periscope-m6x12-screw_08",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -42.1,
+    3.535533906,
+    96.464466094
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -42.1,
+    -3.535533906,
+    103.535533906
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    -43.4,
+    -6.01040764,
+    93.98959236
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0032_custom-post-metric-12p5mm-m1_2_0",
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.7 mm，名义旋入 5.3 mm。",
+   "label": "HW_periscope-m4x14-screw_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -75.0,
+    0.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_periscope-m6x12-screw_09",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -25.0,
+    -25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_periscope-m6x12-screw_10",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m6x12-screw",
+   "base": [
+    -25.0,
+    25.0,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-straight-25s3-r3_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_periscope-m6x12-screw_11",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    -30.39988682,
+    -14.06203241,
+    48.43704818
+   ],
+   "axis": [
+    0.9999999998644404,
+    -1.237266000005494e-05,
+    1.0864460000048243e-05
+   ],
+   "hosts": [
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0",
+    "0023_mt-am1s5_1_4"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 14 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_periscope-m4x14-screw_03",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "periscope-m4x14-screw",
+   "base": [
+    -30.39988682,
+    14.06203243,
+    114.06295186
+   ],
+   "axis": [
+    0.9999999998644403,
+    1.2372180000054937e-05,
+    -1.0865010000048243e-05
+   ],
+   "hosts": [
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0",
+    "0054_mt-am1s5_2_4"
+   ],
+   "note": "Ø4.3 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 14 mm，名义旋入 5.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_periscope-m4x14-screw_04",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -29.9,
+    -10.52695526,
+    44.90197693
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0",
+    "0023_mt-am1s5_1_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -29.9,
+    -17.59802307,
+    51.97304474
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-periscope-mirror-adapter10c-r3_1_0",
+    "0023_mt-am1s5_1_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -29.9,
+    10.52695526,
+    117.59802307
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0",
+    "0054_mt-am1s5_2_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_03",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -29.9,
+    17.59802307,
+    110.52695526
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0033_custom-periscope-mirror-adapter10c-r3_2_0",
+    "0054_mt-am1s5_2_4"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 4.50 / 1.50 mm，核实销孔配合。",
+   "label": "HW_new-hardware-d56c7b8035c3_04",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 2,
+   "placements": 17,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

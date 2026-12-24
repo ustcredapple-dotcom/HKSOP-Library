@@ -1,0 +1,258 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "uma2-r3-louc2-dl-90",
+ "assembly_sha256": "0c2679a9cf53b7d03462fa84911795ada15f3105e6f33fdc75cbf3c6cbb179f2",
+ "bom": {
+  "new-hardware-1d23c1ca342d": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "new-hardware-d56c7b8035c3": 2,
+  "metric-m1-post-m4x14": 2,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -12.5,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -5.0,
+    0.0,
+    8.5
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    0.0,
+    0.0,
+    6.4
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 7.9 mm，名义旋入 6.1 mm。",
+   "label": "HW_metric-m1-post-m4x14_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x14",
+   "base": [
+    0.0,
+    8.5,
+    6.4
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 7.9 mm，名义旋入 6.1 mm。",
+   "label": "HW_metric-m1-post-m4x14_02",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-1d23c1ca342d",
+   "base": [
+    -7.7028e-10,
+    -21.62620960753944,
+    19.471999999610002
+   ],
+   "axis": [
+    -1e-11,
+    2e-11,
+    -1.0
+   ],
+   "hosts": [
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "镜架沉孔肩距安装面 4.572 mm。板上 Ø3.3 孔，名义旋入 7.428 mm，须复核牙深和原架。",
+   "interface_only": true,
+   "label": "HW_new-hardware-1d23c1ca342d_01",
+   "basis": "head_reference",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    -5.00190000074,
+    -21.626209607399925,
+    22.49999999966002
+   ],
+   "axis": [
+    1e-11,
+    -2e-11,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_01",
+   "basis": "directory",
+   "category": "holder"
+  },
+  {
+   "id": "new-hardware-d56c7b8035c3",
+   "base": [
+    5.00189999926,
+    -21.626209607800075,
+    22.499999999559982
+   ],
+   "axis": [
+    1e-11,
+    -2e-11,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-uma2-r3_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.6 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_new-hardware-d56c7b8035c3_02",
+   "basis": "directory",
+   "category": "holder"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 8,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {
+   "registered": 3,
+   "closed_holder_verified": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

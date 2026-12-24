@@ -1,0 +1,574 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "periscope-fixed-25s4-h62p5-to312p5-r1",
+ "assembly_sha256": "0211e14d0953cb5083d6f6c0b3a75772893065e2e6adf6da0fe8247f864ff20e",
+ "bom": {
+  "hardware-iso4762-m6x12": 12,
+  "hardware-h2-r3-m4x20": 4,
+  "new-hardware-f0579b934c7c": 2,
+  "periscope-d2x8-pin": 4,
+  "dpt3-pin-d2x5": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    12.5,
+    75.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    12.5,
+    50.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    -12.5,
+    50.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    -12.5,
+    75.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -41.5,
+    -3.535533906,
+    58.964466094
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0003_custom-13_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -41.5,
+    3.535533906,
+    66.035533906
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0003_custom-13_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-h2-r3-m4x20",
+   "base": [
+    -43.0,
+    0.0,
+    62.5
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0003_custom-13_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 14.5 mm，名义旋入 5.5 mm。",
+   "label": "HW_hardware-h2-r3-m4x20_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-h2-r3-m4x20",
+   "base": [
+    -43.0,
+    -6.01040764,
+    68.51040764
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0001_custom-post-metric-12p5mm-m1_1_0",
+    "0003_custom-13_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 14.5 mm，名义旋入 5.5 mm。",
+   "label": "HW_hardware-h2-r3-m4x20_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    -12.5,
+    300.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_05",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    -12.5,
+    325.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_06",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    12.5,
+    325.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_07",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -58.0,
+    12.5,
+    300.0
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 8 mm。",
+   "label": "HW_hardware-iso4762-m6x12_08",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -41.5,
+    3.535533906,
+    316.035533906
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0005_custom-13_2_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "periscope-d2x8-pin",
+   "base": [
+    -41.5,
+    -3.535533906,
+    308.964466094
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0005_custom-13_2_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_periscope-d2x8-pin_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-h2-r3-m4x20",
+   "base": [
+    -43.0,
+    0.0,
+    312.5
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0005_custom-13_2_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 14.5 mm，名义旋入 5.5 mm。",
+   "label": "HW_hardware-h2-r3-m4x20_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-h2-r3-m4x20",
+   "base": [
+    -43.0,
+    6.01040764,
+    306.48959236
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0002_custom-post-metric-12p5mm-m1_2_0",
+    "0005_custom-13_2_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 14.5 mm，名义旋入 5.5 mm。",
+   "label": "HW_hardware-h2-r3-m4x20_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -75.0,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_09",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    -12.5,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_10",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -75.0,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_11",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    12.5,
+    -8.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-periscope-25s4-r1_1_0"
+   ],
+   "note": "底面至承压面 4 mm，伸出台面 8 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x12_12",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    -27.00015773,
+    7.778107,
+    54.72141725
+   ],
+   "axis": [
+    0.9999999999529701,
+    1.2201500000036241e-06,
+    9.621390000028576e-06
+   ],
+   "hosts": [
+    "0003_custom-13_1_0",
+    "0004_mt-flf1s_1_0"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 8.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_01",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "new-hardware-f0579b934c7c",
+   "base": [
+    -27.00015729,
+    -7.77810306,
+    320.2785867
+   ],
+   "axis": [
+    0.9999999999519843,
+    -1.307290000002594e-06,
+    -9.711980000019271e-06
+   ],
+   "hosts": [
+    "0005_custom-13_2_0",
+    "0006_mt-flf1s_2_0"
+   ],
+   "note": "Ø4.5 通孔与 Ø3.3 底孔同轴，沉孔肩至旋入端 10 mm，名义旋入 8.00 mm。底孔不证明牙型及有效牙深。",
+   "label": "HW_new-hardware-f0579b934c7c_02",
+   "basis": "head_reference",
+   "category": "joint"
+  },
+  {
+   "id": "dpt3-pin-d2x5",
+   "base": [
+    -22.28936676,
+    4.24264069,
+    51.1862915
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0003_custom-13_1_0",
+    "0004_mt-flf1s_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.29 / 1.71 mm，核实销孔配合。",
+   "label": "HW_dpt3-pin-d2x5_01",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "dpt3-pin-d2x5",
+   "base": [
+    -22.28936676,
+    11.3137085,
+    58.25735931
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "hosts": [
+    "0003_custom-13_1_0",
+    "0004_mt-flf1s_1_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.29 / 1.71 mm，核实销孔配合。",
+   "label": "HW_dpt3-pin-d2x5_02",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "dpt3-pin-d2x5",
+   "base": [
+    -22.29300267,
+    -4.24264069,
+    323.8137085
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0005_custom-13_2_0",
+    "0006_mt-flf1s_2_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.29 / 1.71 mm，核实销孔配合。",
+   "label": "HW_dpt3-pin-d2x5_03",
+   "basis": "directory",
+   "category": "joint"
+  },
+  {
+   "id": "dpt3-pin-d2x5",
+   "base": [
+    -22.29300267,
+    -11.3137085,
+    316.74264069
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "hosts": [
+    "0005_custom-13_2_0",
+    "0006_mt-flf1s_2_0"
+   ],
+   "note": "同轴定位孔 Ø2.01/Ø2.01，名义分配 3.29 / 1.71 mm，核实销孔配合。",
+   "label": "HW_dpt3-pin-d2x5_04",
+   "basis": "directory",
+   "category": "joint"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 2,
+   "placements": 20,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {},
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

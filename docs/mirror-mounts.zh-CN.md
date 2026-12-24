@@ -38,6 +38,8 @@ if items:
 
 ## 一英寸只备两种驱动杆
 
+**查阅本节时请同时核对 [HX1 新尺寸](../engineering/fittings/README.md)**。此表记录旧件，HX1 装配按工位单独选用改件。
+
 [电机与制作记录](mirror-drive.zh-CN.md)列出 Hiwonder HX-30HM 和 BusLinker V3.0 的选型依据、接线、支架打印、驱动杆原图要求和带载待验项。按总线分配控制板，按总装分配两台舵机。
 
 | 轴位 | 每套 | 标准 ID | 名义总长 | 六角段 |

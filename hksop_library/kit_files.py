@@ -141,11 +141,23 @@ def verify(root, folder):
         "Unexpected entries",
     )
     names = {"reproduced": "assembly.step", "review": "review.step", "partial": "partial.step"}
+    revised = {}
+    if "fittings_index" in run:
+        from hksop_library import fittings
+
+        revised, index = fittings.read(root, docs)
+        check(index == run["fittings_index"], "Hardware revision mismatch")
     counts = Counter()
     for key, doc in docs.items():
         sub = folder / key
         check(not sub.is_symlink(), "Linked kit")
         r = _read(sub / "report.json")
+        refs = labels(doc, run["unavailable"])
+        unregistered = doc["unregistered_bom"]
+        if revised:
+            refs = fittings.names(doc, revised[key], refs)
+            actual, unregistered = fittings.summary(doc, revised[key], refs)
+            check(r.get("fittings") == actual, "Changed fittings")
         check(
             run["kits"][key]
             == {k: v for k, v in r.items() if k not in ("bindings", "replacements")},
@@ -160,7 +172,7 @@ def verify(root, folder):
             and r["warnings"] == warnings(doc, sources)
             and r["expected_solids"] == len(doc["targets"])
             and r["free_faces"] == doc["free_faces"]
-            and r["unregistered_bom"] == doc["unregistered_bom"],
+            and r["unregistered_bom"] == unregistered,
             f"Changed assembly {key}",
         )
         status = r["status"]
@@ -173,16 +185,29 @@ def verify(root, folder):
                 "Missing available geometry",
             )
             continue
-        filename = names[status]
+        member = names[status]
+        compressed = run.get("compress_step", False)
+        filename = member + ".zip" if compressed else member
         p = sub / filename
         check(
-            members == {"report.json", filename}
-            and not p.is_symlink()
-            and r["file"] == filename
-            and r["step_sha256"] == digest(p),
-            f"Changed STEP {key}",
+            members == {"report.json", filename} and not p.is_symlink() and r["file"] == filename,
+            f"Invalid STEP entry {key}",
         )
-        refs = labels(doc, run["unavailable"])
+        if compressed:
+            import zipfile
+
+            check(digest(p) == r["archive_sha256"], "Changed ZIP")
+            with zipfile.ZipFile(p) as z:
+                check(
+                    z.namelist() == [member]
+                    and z.getinfo(member).file_size == r["uncompressed_bytes"] <= 1024**3,
+                    "Unexpected STEP archive",
+                )
+                with z.open(member) as stream:
+                    actual = hashlib.file_digest(stream, "sha256").hexdigest()
+        else:
+            actual = digest(p)
+        check(actual == r["step_sha256"], f"Changed STEP {key}")
         check(r["bindings"] == refs and len(refs) == r["readback_solids"], "Invalid bindings")
         missing = set(range(len(doc["targets"]))) - set(refs.values())
         check(
@@ -192,7 +217,13 @@ def verify(root, folder):
         )
         if r["unavailable"] or r["unmapped"] or doc["free_faces"]:
             expected = "partial"
-        elif r["replacements"] or r["warnings"] or r["deviations"] or r["invalid"]:
+        elif (
+            r.get("fittings", {}).get("issues")
+            or r["replacements"]
+            or r["warnings"]
+            or r["deviations"]
+            or r["invalid"]
+        ):
             expected = "review"
         else:
             expected = "reproduced"

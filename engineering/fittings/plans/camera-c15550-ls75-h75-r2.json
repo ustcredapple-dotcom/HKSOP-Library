@@ -1,0 +1,188 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "camera-c15550-ls75-h75-r2",
+ "assembly_sha256": "c29337e1123e3c1e967e437606a35accc017f1076e6a2fe9175428cfdadbfd70",
+ "bom": {
+  "hardware-xbk-iso4762-m6x8": 4,
+  "hardware-iso4762-m6x10": 3,
+  "hardware-ls75-board-m6-length-select": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    -25.0,
+    -62.5,
+    20.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0",
+    "0001_lbtek-ls75-50c_1_1"
+   ],
+   "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    -25.0,
+    62.5,
+    20.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0",
+    "0001_lbtek-ls75-50c_1_1"
+   ],
+   "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    25.0,
+    -62.5,
+    20.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0",
+    "0001_lbtek-ls75-50c_1_1"
+   ],
+   "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_03",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-xbk-iso4762-m6x8",
+   "base": [
+    25.0,
+    62.5,
+    20.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0",
+    "0001_lbtek-ls75-50c_1_1"
+   ],
+   "note": "35-LS75-H R2 底板厚 8，沉孔深 6，台面名义旋入 6 mm，原接口有效深 7。",
+   "label": "HW_hardware-xbk-iso4762-m6x8_04",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    38.0,
+    0.0,
+    50.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0"
+   ],
+   "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m6x10_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    38.0,
+    0.0,
+    75.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0"
+   ],
+   "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m6x10_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "hardware-iso4762-m6x10",
+   "base": [
+    38.0,
+    0.0,
+    100.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0454_custom-35-ls75-h-r2_1_0"
+   ],
+   "note": "R2 相机立板夹厚 4，向相机底板旋入 6 mm；相机原件需另备，接收体未建模。",
+   "interface_only": true,
+   "label": "HW_hardware-iso4762-m6x10_03",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m6x10": "可用孔位 4 多于剩余数量 3，缺少选孔依据。",
+    "hardware-xbk-iso4762-m6x8": "同一装配位置匹配多项用料，未确认规格。",
+    "hardware-ls75-board-m6-length-select": "无确认的装配尺寸。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "hardware-iso4762-m6x10": "仅有安装接口，接收原件待核。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-ls75-board-m6-length-select": 4
+ },
+ "unavailable": [
+  "afbd9ea9e0135799cfddd4de3386f2589910055afe016f531aaedd14d49fa75d"
+ ]
+}

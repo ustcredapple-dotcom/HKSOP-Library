@@ -6,9 +6,9 @@
 
 | 套件 ID 与位姿 | 名称 | 源实体 | 原厂文件数 | 未配准实体 | 自由面 | 驱动替代 | 另需原件 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [LL-UMA1-LP](recipes/LL-UMA1-LP.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · LP | 16 | 0 | 9 | 553 | 0 | — |
-| [LL-UMA1-N13](recipes/LL-UMA1-N13.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N13 | 16 | 0 | 9 | 553 | 0 | — |
-| [LL-UMA1-N2](recipes/LL-UMA1-N2.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N2 | 16 | 0 | 9 | 553 | 0 | — |
+| [LL-UMA1-LP](recipes/LL-UMA1-LP.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · LP | 16 | 0 | 0 | 553 | 0 | — |
+| [LL-UMA1-N13](recipes/LL-UMA1-N13.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N13 | 16 | 0 | 0 | 553 | 0 | — |
+| [LL-UMA1-N2](recipes/LL-UMA1-N2.json) | 工术 Kungshu · UMA1-R10 多功能板 S5 · LOUC1-LL · N2 | 16 | 0 | 0 | 553 | 0 | — |
 | [aa-mt110-amp1r-r1](recipes/aa-mt110-amp1r-r1.json) | AA MT110-B50A1-IR · AMP-1R 共用转接方案 | 36 | 1 | 0 | 0 | 0 | — |
 | [aa-mt80-amp1r-r1](recipes/aa-mt80-amp1r-r1.json) | AA MT80-B30A1-IR · AMP-1R 共用转接方案 | 36 | 1 | 0 | 0 | 0 | — |
 | [adjustable-05-45](recipes/adjustable-05-45.json) | 可调反射镜 · 0.5 inch · 45° | 28 | 1 | 0 | 0 | 0 | — |

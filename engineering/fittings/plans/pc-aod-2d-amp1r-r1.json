@@ -1,0 +1,428 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "pc-aod-2d-amp1r-r1",
+ "assembly_sha256": "b3dc47cfe140fe9dcbe31f133e8ace6dd7cdff4704334201f06e7b55949a381d",
+ "bom": {
+  "right532-pcaod-r1-5": 2,
+  "right532-pcaod-r1-6": 2,
+  "right532-pcaod-r1-7": 1,
+  "right532-pcaod-r1-8": 1,
+  "right532-pcaod-r1-9": 2,
+  "right532-pcaod-r1-10": 6,
+  "right532-pcaod-r1-11": 6
+ },
+ "existing": {
+  "0014_right532-pcaod-r1-3_1_15": "right532-pcaod-r1-6",
+  "0015_right532-pcaod-r1-3_1_16": "right532-pcaod-r1-6"
+ },
+ "added": [
+  {
+   "id": "right532-pcaod-r1-5",
+   "base": [
+    -5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_right532-pcaod-r1-1_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原件底座和支柱同轴Ø2.01孔，底座深3，名义各插3 mm，缺柱实体。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-5_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-5",
+   "base": [
+    5.0,
+    0.0,
+    9.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_right532-pcaod-r1-1_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原件底座和支柱同轴Ø2.01孔，底座深3，名义各插3 mm，缺柱实体。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-5_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-7",
+   "base": [
+    0.0,
+    8.5,
+    6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_right532-pcaod-r1-1_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。沉孔肩高14.5，夹厚2，原支柱偏置孔旋入6 mm，底余2。缺柱实体。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-7_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-8",
+   "base": [
+    49.8637085,
+    0.0,
+    13.1
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_right532-pcaod-r1-1_1_0",
+    "0004_right532-pcaod-r1-3_1_1"
+   ],
+   "note": "PCAOD-R1。原AMP固定框沉孔肩高23.1，旋入底座5.4 mm，底孔深6。",
+   "label": "HW_right532-pcaod-r1-8_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-9",
+   "base": [
+    40.0,
+    -11.0,
+    25.9
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0003_right532-pcaod-r1-3_1_0",
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1。承压面X32，向正X穿过托架3.5，旋入AMP运动框4.5 mm，有效牙深待核。",
+   "label": "HW_right532-pcaod-r1-9_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-9",
+   "base": [
+    40.0,
+    11.0,
+    25.9
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "hosts": [
+    "0003_right532-pcaod-r1-3_1_0",
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1。承压面X32，向正X穿过托架3.5，旋入AMP运动框4.5 mm，有效牙深待核。",
+   "label": "HW_right532-pcaod-r1-9_02",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    -18.8,
+    -34.15,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_01",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    -18.8,
+    -34.15,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_01",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    -18.8,
+    16.05,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_02",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    -18.8,
+    16.05,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_02",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    -4.8,
+    -34.15,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_03",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    -4.8,
+    -34.15,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_03",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    -4.8,
+    16.05,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_04",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    -4.8,
+    16.05,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_04",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    26.2,
+    -34.15,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_05",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    26.2,
+    -34.15,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_05",
+   "basis": "directory",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-10",
+   "base": [
+    26.2,
+    16.05,
+    30.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。散热座原长槽中心与托架Ø2.5孔同轴，穿5 mm加0.5平垫，旋入4.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-10_06",
+   "basis": "head_reference",
+   "category": "specified"
+  },
+  {
+   "id": "right532-pcaod-r1-11",
+   "base": [
+    26.2,
+    16.05,
+    40.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0002_right532-pcaod-r1-2_1_0"
+   ],
+   "note": "PCAOD-R1 仅按接口复核。原长槽上平面高40 mm，Ø7平垫厚0.5 mm，AOD未装。",
+   "interface_only": true,
+   "label": "HW_right532-pcaod-r1-11_06",
+   "basis": "directory",
+   "category": "specified"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 0,
+   "placements": 0,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "right532-pcaod-r1-7": "同一装配位置匹配多项用料，未确认规格。",
+    "right532-pcaod-r1-8": "同一装配位置匹配多项用料，未确认规格。",
+    "right532-pcaod-r1-10": "同一装配位置匹配多项用料，未确认规格。",
+    "right532-pcaod-r1-9": "同一装配位置匹配多项用料，未确认规格。",
+    "right532-pcaod-r1-5": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "right532-pcaod-r1-11": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  },
+  "constraints": {
+   "right532-pcaod-r1-5": "仅有安装接口，接收原件待核。",
+   "right532-pcaod-r1-7": "仅有安装接口，接收原件待核。",
+   "right532-pcaod-r1-10": "仅有安装接口，接收原件待核。",
+   "right532-pcaod-r1-11": "仅有安装接口，接收原件待核。"
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}

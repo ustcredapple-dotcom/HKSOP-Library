@@ -1,5 +1,7 @@
 # HX-30HM 在旧工位的配准与接合复核
 
+本页记录改制前的交叠。现行方案见 [HX1 的复核记录](../fittings/README.md)。
+
 [原厂产品页](https://www.hiwonder.com/products/hx-30hm) 对应 SKU 21100237。[原厂资料页](https://www.hiwonder.com.cn/store/learn/43.html) 给出的 HX-30HM 专项目录中有 [Drawings 文件夹](https://drive.google.com/drive/folders/1WeF3Ga8rRt9uU-nJ7m2RQI-ReSUGvYFW?usp=sharing)。其中 [HX-30HM_10HM.stp](https://drive.usercontent.google.com/download?id=1LS3cizvNKFOIIMLmUDeMT0-VcW8TMGUd&export=download) 内部名称为 30hm，包含 14 个实体，与存档同名 STEP 逐字节一致。
 
 对 302 个目标总装逐件检查。63 套中共有 136 个相同的旧舵机单体，20 个已确认选用 HX-30HM，其余 116 个只供候选复核。旧单体可追溯到早期镜架装配，原始设计者和采购型号未确认。其位置只作名义参考。

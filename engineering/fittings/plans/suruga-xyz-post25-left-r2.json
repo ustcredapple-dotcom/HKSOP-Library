@@ -1,0 +1,201 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "suruga-xyz-post25-left-r2",
+ "assembly_sha256": "a08e2d1ceeb9fa55634fd63515ab07ebbd74d80220bc99c1d8d29c3c417c70ff",
+ "bom": {
+  "hardware-iso4762-m6x16": 4,
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4,
+  "hardware-iso4762-m6x12": 4
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -0.0,
+    -31.5,
+    75.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "hosts": [
+    "0006_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-suruga-xyz-zpanel-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    0.0,
+    -31.5,
+    100.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "hosts": [
+    "0006_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-suruga-xyz-zpanel-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    -31.5,
+    100.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "hosts": [
+    "0006_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-suruga-xyz-zpanel-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x12",
+   "base": [
+    -25.0,
+    -31.5,
+    75.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "hosts": [
+    "0006_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-suruga-xyz-zpanel-r1_1_0"
+   ],
+   "note": "底脚与支承的 Ø5 孔同轴，名义旋入 6 mm。",
+   "label": "HW_hardware-iso4762-m6x12_04",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -25.0,
+    -25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    25.0,
+    -25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    -25.0,
+    25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_03",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "hardware-iso4762-m6x16",
+   "base": [
+    25.0,
+    25.0,
+    -6.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-suruga-xyz-base-r1_1_0"
+   ],
+   "note": "底面至承压面 9.5 mm，伸出台面 6.5 mm，板厚与有效牙深待核。",
+   "label": "HW_hardware-iso4762-m6x16_04",
+   "basis": "directory",
+   "category": "post"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 8,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {},
+  "joint": {
+   "unresolved": {
+    "hardware-iso4762-m3x8": "缺少可核验的同轴配合孔、承压面或适配长度。",
+    "hardware-iso4762-m3x10": "缺少可核验的同轴配合孔、承压面或适配长度。"
+   },
+   "manufacturing_released": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {
+  "hardware-iso4762-m3x8": 4,
+  "hardware-iso4762-m3x10": 4
+ },
+ "unavailable": []
+}

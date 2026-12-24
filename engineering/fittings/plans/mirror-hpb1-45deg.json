@@ -1,0 +1,156 @@
+{
+ "format": "HKSOP-Fittings/1",
+ "id": "mirror-hpb1-45deg",
+ "assembly_sha256": "c93640ace4c9c807e1a1a15f8d217afc13bd21e32220ab216390ba6f65b11eeb",
+ "bom": {
+  "metric-m1-post-m4x16": 1,
+  "metric-m1-post-pin-d2x8": 2,
+  "v7-iso4762-m4x12": 1,
+  "v7-pin-d2x6": 2
+ },
+ "existing": {},
+ "added": [
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    -3.535533906,
+    -3.535533906,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_01",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-pin-d2x8",
+   "base": [
+    3.535533906,
+    3.535533906,
+    21.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "柱顶双孔与转接件同轴，按两侧各插入 4 mm 复核。",
+   "label": "HW_metric-m1-post-pin-d2x8_02",
+   "basis": "directory",
+   "category": "post"
+  },
+  {
+   "id": "metric-m1-post-m4x16",
+   "base": [
+    0.0,
+    0.0,
+    17.1
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "hosts": [
+    "0000_custom-post-metric-25mm-m1_1_0",
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "配对沉孔与柱顶 Ø3.3 底孔同轴，承压厚度 8.1 mm，名义旋入 7.9 mm。",
+   "label": "HW_metric-m1-post-m4x16_01",
+   "basis": "head_reference",
+   "category": "post"
+  },
+  {
+   "id": "v7-iso4762-m4x12",
+   "base": [
+    13.788582233265,
+    -13.788582233495,
+    31.1
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "hosts": [
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "镜架沉孔肩距安装面 6 mm。板上 Ø3.3 孔，名义旋入 6 mm，须复核牙深和原架。",
+   "interface_only": true,
+   "label": "HW_v7-iso4762-m4x12_01",
+   "basis": "directory",
+   "category": "holder"
+  },
+  {
+   "id": "v7-pin-d2x6",
+   "base": [
+    10.253048327315,
+    -17.324116139445,
+    33.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.9 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_v7-pin-d2x6_01",
+   "basis": "directory",
+   "category": "holder"
+  },
+  {
+   "id": "v7-pin-d2x6",
+   "base": [
+    17.324116139215,
+    -10.253048327544999,
+    33.0
+   ],
+   "axis": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "hosts": [
+    "0001_custom-hpb1-a_1_0"
+   ],
+   "note": "板上双 Ø2.01 孔，向原架名义露出 1.9 mm。原架为曲面记录，配合待核。",
+   "interface_only": true,
+   "label": "HW_v7-pin-d2x6_02",
+   "basis": "directory",
+   "category": "holder"
+  }
+ ],
+ "changes": {},
+ "steps": {
+  "post": {
+   "posts": 1,
+   "placements": 3,
+   "unresolved": [],
+   "board_candidates": []
+  },
+  "holder": {
+   "registered": 3,
+   "closed_holder_verified": false
+  }
+ },
+ "manufacturing_released": false,
+ "pending": {},
+ "unavailable": []
+}
